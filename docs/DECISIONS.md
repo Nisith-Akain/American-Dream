@@ -214,6 +214,8 @@ wants in, one world for everybody, and a chat room.
 
 - **Four sizes, chosen by the host.** Town, city, big city and huge. The middle of the city is the same in
   each, and everything needed to live is there. A game played alone uses the size `city`, as before.
+- **The demo is the same game, smaller.** `npm run build:demo` puts it in `docs/play/`, where the game's page
+  serves it: the size `town`, a third of the people in the street and under half of the cars. See `src/demo.ts`.
 - **Many drawings, one city.** 211 rooms and 156 fronts are data in `src/game/packs/`, checked by
   `npm test`. Which one a building gets follows from where it stands, so everybody sees the same.
   The best known place of each kind keeps its old look.

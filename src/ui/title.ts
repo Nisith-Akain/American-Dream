@@ -1,4 +1,5 @@
 /** The start screen: the street where the run begins, and everything to choose before it does. */
+import { DEMO, FULL_GAME } from '../demo.ts';
 import type { City, GameData } from '../data/schemas/index.ts';
 import { PLAYER_LOOKS } from '../game/art.ts';
 import { dayOf } from '../sim/core/clock.ts';
@@ -263,7 +264,13 @@ export function titleScreen(options: TitleOptions): Title {
         });
       },
     },
-    h('h1', null, h('span', null, 'American Dream'), ' ', h('span', null, 'Day One')),
+    h(
+      'h1',
+      null,
+      h('span', null, 'American Dream'),
+      ' ',
+      h('span', null, DEMO ? 'Demo' : 'Day One'),
+    ),
     cities,
     stage,
     people,
@@ -280,6 +287,7 @@ export function titleScreen(options: TitleOptions): Title {
         ),
       go,
       friends,
+      DEMO && h('a', { href: FULL_GAME }, 'Get the full game'),
     ),
     note && h('p', { class: 'setup-note' }, note),
   );

@@ -5,6 +5,7 @@ import { copyText } from './copy.ts';
 import type { GameData } from '../data/schemas/index.ts';
 import type { Look } from '../game/art.ts';
 import { createAudio } from '../game/audio.ts';
+import { SOLO_SIZE } from '../demo.ts';
 import { homeOfResident, placeInfo, placeName, type Place, useMap } from '../game/map.ts';
 import { policeArmed, starsOf } from '../sim/life/law.ts';
 import { knownAs, personOf, residentOptions } from '../sim/life/residents.ts';
@@ -138,7 +139,7 @@ export function startApp(root: HTMLElement, data: GameData): void {
   function showTitle(): void {
     shared?.leave();
     shared = null;
-    useMap('city');
+    useMap(SOLO_SIZE);
     audio.setMusic('off');
     const saved = loadRun();
     const link = readLink(location.hash);
@@ -314,7 +315,7 @@ export function startApp(root: HTMLElement, data: GameData): void {
 
   /** `fresh` is a life that starts now, not one that goes on. */
   function play(initial: GameState, fresh = false): void {
-    useMap(shared?.world.size ?? 'city');
+    useMap(shared?.world.size ?? SOLO_SIZE);
     // Easy unless a level has been picked. The rules themselves read "no level" as normal, which
     // is what the balance runs measure.
     initial.difficulty ??= 'easy';

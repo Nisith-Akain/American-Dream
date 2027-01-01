@@ -13,6 +13,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
+    "build:demo": "vite build --mode demo --outDir docs/play --emptyOutDir",
     "preview": "vite preview",
     "desktop": "node tools/desktop.ts run",
     "desktop:exe": "node tools/desktop.ts exe",

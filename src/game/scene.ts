@@ -33,6 +33,7 @@ import {
 } from './map.ts';
 import { PALETTE } from './palette.ts';
 import type { Player, Spot } from '../net/protocol.ts';
+import { DEMO } from '../demo.ts';
 import { Others } from './others.ts';
 import { drawRoom, roomPath, roomWalkable, standFor, type Interior, insideOf } from './rooms.ts';
 import { packRoomOf } from './packs.ts';
@@ -41,11 +42,11 @@ import type { PackRoom } from './fronts.ts';
 const color = (hex: string): number => Number.parseInt(hex.slice(1), 16);
 const WALK_SPEED = 110; // map pixels per second
 /** Only the people and cars around the player exist. They are reused as the player moves on. */
-const CROWD = 30;
-const CARS = 16;
+const CROWD = DEMO ? 10 : 30;
+const CARS = DEMO ? 6 : 16;
 /** Cars going up and down the side streets, and a few left at their curbs. */
-const SIDE_CARS = 10;
-const PARKED = 4;
+const SIDE_CARS = DEMO ? 4 : 10;
+const PARKED = DEMO ? 2 : 4;
 /** They all go the same speed, so one never runs into the back of another. */
 const SIDE_SPEED = 62;
 /** Seconds in a side street before the main road lets a car out. */
@@ -2078,7 +2079,8 @@ class CityScene extends Phaser.Scene {
     }
     this.marker.setVisible(view.target !== null && view.target !== this.atPlace);
     this.showPeople(view);
-    const crowdSize = view.hour >= 22 || view.hour < 6 ? 3 : view.weather === 'rain' ? 8 : CROWD;
+    const crowdSize =
+      view.hour >= 22 || view.hour < 6 ? 3 : view.weather === 'rain' ? Math.min(8, CROWD) : CROWD;
     this.crowd.forEach((walker, i) => walker.sprite.setVisible(i < crowdSize));
     this.cars.forEach((car, i) => car.sprite.setVisible(car.parked || view.hour >= 6 || i < 2));
   }

@@ -4,9 +4,10 @@
 
 ![A pixel person climbs a flight of stairs from homeless to millionaire, and their clothes change on the way](docs/media/climb.gif)
 
-### [Download the game](https://nisith-akain.github.io/American-Dream/)
+### [Play the demo in your browser](https://nisith-akain.github.io/American-Dream/play/) or [download the game](https://nisith-akain.github.io/American-Dream/)
 
-Free, for Windows 10 or newer. News about the game is on the same page.
+The demo is the same game in a smaller city. The whole game is free, for Windows 10 or newer, and news
+about it is on the download page.
 
 ![The start screen: choose a city and who to be](docs/media/start.png)
 
@@ -52,6 +53,7 @@ npm run dev          # play it locally
 npm run check        # types, lint, formatting, data and tests
 npm run balance      # play thousands of games without a browser and report how they went
 npm run desktop:exe  # make the Windows files in release/
+npm run build:demo   # make the browser demo in docs/play/
 ```
 
 There is no account, and the game sends nothing over the internet.

@@ -412,6 +412,14 @@
   flex: 1 1 100%;
 }
 
+.setup-go a {
+  display: grid;
+  place-items: center;
+  color: var(--cream);
+  text-align: center;
+  text-decoration: none;
+}
+
 /* The way in. */
 .setup-go {
   position: relative;
@@ -424,14 +432,14 @@
   gap: 0.75rem;
   padding-top: 0.75rem;
 }
-.setup-go button {
+.setup-go :is(button, a) {
   min-height: 3.25rem;
   padding: 0.25rem 1.25rem 0;
   background: var(--night);
   border: 0;
   font-weight: 700;
 }
-.setup-go button:hover,
+.setup-go :is(button, a):hover,
 .setup-go [aria-expanded='true'] {
   background: var(--blue);
 }
@@ -605,7 +613,7 @@
     padding: 0.6rem 1rem;
     background: var(--night);
   }
-  .setup-go button {
+  .setup-go :is(button, a) {
     flex: 1;
     min-height: 2.75rem;
     padding-inline: 0.5rem;
