@@ -1,0 +1,1324 @@
+[
+  {
+    "id": "short_crew",
+    "category": "work",
+    "trigger": "random",
+    "weight": 8,
+    "cooldownDays": 45,
+    "once": false,
+    "conditions": [
+      ["housing", "in", ["street", "shelter", "couch", "motel", "shared_room"]],
+      ["npc.ray.met", "==", true],
+      ["npc.ray.gone", "==", false]
+    ],
+    "npc": "ray",
+    "title": "Someone didn't show",
+    "text": "Ray is one short and the truck is running. \"Demolition. Cash. Dirty. Now or never, I mean it.\"",
+    "choices": [
+      {
+        "label": "Get on the truck",
+        "hint": "8 hours of hard work. Cash today.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Plaster in your ears until Sunday. Cash in your pocket today.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 8
+              },
+              {
+                "type": "money",
+                "amount": 55,
+                "reason": "Demolition cash"
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -25
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -10
+              },
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 3
+              },
+              {
+                "type": "relationship",
+                "npc": "ray",
+                "trust": 6,
+                "respect": 5
+              },
+              {
+                "type": "remember",
+                "npc": "ray",
+                "kind": "showed_up",
+                "weight": 0.4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "An easy one for once: mostly carrying doors. Ray seems annoyed by how easy.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 8
+              },
+              {
+                "type": "money",
+                "amount": 55,
+                "reason": "Demolition cash"
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -10
+              },
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 2
+              },
+              {
+                "type": "relationship",
+                "npc": "ray",
+                "trust": 5,
+                "respect": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Pass today",
+        "hint": "Keep your day. Ray counts it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The truck leaves with a man who was only there for coffee.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "ray",
+                "respect": -3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unpaid_hours",
+    "category": "work",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [
+      ["flag.ray_days", ">=", 1],
+      ["housing", "in", ["street", "shelter", "couch", "motel", "shared_room"]]
+    ],
+    "npc": null,
+    "title": "Two hours short",
+    "text": "The pay is two hours light. The man with the envelope says the clock was fast. All clocks here are fast in one direction.",
+    "choices": [
+      {
+        "label": "Argue it, with times written down",
+        "hint": "Takes 2 hours. You may get paid, or only a headache.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "He reads your list, sighs and peels off the difference.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "money",
+                "amount": 28,
+                "reason": "Recovered pay"
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "He says take it up with the clock. The clock declines to comment.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Let it go",
+        "hint": "Free. The money is gone.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You do the sum on the walk home, twice.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wage_claim_offer",
+    "category": "work",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["flag.ray_days", ">=", 1],
+      ["housing", "in", ["street", "shelter", "couch", "motel", "shared_room"]]
+    ],
+    "npc": null,
+    "title": "Others were shorted too",
+    "text": "A woman from the morning line is collecting names. \"Same company. Same fast clock. The state has a form.\"",
+    "choices": [
+      {
+        "label": "Sign and give a statement",
+        "hint": "3 hours now. Possible payout in months.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Your name goes fourth. She underlines it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "schedule",
+                "event": "wage_claim_result",
+                "minDays": 45,
+                "maxDays": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Stay out of it",
+        "hint": "No time lost, no enemies.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Fair enough,\" she says, and moves down the line.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wage_claim_result",
+    "category": "work",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "The claim comes back",
+    "text": "Months ago you signed about the fast clock. The state has finished thinking about it.",
+    "choices": [
+      {
+        "label": "Collect in person",
+        "hint": "Takes 3 hours.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 3,
+            "text": "Back pay plus penalty. The check has a little gold seal. You consider framing it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "money",
+                "amount": 140,
+                "reason": "Wage claim payout"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              },
+              {
+                "type": "moment",
+                "text": "Signed a wage claim and, months later, won it.",
+                "weight": 35
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The company has dissolved and reappeared next door under a new name. You get a partial.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "money",
+                "amount": 45,
+                "reason": "Partial wage claim"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ask them to mail it",
+        "hint": "No time. Mail here is uncertain.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It arrives, eventually, slightly damp.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 100,
+                "reason": "Wage claim by post"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It goes to an address you left. There is a form for that too.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shift_swap",
+    "category": "work",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [["employed", "==", true]],
+    "npc": null,
+    "title": "Can you cover a shift?",
+    "text": "A coworker needs today covered. They have the look of someone who has already asked everyone taller.",
+    "choices": [
+      {
+        "label": "Take the shift",
+        "hint": "Extra pay, less sleep. They'll owe you.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A long, dull, paid double.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 8
+              },
+              {
+                "type": "money",
+                "amount": 70,
+                "reason": "Covered shift"
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -10
+              },
+              {
+                "type": "performance",
+                "amount": 5
+              },
+              {
+                "type": "schedule",
+                "event": "swap_returned",
+                "minDays": 14,
+                "maxDays": 50
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say you have plans",
+        "hint": "Rest. A small dent at work.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Your plan is lying down. It goes well.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 6
+              },
+              {
+                "type": "performance",
+                "amount": -2
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "\"No worries,\" they say, with worries.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "swap_returned",
+    "category": "work",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [["employed", "==", true]],
+    "npc": null,
+    "title": "A shift, repaid",
+    "text": "You covered that shift. The same coworker has heard you might need one back.",
+    "choices": [
+      {
+        "label": "Take the day off",
+        "hint": "A day of rest.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They cover you without being asked twice. You sleep like a landlord.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 25
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              },
+              {
+                "type": "performance",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They cover you and leave your station cleaner than you do.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 18
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "performance",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Tell them to keep it",
+        "hint": "No rest now; goodwill at work.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "People hear about that sort of thing.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": 8
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boss_asks_late",
+    "category": "work",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 40,
+    "once": false,
+    "conditions": [["employed", "==", true]],
+    "npc": null,
+    "title": "Stay until close",
+    "text": "Your supervisor wants you late, again, \"just this once\", a phrase now in its fourth week.",
+    "choices": [
+      {
+        "label": "Stay",
+        "hint": "4 more hours. Extra pay and standing, less sleep.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Noted, apparently. You watch them write it down.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "performance",
+                "amount": 8
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -14
+              },
+              {
+                "type": "money",
+                "amount": 45,
+                "reason": "Late hours"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Nobody notices, but the clock does.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -14
+              },
+              {
+                "type": "money",
+                "amount": 45,
+                "reason": "Late hours"
+              },
+              {
+                "type": "performance",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say no, politely",
+        "hint": "Protect your sleep. Standing dips.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Right,\" they say, and write something short.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": -6
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "layoff_rumour",
+    "category": "work",
+    "trigger": "random",
+    "weight": 7,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["employed", "==", true],
+      ["days_on_job", ">=", 20],
+      ["phase", "in", ["normal", "slowdown"]]
+    ],
+    "npc": null,
+    "title": "A meeting with no name",
+    "text": "There's an all-staff meeting with no title and the good biscuits. Someone says hiring is frozen at the other sites.",
+    "choices": [
+      {
+        "label": "Quietly line up a backup",
+        "hint": "4 hours of calls. Softens a layoff.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You collect two numbers and one maybe.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              },
+              {
+                "type": "flag",
+                "flag": "backup_plan",
+                "value": 1
+              },
+              {
+                "type": "schedule",
+                "event": "layoff_round",
+                "minDays": 20,
+                "maxDays": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Work harder than anyone",
+        "hint": "Tiring. Lifts your standing.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You are visibly, aggressively useful.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": 10
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -12
+              },
+              {
+                "type": "schedule",
+                "event": "layoff_round",
+                "minDays": 20,
+                "maxDays": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Eat the biscuits",
+        "hint": "Free calm now. No preparation.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They really are the good ones.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 6
+              },
+              {
+                "type": "schedule",
+                "event": "layoff_round",
+                "minDays": 20,
+                "maxDays": 60
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "layoff_round",
+    "category": "work",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [["employed", "==", true]],
+    "npc": null,
+    "title": "The second meeting",
+    "text": "The meeting you were warned about has a sequel. Managers have folders. Your name is being pronounced carefully.",
+    "choices": [
+      {
+        "label": "Offer to take fewer hours",
+        "hint": "Lose some pay, keep the job.",
+        "conditions": [["money", ">=", 60]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They accept fast. Too fast. But you still have a badge.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -60,
+                "reason": "Reduced hours"
+              },
+              {
+                "type": "performance",
+                "amount": 5
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Make your case",
+        "hint": "Free. It usually works. You could be cut.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 3,
+            "text": "You list what you do. Two of the things, nobody else knew how to do.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": 6
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The folder was decided last week. They thank you for your energy.",
+            "effects": [
+              {
+                "type": "lose_job",
+                "reason": "Cut in a round of layoffs you had been warned about."
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -15
+              },
+              {
+                "type": "moment",
+                "text": "Got laid off after the meeting with the good biscuits.",
+                "weight": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Take the package and call your maybe",
+        "hint": "You lose the job, with $350 severance and a head start.",
+        "conditions": [["flag.backup_plan", ">=", 1]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You leave with a check, two numbers and your dignity mostly folded.",
+            "effects": [
+              {
+                "type": "lose_job",
+                "reason": "Took a severance package in a round of layoffs."
+              },
+              {
+                "type": "money",
+                "amount": 350,
+                "reason": "Severance"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              },
+              {
+                "type": "moment",
+                "text": "Saw the layoff coming and left with a check and a plan.",
+                "weight": 40
+              }
+            ]
+          }
+        ],
+        "blocked": "You never lined up a backup."
+      }
+    ]
+  },
+  {
+    "id": "derek_credit",
+    "category": "work",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["employed", "==", true],
+      ["npc.derek.met", "==", true],
+      ["npc.derek.gone", "==", false]
+    ],
+    "npc": "derek",
+    "title": "Your idea, his voice",
+    "text": "You fixed the schedule mess. At the meeting Derek presents it, using your words and one of your pauses.",
+    "choices": [
+      {
+        "label": "Correct him, calmly, with dates",
+        "hint": "Risky in the room. Respect if it lands.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 3,
+            "text": "You give the date you sent it. Someone checks. Derek discovers his shoes.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": 8
+              },
+              {
+                "type": "relationship",
+                "npc": "derek",
+                "affection": -10,
+                "respect": 8
+              },
+              {
+                "type": "remember",
+                "npc": "derek",
+                "kind": "called_out",
+                "weight": -0.4
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "text": "It sounds petty out loud. Derek looks wounded, professionally.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": -5
+              },
+              {
+                "type": "relationship",
+                "npc": "derek",
+                "affection": -10
+              },
+              {
+                "type": "remember",
+                "npc": "derek",
+                "kind": "called_out",
+                "weight": -0.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Let it pass and keep records",
+        "hint": "No scene now. Pays off later, maybe.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You start a file. The file is called \"file\".",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "schedule",
+                "event": "derek_audit",
+                "minDays": 25,
+                "maxDays": 70
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "derek_audit",
+    "category": "work",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [["employed", "==", true]],
+    "npc": null,
+    "title": "Someone asks who did it",
+    "text": "That schedule fix you let Derek present has broken, and a manager wants its author. Derek is suddenly generous about authorship.",
+    "choices": [
+      {
+        "label": "Show your file and fix it",
+        "hint": "4 hours. The credit finally lands.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Your dated notes go round the room. You fix it by lunch.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "performance",
+                "amount": 14
+              },
+              {
+                "type": "relationship",
+                "npc": "derek",
+                "respect": 6
+              },
+              {
+                "type": "moment",
+                "text": "Proved with a file called \"file\" who did the work.",
+                "weight": 30
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say it's his now",
+        "hint": "Free. Sweet, and a little petty.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Derek spends two days learning what a column is.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              },
+              {
+                "type": "relationship",
+                "npc": "derek",
+                "affection": -8
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It stays broken and some of that lands on everyone.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": -4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cert_class",
+    "category": "work",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [["day", ">=", 10]],
+    "npc": null,
+    "title": "A certificate course",
+    "text": "A short course, one certificate with a gold border. Employers reportedly like the border.",
+    "choices": [
+      {
+        "label": "Pay and attend",
+        "hint": "Costs $90 and 12 hours. Real skill gain.",
+        "conditions": [["money", ">=", 90]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You pass. The border is, in fairness, very gold.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -90,
+                "reason": "Certificate course"
+              },
+              {
+                "type": "time",
+                "hours": 12
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 8
+              },
+              {
+                "type": "skill",
+                "skill": "service",
+                "amount": 4
+              },
+              {
+                "type": "schedule",
+                "event": "cert_payoff",
+                "minDays": 10,
+                "maxDays": 40
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Study a library copy",
+        "hint": "Free, 10 hours. Less gain, no paper.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The last owner underlined everything, so nothing.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 10
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It's an old edition, but most of it holds.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 10
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 3
+              },
+              {
+                "type": "skill",
+                "skill": "service",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cert_payoff",
+    "category": "work",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "Somebody read the certificate",
+    "text": "The gold-bordered course has been noticed. A manager two doors down wants someone who can prove they know things.",
+    "choices": [
+      {
+        "label": "Do the trial day",
+        "hint": "8 hours, paid, and a good impression.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They like you. One says so out loud, which may be against policy.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 8
+              },
+              {
+                "type": "money",
+                "amount": 110,
+                "reason": "Trial day"
+              },
+              {
+                "type": "performance",
+                "amount": 10
+              },
+              {
+                "type": "skill",
+                "skill": "service",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "A quiet trial. You are paid and told they'll be in touch.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 8
+              },
+              {
+                "type": "money",
+                "amount": 110,
+                "reason": "Trial day"
+              },
+              {
+                "type": "performance",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Stay where you are",
+        "hint": "No change.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The certificate goes back in its envelope, border intact.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uniform_fee",
+    "category": "work",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [["employed", "==", true]],
+    "npc": null,
+    "title": "Deductions",
+    "text": "A new line on your pay: uniform maintenance fee. You wash your own uniform.",
+    "choices": [
+      {
+        "label": "Take it to payroll",
+        "hint": "2 hours. Probably refunded.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Payroll calls it a system thing and refunds the system thing.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "money",
+                "amount": 40,
+                "reason": "Uniform fee refund"
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Payroll opens a ticket. The ticket is very peaceful.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "performance",
+                "amount": -2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Leave it",
+        "hint": "Saves the bother. It will nag at you.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You wash the uniform with feeling.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "promotion_hint",
+    "category": "work",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["employed", "==", true],
+      ["performance", ">=", 60]
+    ],
+    "npc": null,
+    "title": "Extra duties, same pay",
+    "text": "You're offered the keys, the closing routine and the complaints. The title is \"informally\".",
+    "choices": [
+      {
+        "label": "Take the keys",
+        "hint": "More strain, better odds of advancing.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The keys are heavy and one of them opens nothing.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": 12
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ask for the pay first",
+        "hint": "May win a raise or sour things.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A short silence, then a small raise in the form of a one-off.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 150,
+                "reason": "Responsibility bonus"
+              },
+              {
+                "type": "performance",
+                "amount": 3
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The keys go to someone who didn't ask.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": -7
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

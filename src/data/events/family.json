@@ -1,0 +1,884 @@
+[
+  {
+    "id": "mom_calls",
+    "category": "family",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [["has.phone", "==", true]],
+    "npc": null,
+    "title": "A call from home",
+    "text": "Your mother. She asks how the job is going. She means the job you had when you last told her anything.",
+    "choices": [
+      {
+        "label": "Tell her the truth",
+        "hint": "Hard 1 hour. She may help later.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A long silence. Then: \"Have you eaten?\"",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "flag",
+                "flag": "told_family",
+                "value": 1
+              },
+              {
+                "type": "schedule",
+                "event": "mom_parcel",
+                "minDays": 10,
+                "maxDays": 30
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say work is great",
+        "hint": "Easy now. Costs some calm.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You invent a manager named Linda. Linda will need upkeep.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              },
+              {
+                "type": "schedule",
+                "event": "linda_questions",
+                "minDays": 20,
+                "maxDays": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Let it ring",
+        "hint": "Free. The guilt is included.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It rings out. You watch it.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mom_parcel",
+    "category": "family",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "A parcel",
+    "text": "After you told your mother the truth, a box arrives: socks, instant soup, a note, and cash folded inside a recipe.",
+    "choices": [
+      {
+        "label": "Call and thank her",
+        "hint": "1 hour. You feel less alone.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "She pretends the cash is for the recipe.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "money",
+                "amount": 60,
+                "reason": "Cash from home"
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 15
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Send the cash back",
+        "hint": "Keep your pride, lose the help.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "She sends it again with more soup.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 10
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "She accepts it, quietly, and you hear the quiet.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "linda_questions",
+    "category": "family",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "How is Linda?",
+    "text": "Your mother has been thinking about Linda, the manager you invented. She wants to send Linda a card.",
+    "choices": [
+      {
+        "label": "Confess there is no Linda",
+        "hint": "Awkward. A weight comes off.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"I liked her,\" your mother says. Then she asks what you actually need.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              },
+              {
+                "type": "money",
+                "amount": 30,
+                "reason": "Cash from home"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Give Linda a promotion",
+        "hint": "Free. The lie grows heavier.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Linda is now regional. You are exhausted.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sibling_loan",
+    "category": "family",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [["has.phone", "==", true]],
+    "npc": null,
+    "title": "Your sibling needs $80",
+    "text": "A message from your sibling: car trouble, needs $80 by tonight, promises the end of the month with three exclamation marks.",
+    "choices": [
+      {
+        "label": "Send it",
+        "hint": "Costs $80. It may not come back.",
+        "conditions": [["money", ">=", 80]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"You're the best!!!\"",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -80,
+                "reason": "Lent to family"
+              },
+              {
+                "type": "schedule",
+                "event": "sibling_repay",
+                "minDays": 25,
+                "maxDays": 45
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Send half, as a gift",
+        "hint": "Costs $40. No debt either way.",
+        "conditions": [["money", ">=", 40]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Half a car gets fixed, in spirit.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -40,
+                "reason": "Gift to family"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Say you can't",
+        "hint": "Free. An uneasy evening.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A thumbs up. Just the one.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -7
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sibling_repay",
+    "category": "family",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "End of the month",
+    "text": "The end of the month you lent your sibling money against has arrived, and then passed by a few days.",
+    "choices": [
+      {
+        "label": "Ask for it",
+        "hint": "Some of it or all of it. Possibly a story.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It lands with a note: \"sorry!!!\"",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 80,
+                "reason": "Family repaid you"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They have fifty of it, and a story about the rest.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 50,
+                "reason": "Part repaid"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say nothing",
+        "hint": "No awkwardness. You may never see it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Some loans are birthday presents on a delay.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Weeks later it shows up unasked, which nearly floors you.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 80,
+                "reason": "Family repaid you"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "birthday_alone",
+    "category": "family",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 360,
+    "once": false,
+    "conditions": [["day", ">=", 25]],
+    "npc": null,
+    "title": "Your birthday",
+    "text": "It's your birthday. The only official notice is from a company that would like you to know it cares about you, with terms.",
+    "choices": [
+      {
+        "label": "Buy yourself a real meal",
+        "hint": "Costs $18. A good hour.",
+        "conditions": [["money", ">=", 18]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You order dessert first as a matter of law.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -18,
+                "reason": "Birthday meal"
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 25
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 14
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The server finds out and brings a candle stuck in a bread roll. You let it happen.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -18,
+                "reason": "Birthday meal"
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 28
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 18
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Call someone who knew you then",
+        "hint": "1 hour. Free, and warm.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They sing. Badly, completely, to the end.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 12
+              },
+              {
+                "type": "relationship",
+                "npc": "jamie",
+                "affection": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Treat it as a Tuesday",
+        "hint": "Free. It isn't quite.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It was a Wednesday, anyway.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cousin_stay",
+    "category": "family",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [["housing", "in", ["studio", "one_bedroom", "owned"]]],
+    "npc": null,
+    "title": "A cousin on the step",
+    "text": "Your cousin has lost a lease and arrived with two bags and a fish tank. \"A week,\" they say, looking at the floor like it's a bed.",
+    "choices": [
+      {
+        "label": "Let them stay",
+        "hint": "Less sleep for a while. Family remembers.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The fish settles in first.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -8
+              },
+              {
+                "type": "flag",
+                "flag": "cousin_stayed",
+                "value": 1
+              },
+              {
+                "type": "schedule",
+                "event": "cousin_leaves",
+                "minDays": 10,
+                "maxDays": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Pay two nights at a motel",
+        "hint": "Costs $140. Keeps your space.",
+        "conditions": [["money", ">=", 140]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They call it generous. You call it keeping your floor.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -140,
+                "reason": "Motel for your cousin"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Say you can't",
+        "hint": "Free. The family will discuss it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You hear the tank slosh the whole way down the stairs.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cousin_leaves",
+    "category": "family",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [["housing", "in", ["studio", "one_bedroom", "owned"]]],
+    "npc": null,
+    "title": "The week ends",
+    "text": "The week your cousin asked for has ended, as these weeks do, later than a week.",
+    "choices": [
+      {
+        "label": "Help them pack",
+        "hint": "3 hours. A warm ending.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They leave money under the fish food and the fish food behind.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "money",
+                "amount": 90,
+                "reason": "Cousin's contribution"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "No money, but they cook on the last night and it is wonderful.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 30
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Set a hard date",
+        "hint": "Free. Space returns, chill follows.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They go on the date. The message afterwards is very short.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 12
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grandad_watch",
+    "category": "family",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["housing", "in", ["street", "shelter"]],
+      ["money", "<", 40]
+    ],
+    "npc": null,
+    "title": "Your grandfather's watch",
+    "text": "You still have it. A sign on a pawn counter says it pays cash for memories, in different words.",
+    "choices": [
+      {
+        "label": "Pawn it",
+        "hint": "Cash now. A few weeks to buy it back.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The man weighs it, frowns at the sentiment, and pays.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 70,
+                "reason": "Pawned a watch"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              },
+              {
+                "type": "schedule",
+                "event": "watch_redeem",
+                "minDays": 30,
+                "maxDays": 55
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Keep it",
+        "hint": "No money. Some steadiness.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It doesn't run. You wind it anyway.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "watch_redeem",
+    "category": "family",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "The pawn ticket",
+    "text": "The ticket for your grandfather's watch comes due this week. After that it goes in the window with a price.",
+    "choices": [
+      {
+        "label": "Buy it back",
+        "hint": "Costs $95.",
+        "conditions": [["money", ">=", 95]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It still doesn't run. It is yours again.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -95,
+                "reason": "Redeemed the watch"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 15
+              },
+              {
+                "type": "moment",
+                "text": "Bought back a grandfather's watch that doesn't run.",
+                "weight": 35
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Let it go",
+        "hint": "Free. You won't get it back.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You walk the long way so you don't pass the window.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -12
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wedding_invite",
+    "category": "family",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["housing", "in", ["studio", "one_bedroom", "owned"]],
+      ["day", ">=", 200]
+    ],
+    "npc": null,
+    "title": "Save the date",
+    "text": "A cousin's wedding, three states away. The invitation is thick as a floor tile and has a registry.",
+    "choices": [
+      {
+        "label": "Go",
+        "hint": "Costs $380 and a day. A good one.",
+        "conditions": [["money", ">=", 380]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You dance with an aunt who asks nothing about your finances. A gift.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -380,
+                "reason": "Wedding trip and present"
+              },
+              {
+                "type": "time",
+                "hours": 24
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 18
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Send a modest gift",
+        "hint": "Costs $45.",
+        "conditions": [["money", ">=", 45]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A thank-you card arrives, with their faces on it, very close up.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -45,
+                "reason": "Wedding present"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Send regrets",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"We'll miss you,\" they write, and mostly mean it.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

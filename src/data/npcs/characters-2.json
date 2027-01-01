@@ -1,0 +1,2056 @@
+[
+  {
+    "id": "bernice",
+    "name": "Bernice Oyelaran",
+    "age": 55,
+    "pronouns": "she",
+    "role": "Department lead at Tamarack",
+    "blurb": "Twenty-two years on the same sales floor. Folds sweaters while she talks and does not look down.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.8,
+      "ambition": 0.3,
+      "patience": 0.8
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 35,
+      "mood": 56
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": true,
+    "help": "work",
+    "goal": {
+      "text": "see her daughter through pharmacy school",
+      "pace": 3.5,
+      "risk": 0.06,
+      "achieved": "watched her daughter get a white coat",
+      "failed": "had to ask her daughter to sit out a year"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 18,
+        "place": "mall"
+      },
+      {
+        "days": "weekend",
+        "from": 10,
+        "to": 14,
+        "place": "market"
+      }
+    ],
+    "links": [
+      {
+        "to": "tobias",
+        "strength": 0.7
+      },
+      {
+        "to": "dolores",
+        "strength": 0.5
+      },
+      {
+        "to": "yolanda",
+        "strength": 0.5
+      },
+      {
+        "to": "gordon",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 4,
+      "hair": 1,
+      "top": 6,
+      "style": "curly"
+    }
+  },
+  {
+    "id": "tobias",
+    "name": "Tobias Kern",
+    "age": 22,
+    "pronouns": "he",
+    "role": "Night stocker at Tamarack",
+    "blurb": "Stocks shelves before dawn and sleeps through everything else. Owns one very serious pair of boots.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.7,
+      "ambition": 0.5,
+      "patience": 0.4
+    },
+    "start": {
+      "met": false,
+      "trust": 38,
+      "affection": 33,
+      "respect": 34,
+      "mood": 50
+    },
+    "employed": true,
+    "romance": true,
+    "canHost": true,
+    "canHire": false,
+    "help": "food",
+    "goal": {
+      "text": "get his own apartment with a door that locks",
+      "pace": 4.5,
+      "risk": 0.1,
+      "achieved": "got a key to his own place",
+      "failed": "spent the deposit on a transmission"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 6,
+        "to": 14,
+        "place": "mall"
+      },
+      {
+        "days": "weekday",
+        "from": 17,
+        "to": 20,
+        "place": "gym"
+      },
+      {
+        "days": "weekend",
+        "from": 13,
+        "to": 18,
+        "place": "park"
+      }
+    ],
+    "links": [
+      {
+        "to": "bernice",
+        "strength": 0.7
+      },
+      {
+        "to": "milo",
+        "strength": 0.6
+      },
+      {
+        "to": "corey",
+        "strength": 0.4
+      },
+      {
+        "to": "jamie",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 2,
+      "top": 1,
+      "style": "short"
+    }
+  },
+  {
+    "id": "hollis",
+    "name": "Hollis Grant",
+    "age": 44,
+    "pronouns": "they",
+    "role": "Shift lead at Bluewell Logistics",
+    "blurb": "Runs the loading dock with a clipboard and a rule that nobody lifts alone.",
+    "traits": {
+      "generosity": 0.5,
+      "honesty": 0.9,
+      "ambition": 0.4,
+      "patience": 0.7
+    },
+    "start": {
+      "met": false,
+      "trust": 36,
+      "affection": 31,
+      "respect": 34,
+      "mood": 54
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": true,
+    "help": "work",
+    "goal": {
+      "text": "get the loading dock a second door and a working heater",
+      "pace": 3.5,
+      "risk": 0.1,
+      "achieved": "got the heater and the door, and a plaque nobody asked for",
+      "failed": "watched the dock budget become a parking lot"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 6,
+        "to": 15,
+        "place": "warehouse"
+      },
+      {
+        "days": "weekend",
+        "from": 9,
+        "to": 12,
+        "place": "gym"
+      }
+    ],
+    "links": [
+      {
+        "to": "marisol",
+        "strength": 0.8
+      },
+      {
+        "to": "ray",
+        "strength": 0.5
+      },
+      {
+        "to": "sunniva",
+        "strength": 0.4
+      },
+      {
+        "to": "marcus",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 0,
+      "top": 0,
+      "style": "short"
+    }
+  },
+  {
+    "id": "marisol",
+    "name": "Marisol Vega",
+    "age": 31,
+    "pronouns": "she",
+    "role": "Forklift operator at Bluewell",
+    "blurb": "Parks a two-ton machine like it is a shopping cart. Studying for a commercial license at lunch.",
+    "traits": {
+      "generosity": 0.5,
+      "honesty": 0.7,
+      "ambition": 0.8,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 36,
+      "affection": 31,
+      "respect": 31,
+      "mood": 52
+    },
+    "employed": true,
+    "romance": true,
+    "canHost": false,
+    "canHire": false,
+    "help": "cash",
+    "goal": {
+      "text": "pass her commercial driving test",
+      "pace": 5,
+      "risk": 0.08,
+      "achieved": "got her commercial license on the first real try",
+      "failed": "ran out of money two lessons short of the test"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 7,
+        "to": 16,
+        "place": "warehouse"
+      },
+      {
+        "days": "weekday",
+        "from": 18,
+        "to": 21,
+        "place": "college"
+      },
+      {
+        "days": "weekend",
+        "from": 11,
+        "to": 15,
+        "place": "market"
+      }
+    ],
+    "links": [
+      {
+        "to": "hollis",
+        "strength": 0.8
+      },
+      {
+        "to": "keisha",
+        "strength": 0.6
+      },
+      {
+        "to": "tasha",
+        "strength": 0.4
+      },
+      {
+        "to": "radek",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 1,
+      "top": 4,
+      "style": "bun"
+    }
+  },
+  {
+    "id": "junie",
+    "name": "Junie Park",
+    "age": 24,
+    "pronouns": "she",
+    "role": "Barista at Halyard Coffee",
+    "blurb": "Remembers every order and most birthdays. Draws the regulars on cup sleeves.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.6,
+      "ambition": 0.6,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 39,
+      "affection": 34,
+      "respect": 33,
+      "mood": 52
+    },
+    "employed": true,
+    "romance": true,
+    "canHost": true,
+    "canHire": false,
+    "help": "food",
+    "goal": {
+      "text": "show her drawings in a real gallery",
+      "pace": 4,
+      "risk": 0.1,
+      "achieved": "hung nine drawings on a gallery wall and sold two",
+      "failed": "got the gallery email that begins \"after careful thought\""
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 7,
+        "to": 15,
+        "place": "cafe"
+      },
+      {
+        "days": "weekend",
+        "from": 11,
+        "to": 17,
+        "place": "park"
+      }
+    ],
+    "links": [
+      {
+        "to": "augustin",
+        "strength": 0.7
+      },
+      {
+        "to": "noemi",
+        "strength": 0.7
+      },
+      {
+        "to": "jamie",
+        "strength": 0.5
+      },
+      {
+        "to": "ana",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 3,
+      "top": 5,
+      "style": "long"
+    }
+  },
+  {
+    "id": "augustin",
+    "name": "Augustin Moreau",
+    "age": 71,
+    "pronouns": "he",
+    "role": "Retired surveyor, cafe regular",
+    "blurb": "Has had the window table since it was a different cafe. Measures things for pleasure.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.9,
+      "ambition": 0.2,
+      "patience": 0.9
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 36,
+      "mood": 57
+    },
+    "employed": false,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "training",
+    "goal": {
+      "text": "finish a hand-drawn map of the old neighborhood",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "finished his map, and the library asked for a copy",
+      "failed": "lost two years of field notes to a leaking roof"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 8,
+        "to": 12,
+        "place": "cafe"
+      },
+      {
+        "days": "all",
+        "from": 14,
+        "to": 17,
+        "place": "park"
+      }
+    ],
+    "links": [
+      {
+        "to": "junie",
+        "strength": 0.7
+      },
+      {
+        "to": "walt",
+        "strength": 0.6
+      },
+      {
+        "to": "hattie",
+        "strength": 0.6
+      },
+      {
+        "to": "gus",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 4,
+      "top": 3,
+      "style": "bald"
+    }
+  },
+  {
+    "id": "delphine",
+    "name": "Delphine Baptiste",
+    "age": 47,
+    "pronouns": "she",
+    "role": "Front desk lead at the Harborlight",
+    "blurb": "Can calm a guest with a broken key card in two sentences. Saves the third for herself.",
+    "traits": {
+      "generosity": 0.5,
+      "honesty": 0.6,
+      "ambition": 0.6,
+      "patience": 0.9
+    },
+    "start": {
+      "met": false,
+      "trust": 36,
+      "affection": 31,
+      "respect": 33,
+      "mood": 57
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": true,
+    "help": "vouch",
+    "goal": {
+      "text": "open a six-room guesthouse of her own",
+      "pace": 3,
+      "risk": 0.1,
+      "achieved": "signed for a guesthouse with six rooms and one good porch",
+      "failed": "lost the guesthouse to a buyer who paid cash"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 7,
+        "to": 15,
+        "place": "hotel"
+      },
+      {
+        "days": "weekend",
+        "from": 7,
+        "to": 13,
+        "place": "hotel"
+      },
+      {
+        "days": "weekday",
+        "from": 18,
+        "to": 20,
+        "place": "restaurant"
+      }
+    ],
+    "links": [
+      {
+        "to": "radek",
+        "strength": 0.7
+      },
+      {
+        "to": "enzo",
+        "strength": 0.6
+      },
+      {
+        "to": "vivienne",
+        "strength": 0.5
+      },
+      {
+        "to": "mei",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 5,
+      "hair": 0,
+      "top": 2,
+      "style": "bun"
+    }
+  },
+  {
+    "id": "radek",
+    "name": "Radek Novak",
+    "age": 38,
+    "pronouns": "he",
+    "role": "Maintenance at the Harborlight",
+    "blurb": "Fixes radiators, showers and, once, a wedding cake. Sends most of his pay home.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.8,
+      "ambition": 0.4,
+      "patience": 0.7
+    },
+    "start": {
+      "met": false,
+      "trust": 39,
+      "affection": 34,
+      "respect": 34,
+      "mood": 54
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "cash",
+    "goal": {
+      "text": "bring his mother over for a long visit",
+      "pace": 4,
+      "risk": 0.08,
+      "achieved": "met his mother at the airport with flowers and too many coats",
+      "failed": "spent the ticket money when her roof gave out"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 8,
+        "to": 17,
+        "place": "hotel"
+      },
+      {
+        "days": "weekend",
+        "from": 9,
+        "to": 13,
+        "place": "market"
+      }
+    ],
+    "links": [
+      {
+        "to": "delphine",
+        "strength": 0.7
+      },
+      {
+        "to": "arturo",
+        "strength": 0.6
+      },
+      {
+        "to": "walt",
+        "strength": 0.4
+      },
+      {
+        "to": "farah",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 0,
+      "top": 0,
+      "style": "short"
+    }
+  },
+  {
+    "id": "priscilla",
+    "name": "Priscilla Huang",
+    "age": 41,
+    "pronouns": "she",
+    "role": "Engineering lead at Copperline Systems",
+    "blurb": "Writes careful software and blunt email. Teaches a free class nobody at her office knows about.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.9,
+      "ambition": 0.5,
+      "patience": 0.4
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 34,
+      "mood": 50
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": true,
+    "help": "training",
+    "goal": {
+      "text": "get a free coding class into the library",
+      "pace": 4,
+      "risk": 0.07,
+      "achieved": "filled the library class, with a waiting list",
+      "failed": "saw the class funding vanish into a \"digital strategy\""
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 18,
+        "place": "tower"
+      },
+      {
+        "days": "weekday",
+        "from": 19,
+        "to": 21,
+        "place": "library"
+      },
+      {
+        "days": "weekend",
+        "from": 10,
+        "to": 13,
+        "place": "cafe"
+      }
+    ],
+    "links": [
+      {
+        "to": "ana",
+        "strength": 0.7
+      },
+      {
+        "to": "keisha",
+        "strength": 0.6
+      },
+      {
+        "to": "simone",
+        "strength": 0.4
+      },
+      {
+        "to": "dashiell",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 0,
+      "top": 7,
+      "style": "short"
+    }
+  },
+  {
+    "id": "dashiell",
+    "name": "Dashiell Frye",
+    "age": 29,
+    "pronouns": "he",
+    "role": "Lobby guard at the tower",
+    "blurb": "Polite to everyone, including the revolving door. Reads about the ocean on slow afternoons.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.7,
+      "ambition": 0.3,
+      "patience": 0.9
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 35,
+      "mood": 57
+    },
+    "employed": true,
+    "romance": true,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "get his diving certificate",
+      "pace": 3.5,
+      "risk": 0.08,
+      "achieved": "got certified and saw an actual octopus",
+      "failed": "sold his secondhand wetsuit to cover rent"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 14,
+        "to": 22,
+        "place": "tower"
+      },
+      {
+        "days": "weekend",
+        "from": 9,
+        "to": 15,
+        "place": "gym"
+      }
+    ],
+    "links": [
+      {
+        "to": "priscilla",
+        "strength": 0.4
+      },
+      {
+        "to": "corey",
+        "strength": 0.7
+      },
+      {
+        "to": "emmett",
+        "strength": 0.5
+      },
+      {
+        "to": "derek",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 2,
+      "top": 1,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "simone",
+    "name": "Simone Adler",
+    "age": 52,
+    "pronouns": "she",
+    "role": "Partner at an accounting firm in the tower",
+    "blurb": "Makes a great deal of money and eats lunch at her desk. Has not taken a whole week off in nine years.",
+    "traits": {
+      "generosity": 0.3,
+      "honesty": 0.8,
+      "ambition": 0.7,
+      "patience": 0.3
+    },
+    "start": {
+      "met": false,
+      "trust": 33,
+      "affection": 28,
+      "respect": 32,
+      "mood": 49
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "vouch",
+    "goal": {
+      "text": "take one month off without the firm falling over",
+      "pace": 3,
+      "risk": 0.1,
+      "achieved": "took the month, and the firm barely noticed, which stung",
+      "failed": "canceled the month off for an audit"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 8,
+        "to": 19,
+        "place": "tower"
+      },
+      {
+        "days": "weekend",
+        "from": 10,
+        "to": 12,
+        "place": "gym"
+      },
+      {
+        "days": "weekend",
+        "from": 19,
+        "to": 21,
+        "place": "restaurant"
+      }
+    ],
+    "links": [
+      {
+        "to": "priscilla",
+        "strength": 0.4
+      },
+      {
+        "to": "vivienne",
+        "strength": 0.6
+      },
+      {
+        "to": "ilse",
+        "strength": 0.5
+      },
+      {
+        "to": "gordon",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 2,
+      "top": 3,
+      "style": "long"
+    }
+  },
+  {
+    "id": "nkechi",
+    "name": "Nkechi Obi",
+    "age": 43,
+    "pronouns": "she",
+    "role": "Charge nurse at Kestrel Ridge",
+    "blurb": "Runs a ward on twelve-hour shifts and a thermos the size of a fire extinguisher.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.9,
+      "ambition": 0.5,
+      "patience": 0.6
+    },
+    "start": {
+      "met": false,
+      "trust": 38,
+      "affection": 33,
+      "respect": 34,
+      "mood": 53
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": true,
+    "help": "work",
+    "goal": {
+      "text": "get her ward staffed the way it is written on paper",
+      "pace": 2.5,
+      "risk": 0.15,
+      "achieved": "got two more nurses on nights and cried in the supply room",
+      "failed": "was told the staffing plan is \"aspirational\""
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 7,
+        "to": 19,
+        "place": "hospital"
+      },
+      {
+        "days": "weekend",
+        "from": 10,
+        "to": 13,
+        "place": "market"
+      }
+    ],
+    "links": [
+      {
+        "to": "emmett",
+        "strength": 0.7
+      },
+      {
+        "to": "ilse",
+        "strength": 0.6
+      },
+      {
+        "to": "theo",
+        "strength": 0.7
+      },
+      {
+        "to": "yolanda",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 5,
+      "hair": 0,
+      "top": 0,
+      "style": "bun"
+    }
+  },
+  {
+    "id": "emmett",
+    "name": "Emmett Salas",
+    "age": 26,
+    "pronouns": "he",
+    "role": "Orderly at Kestrel Ridge, night classes by day",
+    "blurb": "Pushes beds, fetches blankets and is retaking anatomy with real optimism.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.7,
+      "ambition": 0.7,
+      "patience": 0.6
+    },
+    "start": {
+      "met": false,
+      "trust": 39,
+      "affection": 34,
+      "respect": 32,
+      "mood": 53
+    },
+    "employed": true,
+    "romance": true,
+    "canHost": true,
+    "canHire": false,
+    "help": "food",
+    "goal": {
+      "text": "get into nursing school",
+      "pace": 4,
+      "risk": 0.08,
+      "achieved": "got the acceptance letter and read it to a man in traction",
+      "failed": "missed the nursing school cutoff by two points"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 11,
+        "to": 20,
+        "place": "hospital"
+      },
+      {
+        "days": "weekday",
+        "from": 8,
+        "to": 10,
+        "place": "college"
+      },
+      {
+        "days": "weekend",
+        "from": 14,
+        "to": 18,
+        "place": "park"
+      }
+    ],
+    "links": [
+      {
+        "to": "nkechi",
+        "strength": 0.7
+      },
+      {
+        "to": "keisha",
+        "strength": 0.7
+      },
+      {
+        "to": "theo",
+        "strength": 0.5
+      },
+      {
+        "to": "dashiell",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 1,
+      "top": 1,
+      "style": "curly"
+    }
+  },
+  {
+    "id": "ilse",
+    "name": "Ilse Brandt",
+    "age": 63,
+    "pronouns": "she",
+    "role": "Physician at Kestrel Ridge",
+    "blurb": "Thirty years of medicine and a plain way of saying things. Grows orchids, badly.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 1.0,
+      "ambition": 0.2,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 36,
+      "mood": 52
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "retire while her knees still work",
+      "pace": 3,
+      "risk": 0.06,
+      "achieved": "retired, and lasted nine whole days before volunteering",
+      "failed": "put retirement off another two years"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 8,
+        "to": 17,
+        "place": "hospital"
+      },
+      {
+        "days": "weekend",
+        "from": 9,
+        "to": 12,
+        "place": "cafe"
+      }
+    ],
+    "links": [
+      {
+        "to": "nkechi",
+        "strength": 0.6
+      },
+      {
+        "to": "simone",
+        "strength": 0.5
+      },
+      {
+        "to": "augustin",
+        "strength": 0.4
+      },
+      {
+        "to": "percy",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 4,
+      "top": 2,
+      "style": "short"
+    }
+  },
+  {
+    "id": "ramon",
+    "name": "Ramón Ibarra",
+    "age": 50,
+    "pronouns": "he",
+    "role": "Electrical instructor at Stonebridge College",
+    "blurb": "Left the trade after a bad fall and teaches it instead. Carries a burnt fuse to show people.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.8,
+      "ambition": 0.3,
+      "patience": 0.8
+    },
+    "start": {
+      "met": false,
+      "trust": 38,
+      "affection": 33,
+      "respect": 35,
+      "mood": 56
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "training",
+    "goal": {
+      "text": "keep the evening trades program alive",
+      "pace": 3,
+      "risk": 0.15,
+      "achieved": "got the evening program funded for three more years",
+      "failed": "lost the evening program to a \"realignment\""
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 10,
+        "to": 20,
+        "place": "college"
+      },
+      {
+        "days": "weekend",
+        "from": 9,
+        "to": 12,
+        "place": "market"
+      }
+    ],
+    "links": [
+      {
+        "to": "keisha",
+        "strength": 0.7
+      },
+      {
+        "to": "walt",
+        "strength": 0.6
+      },
+      {
+        "to": "ray",
+        "strength": 0.4
+      },
+      {
+        "to": "marisol",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 4,
+      "top": 1,
+      "style": "short"
+    }
+  },
+  {
+    "id": "keisha",
+    "name": "Keisha Dunn",
+    "age": 20,
+    "pronouns": "she",
+    "role": "First-year student at Stonebridge",
+    "blurb": "Full course load, part-time at the library desk, and a spreadsheet for every dollar.",
+    "traits": {
+      "generosity": 0.5,
+      "honesty": 0.8,
+      "ambition": 0.9,
+      "patience": 0.4
+    },
+    "start": {
+      "met": false,
+      "trust": 36,
+      "affection": 31,
+      "respect": 30,
+      "mood": 50
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "transfer to the state university without new debt",
+      "pace": 4,
+      "risk": 0.12,
+      "achieved": "transferred with a scholarship and one duffel bag",
+      "failed": "had to drop a semester when the aid came up short"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 14,
+        "place": "college"
+      },
+      {
+        "days": "weekday",
+        "from": 15,
+        "to": 19,
+        "place": "library"
+      },
+      {
+        "days": "weekend",
+        "from": 12,
+        "to": 16,
+        "place": "cafe"
+      }
+    ],
+    "links": [
+      {
+        "to": "ramon",
+        "strength": 0.7
+      },
+      {
+        "to": "emmett",
+        "strength": 0.7
+      },
+      {
+        "to": "ana",
+        "strength": 0.6
+      },
+      {
+        "to": "marisol",
+        "strength": 0.6
+      }
+    ],
+    "look": {
+      "skin": 4,
+      "hair": 0,
+      "top": 5,
+      "style": "long"
+    }
+  },
+  {
+    "id": "vivienne",
+    "name": "Vivienne Stroud",
+    "age": 58,
+    "pronouns": "she",
+    "role": "Broker at Porchlight Realty",
+    "blurb": "Calls every closet \"generous.\" Will tell you about the roof if you ask the right way.",
+    "traits": {
+      "generosity": 0.4,
+      "honesty": 0.5,
+      "ambition": 0.8,
+      "patience": 0.6
+    },
+    "start": {
+      "met": false,
+      "trust": 34,
+      "affection": 29,
+      "respect": 31,
+      "mood": 53
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": true,
+    "help": "vouch",
+    "goal": {
+      "text": "sell the listing nobody will touch",
+      "pace": 4,
+      "risk": 0.1,
+      "achieved": "sold the house with the sideways stairs",
+      "failed": "saw the impossible listing go to a rival who painted the door"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 18,
+        "place": "realty"
+      },
+      {
+        "days": "weekend",
+        "from": 11,
+        "to": 15,
+        "place": "realty"
+      },
+      {
+        "days": "weekday",
+        "from": 19,
+        "to": 21,
+        "place": "restaurant"
+      }
+    ],
+    "links": [
+      {
+        "to": "delphine",
+        "strength": 0.5
+      },
+      {
+        "to": "simone",
+        "strength": 0.6
+      },
+      {
+        "to": "gus",
+        "strength": 0.6
+      },
+      {
+        "to": "gordon",
+        "strength": 0.7
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 3,
+      "top": 6,
+      "style": "curly"
+    }
+  },
+  {
+    "id": "percy",
+    "name": "Percy Lachance",
+    "age": 65,
+    "pronouns": "he",
+    "role": "Stage manager at the Marigold",
+    "blurb": "Has called eight thousand cues and lost his temper at perhaps four. Keeps cough drops for the company.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.8,
+      "ambition": 0.2,
+      "patience": 0.9
+    },
+    "start": {
+      "met": false,
+      "trust": 39,
+      "affection": 34,
+      "respect": 36,
+      "mood": 57
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": true,
+    "help": "food",
+    "goal": {
+      "text": "get the theater a roof that does not rain on the second act",
+      "pace": 3,
+      "risk": 0.12,
+      "achieved": "got the roof fixed and ran a dry second act",
+      "failed": "put a bucket in row F and printed it in the program"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 13,
+        "to": 22,
+        "place": "theater"
+      },
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 11,
+        "place": "cafe"
+      }
+    ],
+    "links": [
+      {
+        "to": "noemi",
+        "strength": 0.8
+      },
+      {
+        "to": "augustin",
+        "strength": 0.5
+      },
+      {
+        "to": "jamie",
+        "strength": 0.5
+      },
+      {
+        "to": "ilse",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 4,
+      "top": 0,
+      "style": "bald"
+    }
+  },
+  {
+    "id": "noemi",
+    "name": "Noemi Sato",
+    "age": 28,
+    "pronouns": "she",
+    "role": "Actor, sells concessions at the Marigold",
+    "blurb": "Understudies two roles and sells popcorn in full voice between them.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.5,
+      "ambition": 0.9,
+      "patience": 0.4
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 30,
+      "mood": 50
+    },
+    "employed": true,
+    "romance": true,
+    "canHost": true,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "land one paying role that covers rent",
+      "pace": 4,
+      "risk": 0.12,
+      "achieved": "signed a contract that paid for six months of rent",
+      "failed": "lost the role to someone who already had a headshot budget"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 15,
+        "to": 22,
+        "place": "theater"
+      },
+      {
+        "days": "weekday",
+        "from": 10,
+        "to": 12,
+        "place": "gym"
+      },
+      {
+        "days": "weekend",
+        "from": 11,
+        "to": 14,
+        "place": "cafe"
+      }
+    ],
+    "links": [
+      {
+        "to": "percy",
+        "strength": 0.8
+      },
+      {
+        "to": "junie",
+        "strength": 0.7
+      },
+      {
+        "to": "jamie",
+        "strength": 0.6
+      },
+      {
+        "to": "yolanda",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 0,
+      "top": 4,
+      "style": "long"
+    }
+  },
+  {
+    "id": "enzo",
+    "name": "Enzo Bellandi",
+    "age": 54,
+    "pronouns": "he",
+    "role": "Chef and owner of The Juniper Table",
+    "blurb": "Loud in the kitchen, soft at the back door, where he leaves wrapped plates.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.7,
+      "ambition": 0.6,
+      "patience": 0.2
+    },
+    "start": {
+      "met": false,
+      "trust": 39,
+      "affection": 34,
+      "respect": 33,
+      "mood": 47
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": true,
+    "help": "food",
+    "goal": {
+      "text": "earn a good review from the city paper",
+      "pace": 4,
+      "risk": 0.1,
+      "achieved": "got the review, and has it laminated twice",
+      "failed": "read a review that praised the chairs"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 11,
+        "to": 22,
+        "place": "restaurant"
+      },
+      {
+        "days": "weekday",
+        "from": 7,
+        "to": 9,
+        "place": "market"
+      }
+    ],
+    "links": [
+      {
+        "to": "mei",
+        "strength": 0.7
+      },
+      {
+        "to": "yolanda",
+        "strength": 0.8
+      },
+      {
+        "to": "delphine",
+        "strength": 0.6
+      },
+      {
+        "to": "farah",
+        "strength": 0.6
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 0,
+      "top": 0,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "yolanda",
+    "name": "Yolanda Ferris",
+    "age": 35,
+    "pronouns": "she",
+    "role": "Server at The Juniper Table",
+    "blurb": "Carries four plates and a grudge against split checks. Two kids and a color-coded calendar.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.8,
+      "ambition": 0.6,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 33,
+      "mood": 52
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "work",
+    "goal": {
+      "text": "get off double shifts and be home for bedtime",
+      "pace": 3.5,
+      "risk": 0.1,
+      "achieved": "moved to days and read every bedtime story for a month",
+      "failed": "picked up a third double when the rent went up"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 11,
+        "to": 21,
+        "place": "restaurant"
+      },
+      {
+        "days": "weekend",
+        "from": 9,
+        "to": 12,
+        "place": "park"
+      }
+    ],
+    "links": [
+      {
+        "to": "enzo",
+        "strength": 0.8
+      },
+      {
+        "to": "bernice",
+        "strength": 0.5
+      },
+      {
+        "to": "nkechi",
+        "strength": 0.4
+      },
+      {
+        "to": "noemi",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 5,
+      "hair": 1,
+      "top": 2,
+      "style": "bun"
+    }
+  },
+  {
+    "id": "corey",
+    "name": "Corey Mbatha",
+    "age": 33,
+    "pronouns": "he",
+    "role": "Trainer at the gym",
+    "blurb": "Counts your reps and his own debts with the same cheerful voice.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.6,
+      "ambition": 0.8,
+      "patience": 0.6
+    },
+    "start": {
+      "met": false,
+      "trust": 38,
+      "affection": 33,
+      "respect": 31,
+      "mood": 53
+    },
+    "employed": true,
+    "romance": true,
+    "canHost": false,
+    "canHire": false,
+    "help": "training",
+    "goal": {
+      "text": "open a free Saturday class in the park",
+      "pace": 4.5,
+      "risk": 0.08,
+      "achieved": "got thirty people stretching in the park on a Saturday",
+      "failed": "canceled the park class when the permit fee doubled"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 6,
+        "to": 14,
+        "place": "gym"
+      },
+      {
+        "days": "weekend",
+        "from": 8,
+        "to": 11,
+        "place": "park"
+      },
+      {
+        "days": "weekend",
+        "from": 13,
+        "to": 18,
+        "place": "gym"
+      }
+    ],
+    "links": [
+      {
+        "to": "tobias",
+        "strength": 0.4
+      },
+      {
+        "to": "dashiell",
+        "strength": 0.7
+      },
+      {
+        "to": "hattie",
+        "strength": 0.5
+      },
+      {
+        "to": "theo",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 4,
+      "hair": 0,
+      "top": 3,
+      "style": "bald"
+    }
+  },
+  {
+    "id": "sunniva",
+    "name": "Sunniva Dahl",
+    "age": 45,
+    "pronouns": "she",
+    "role": "Cargo supervisor at the airport",
+    "blurb": "Knows where every crate is and has been to none of the places they go.",
+    "traits": {
+      "generosity": 0.5,
+      "honesty": 0.9,
+      "ambition": 0.3,
+      "patience": 0.7
+    },
+    "start": {
+      "met": false,
+      "trust": 36,
+      "affection": 31,
+      "respect": 35,
+      "mood": 54
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": true,
+    "help": "work",
+    "goal": {
+      "text": "finally take the flight to see her brother",
+      "pace": 3.5,
+      "risk": 0.07,
+      "achieved": "got on a plane and saw her brother for the first time in eight years",
+      "failed": "gave up the leave to cover a strike week"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 5,
+        "to": 14,
+        "place": "airport"
+      },
+      {
+        "days": "weekend",
+        "from": 16,
+        "to": 19,
+        "place": "restaurant"
+      }
+    ],
+    "links": [
+      {
+        "to": "hollis",
+        "strength": 0.6
+      },
+      {
+        "to": "arturo",
+        "strength": 0.8
+      },
+      {
+        "to": "enzo",
+        "strength": 0.3
+      },
+      {
+        "to": "marcus",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 2,
+      "top": 7,
+      "style": "short"
+    }
+  },
+  {
+    "id": "arturo",
+    "name": "Arturo Quintero",
+    "age": 62,
+    "pronouns": "he",
+    "role": "Airport shuttle driver",
+    "blurb": "Drives the same loop eighty times a day and has heard where everyone is going.",
+    "traits": {
+      "generosity": 0.9,
+      "honesty": 0.8,
+      "ambition": 0.2,
+      "patience": 0.9
+    },
+    "start": {
+      "met": false,
+      "trust": 40,
+      "affection": 35,
+      "respect": 36,
+      "mood": 57
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": true,
+    "canHire": false,
+    "help": "cash",
+    "goal": {
+      "text": "pay off the last of his house",
+      "pace": 3.5,
+      "risk": 0.08,
+      "achieved": "burned a photocopy of his mortgage in the yard",
+      "failed": "refinanced, and started the count again"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 6,
+        "to": 15,
+        "place": "airport"
+      },
+      {
+        "days": "weekend",
+        "from": 9,
+        "to": 12,
+        "place": "bus_stop"
+      },
+      {
+        "days": "weekend",
+        "from": 15,
+        "to": 19,
+        "place": "park"
+      }
+    ],
+    "links": [
+      {
+        "to": "sunniva",
+        "strength": 0.8
+      },
+      {
+        "to": "radek",
+        "strength": 0.6
+      },
+      {
+        "to": "dolores",
+        "strength": 0.4
+      },
+      {
+        "to": "hattie",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 4,
+      "top": 2,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "hattie",
+    "name": "Hattie Broome",
+    "age": 78,
+    "pronouns": "she",
+    "role": "Retired bus dispatcher",
+    "blurb": "Holds court on the second bench in the park. Knows the timetable of everyone.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.6,
+      "ambition": 0.1,
+      "patience": 0.8
+    },
+    "start": {
+      "met": false,
+      "trust": 39,
+      "affection": 34,
+      "respect": 37,
+      "mood": 56
+    },
+    "employed": false,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "address",
+    "goal": {
+      "text": "get a shelter and a bench at the Alder Street stop",
+      "pace": 3,
+      "risk": 0.1,
+      "achieved": "sat on the new bench at the Alder Street stop, first and longest",
+      "failed": "was told the bench request is \"under review\" again"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 9,
+        "to": 13,
+        "place": "park"
+      },
+      {
+        "days": "weekday",
+        "from": 14,
+        "to": 17,
+        "place": "bus_stop"
+      }
+    ],
+    "links": [
+      {
+        "to": "augustin",
+        "strength": 0.6
+      },
+      {
+        "to": "dolores",
+        "strength": 0.6
+      },
+      {
+        "to": "arturo",
+        "strength": 0.5
+      },
+      {
+        "to": "milo",
+        "strength": 0.6
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 4,
+      "top": 4,
+      "style": "curly"
+    }
+  },
+  {
+    "id": "milo",
+    "name": "Milo Strand",
+    "age": 19,
+    "pronouns": "they",
+    "role": "Bike courier",
+    "blurb": "Delivers lunches across town at alarming speed and fixes their own chain at red lights.",
+    "traits": {
+      "generosity": 0.5,
+      "honesty": 0.6,
+      "ambition": 0.7,
+      "patience": 0.3
+    },
+    "start": {
+      "met": false,
+      "trust": 36,
+      "affection": 31,
+      "respect": 32,
+      "mood": 49
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "buy a cargo bike and work for themself",
+      "pace": 5,
+      "risk": 0.15,
+      "achieved": "rolled out on a cargo bike with their own name on the box",
+      "failed": "had the cargo bike fund eaten by a bent wheel and a fine"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 11,
+        "to": 19,
+        "place": "bus_stop"
+      },
+      {
+        "days": "weekend",
+        "from": 10,
+        "to": 14,
+        "place": "park"
+      }
+    ],
+    "links": [
+      {
+        "to": "tobias",
+        "strength": 0.6
+      },
+      {
+        "to": "hattie",
+        "strength": 0.6
+      },
+      {
+        "to": "walt",
+        "strength": 0.4
+      },
+      {
+        "to": "junie",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 2,
+      "top": 1,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "farah",
+    "name": "Farah Haddad",
+    "age": 39,
+    "pronouns": "she",
+    "role": "Runs a produce stall at the market",
+    "blurb": "Up at four for the wholesale lot. Gives bruised fruit away with a straight face.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.8,
+      "ambition": 0.6,
+      "patience": 0.7
+    },
+    "start": {
+      "met": false,
+      "trust": 39,
+      "affection": 34,
+      "respect": 33,
+      "mood": 54
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": true,
+    "canHire": false,
+    "help": "food",
+    "goal": {
+      "text": "turn her stall into a proper shop",
+      "pace": 3.5,
+      "risk": 0.12,
+      "achieved": "unlocked the door of her own grocery",
+      "failed": "lost the shop lease to a phone store"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 7,
+        "to": 17,
+        "place": "market"
+      },
+      {
+        "days": "weekday",
+        "from": 18,
+        "to": 20,
+        "place": "library"
+      }
+    ],
+    "links": [
+      {
+        "to": "enzo",
+        "strength": 0.6
+      },
+      {
+        "to": "radek",
+        "strength": 0.4
+      },
+      {
+        "to": "mei",
+        "strength": 0.5
+      },
+      {
+        "to": "keisha",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 1,
+      "top": 6,
+      "style": "long"
+    }
+  },
+  {
+    "id": "gordon",
+    "name": "Gordon Pike",
+    "age": 48,
+    "pronouns": "he",
+    "role": "Loan officer at the bank",
+    "blurb": "Says no for a living and hates it. Explains exactly why, with a pen.",
+    "traits": {
+      "generosity": 0.4,
+      "honesty": 0.9,
+      "ambition": 0.5,
+      "patience": 0.8
+    },
+    "start": {
+      "met": false,
+      "trust": 34,
+      "affection": 29,
+      "respect": 34,
+      "mood": 56
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "start a small-loan program the bank will not quietly kill",
+      "pace": 3,
+      "risk": 0.15,
+      "achieved": "got the small-loan program past its first year",
+      "failed": "watched the program get renamed, then removed"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 17,
+        "place": "bank"
+      },
+      {
+        "days": "weekend",
+        "from": 10,
+        "to": 13,
+        "place": "market"
+      }
+    ],
+    "links": [
+      {
+        "to": "vivienne",
+        "strength": 0.7
+      },
+      {
+        "to": "simone",
+        "strength": 0.4
+      },
+      {
+        "to": "tasha",
+        "strength": 0.5
+      },
+      {
+        "to": "farah",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 1,
+      "top": 3,
+      "style": "short"
+    }
+  }
+]

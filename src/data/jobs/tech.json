@@ -1,0 +1,105 @@
+[
+  {
+    "id": "help_desk",
+    "track": "tech",
+    "level": 1,
+    "title": "Help desk trainee",
+    "employer": "Copperline Systems",
+    "wageKey": "office_clerk",
+    "place": "tower",
+    "days": [0, 1, 2, 3, 4],
+    "startHour": 9,
+    "hours": 8,
+    "requires": {
+      "items": ["id_card", "work_clothes", "phone"],
+      "skills": {
+        "technical": 28
+      },
+      "trackDays": 0,
+      "address": true
+    },
+    "mainSkill": "technical",
+    "skillGains": {
+      "technical": 0.35,
+      "people": 0.12
+    },
+    "strain": {
+      "sleep": -0.9,
+      "food": -0.5,
+      "hygiene": -0.8,
+      "calm": -0.7,
+      "health": 0
+    },
+    "openings": 0.24,
+    "layoffRisk": 0.035
+  },
+  {
+    "id": "it_support",
+    "track": "tech",
+    "level": 2,
+    "title": "IT support specialist",
+    "employer": "Copperline Systems",
+    "wageKey": "it_support",
+    "place": "tower",
+    "days": [0, 1, 2, 3, 4],
+    "startHour": 9,
+    "hours": 8,
+    "requires": {
+      "items": ["id_card", "work_clothes", "phone"],
+      "skills": {
+        "technical": 48,
+        "people": 24
+      },
+      "trackDays": 220,
+      "address": true
+    },
+    "mainSkill": "technical",
+    "skillGains": {
+      "technical": 0.3,
+      "people": 0.1
+    },
+    "strain": {
+      "sleep": -1,
+      "food": -0.5,
+      "hygiene": -0.8,
+      "calm": -0.7,
+      "health": 0
+    },
+    "openings": 0.25,
+    "layoffRisk": 0.035
+  },
+  {
+    "id": "software_developer",
+    "track": "tech",
+    "level": 3,
+    "title": "Software developer",
+    "employer": "Copperline Systems",
+    "wageKey": "software_developer",
+    "place": "tower",
+    "days": [0, 1, 2, 3, 4],
+    "startHour": 9,
+    "hours": 9,
+    "requires": {
+      "items": ["id_card", "work_clothes", "phone"],
+      "skills": {
+        "technical": 74,
+        "people": 30
+      },
+      "trackDays": 700,
+      "address": true
+    },
+    "mainSkill": "technical",
+    "skillGains": {
+      "technical": 0.18
+    },
+    "strain": {
+      "sleep": -1.2,
+      "food": -0.5,
+      "hygiene": -0.8,
+      "calm": -0.9,
+      "health": 0
+    },
+    "openings": 0.08,
+    "layoffRisk": 0.045
+  }
+]

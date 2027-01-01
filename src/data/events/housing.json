@@ -1,0 +1,1219 @@
+[
+  {
+    "id": "lost_locker",
+    "category": "housing",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [["housing", "==", "shelter"]],
+    "npc": null,
+    "title": "New locker rules",
+    "text": "The shelter is emptying lockers at noon today. A laminated sign says this was announced. The sign is the announcement.",
+    "choices": [
+      {
+        "label": "Be there to clear it",
+        "hint": "Costs 3 hours. Keep your things.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You retrieve your whole estate in one bag.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Risk it",
+        "hint": "Keep your hours. Your things may go.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Someone kind held your bag back.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Gone: clean clothes, a charger, a photo. You stand at the empty locker a while.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -14
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -20
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bed_lottery",
+    "category": "housing",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [
+      ["housing", "in", ["street", "shelter"]],
+      ["npc.dolores.met", "==", true],
+      ["npc.dolores.gone", "==", false]
+    ],
+    "npc": "dolores",
+    "title": "A long-stay bed",
+    "text": "Dolores has one reserved bed opening for thirty days: same cot, every night, no queue. It comes with a case plan and a curfew.",
+    "choices": [
+      {
+        "label": "Put your name in",
+        "hint": "You may get it. Much better sleep if you do.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The cot is yours. You sleep knowing where.",
+            "effects": [
+              {
+                "type": "flag",
+                "flag": "held_bed",
+                "value": 30
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 20
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 12
+              },
+              {
+                "type": "relationship",
+                "npc": "dolores",
+                "trust": 4
+              },
+              {
+                "type": "remember",
+                "npc": "dolores",
+                "kind": "showed_up",
+                "weight": 0.3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Someone older gets it. Dolores writes your name first for next time.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              },
+              {
+                "type": "relationship",
+                "npc": "dolores",
+                "trust": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Keep your freedom",
+        "hint": "No curfew. Keep queueing.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You remain a free agent of the sidewalk queue.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sweep_notice",
+    "category": "housing",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 75,
+    "once": false,
+    "conditions": [["housing", "==", "street"]],
+    "npc": null,
+    "title": "Orange paper",
+    "text": "Orange notices on every pole: the sidewalk will be \"cleared\" today. Cleared into what is not specified.",
+    "choices": [
+      {
+        "label": "Move early with everything",
+        "hint": "Lose 4 hours and some sleep. Keep your things.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You are gone before the trucks. It is an odd thing to win.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Help others move too",
+        "hint": "8 hours. Costs you; people remember.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Carts, tents, a cat in a box. Someone will remember your back doing this.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 8
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -10
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "relationship",
+                "npc": "marcus",
+                "trust": 8,
+                "affection": 8
+              },
+              {
+                "type": "remember",
+                "npc": "marcus",
+                "kind": "helped",
+                "weight": 0.6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Stay put",
+        "hint": "Keep your day. You may lose belongings.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The trucks are late and then they skip your end.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "You keep what you can carry. The rest goes in the truck.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -16
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -18
+              },
+              {
+                "type": "moment",
+                "text": "Lost a bag of everything to a sidewalk sweep.",
+                "weight": 30
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "couch_tension",
+    "category": "housing",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [["housing", "==", "couch"]],
+    "npc": null,
+    "title": "The third coffee mug",
+    "text": "Your host is being very polite. Very, very polite. There is now a note on the milk.",
+    "choices": [
+      {
+        "label": "Buy groceries for the house",
+        "hint": "Costs $35. Eases the air.",
+        "conditions": [["money", ">=", 35]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The note comes down. The milk is shared once more.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -35,
+                "reason": "Groceries for your host"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 12
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Deep-clean the place",
+        "hint": "4 hours, no money. Usually eases things.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You find a remote that was mourned in the spring.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "You move something that was where it was on purpose.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Pretend not to notice",
+        "hint": "Free. It will come up again.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The note gets a second line.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              },
+              {
+                "type": "schedule",
+                "event": "couch_talk",
+                "minDays": 7,
+                "maxDays": 20
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "couch_talk",
+    "category": "housing",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [["housing", "==", "couch"]],
+    "npc": null,
+    "title": "\"Can we talk?\"",
+    "text": "The milk note went unanswered. Your host sits on the arm of your bed, which is their couch. \"I need to know what the plan is.\"",
+    "choices": [
+      {
+        "label": "Offer a date and some money",
+        "hint": "Costs $50. Clears the air.",
+        "conditions": [["money", ">=", 50]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You name a day. There is a nod, and the kettle goes on.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -50,
+                "reason": "Toward the bills"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Ask for more time",
+        "hint": "Free. It weighs on you.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Okay,\" says your host, and it is not very okay.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -12
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "motel_hike",
+    "category": "housing",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [["housing", "==", "motel"]],
+    "npc": null,
+    "title": "The rate lock",
+    "text": "A slip under the door: rates may rise \"to reflect the market\". A rate lock can be yours for a fee. The market has not fixed your heater.",
+    "choices": [
+      {
+        "label": "Pay for the rate lock",
+        "hint": "A $90 fee. Buys some peace of mind.",
+        "conditions": [["money", ">=", 90]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The clerk takes it and draws a smiley on the receipt. Menacing.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -90,
+                "reason": "Motel rate lock fee"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Haggle with the clerk",
+        "hint": "1 hour. Might soften it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You mention the heater. They discover a loyalty discount.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The clerk has a laminated card about haggling.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ignore the slip",
+        "hint": "Free. The worry wears on you.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You listen for more slips under the door.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roommate_bill",
+    "category": "housing",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [["housing", "==", "shared_room"]],
+    "npc": null,
+    "title": "Whose electricity?",
+    "text": "The power bill has arrived and your roommate has made a chart. In the chart you use most of the sun.",
+    "choices": [
+      {
+        "label": "Pay the chart",
+        "hint": "Costs $45. Peace.",
+        "conditions": [["money", ">=", 45]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Peace, at a markup.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -45,
+                "reason": "Share of power bill"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Make a better chart",
+        "hint": "2 hours. Fairer, maybe frostier.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Your chart has colors. They concede the point.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Two charts now, and a cold week.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ignore it",
+        "hint": "Free now. Hurts your name and credit.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The bill goes late with your name on it.",
+            "effects": [
+              {
+                "type": "credit",
+                "amount": -12
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "leak_report",
+    "category": "housing",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [["housing", "in", ["studio", "one_bedroom"]]],
+    "npc": null,
+    "title": "Water from above",
+    "text": "A brown stain over the bed is growing into the shape of a smaller, worse state.",
+    "choices": [
+      {
+        "label": "Report it in writing",
+        "hint": "1 hour. Creates a record.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You send a dated photo to Gus. A paper trail is born.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "flag",
+                "flag": "leak_record",
+                "value": 1
+              },
+              {
+                "type": "schedule",
+                "event": "leak_followup",
+                "minDays": 5,
+                "maxDays": 20
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Put a pot under it",
+        "hint": "Free. It may come down later.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Plink.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -6
+              },
+              {
+                "type": "schedule",
+                "event": "ceiling_down",
+                "minDays": 15,
+                "maxDays": 40
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "leak_followup",
+    "category": "housing",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [["housing", "in", ["studio", "one_bedroom"]]],
+    "npc": null,
+    "title": "About your photo",
+    "text": "Gus got your dated photo of the ceiling. He has a rule for this. The rule is that photos make him act.",
+    "choices": [
+      {
+        "label": "Take the day to let the plumber in",
+        "hint": "6 hours. Fixed, no cost.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The pipe is replaced. Gus says \"documented\" like a swear word.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 6
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              },
+              {
+                "type": "relationship",
+                "npc": "gus",
+                "respect": 8
+              },
+              {
+                "type": "remember",
+                "npc": "gus",
+                "kind": "good_tenant",
+                "weight": 0.4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Leave the key under the mat",
+        "hint": "No time lost. Small risk.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It's fixed by evening.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It's fixed. So is your window, open all day. A few things walk off.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ceiling_down",
+    "category": "housing",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [["housing", "in", ["studio", "one_bedroom"]]],
+    "npc": null,
+    "title": "The pot was not enough",
+    "text": "The stain you put a pot under has arrived in person, along with much of the ceiling.",
+    "choices": [
+      {
+        "label": "Replace your things and move on",
+        "hint": "Costs $160.",
+        "conditions": [["money", ">=", 160]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Bedding, a lamp, one shoe of sentimental value.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -160,
+                "reason": "Water damage"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Fight Gus for it",
+        "hint": "8 hours of forms. May recover costs.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The county inspector uses the word \"negligent\". Gus pays.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 8
+              },
+              {
+                "type": "money",
+                "amount": 120,
+                "reason": "Damage settlement"
+              },
+              {
+                "type": "relationship",
+                "npc": "gus",
+                "affection": -12,
+                "respect": 6
+              },
+              {
+                "type": "remember",
+                "npc": "gus",
+                "kind": "complained",
+                "weight": -0.3
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Without a written report it's your word against his toolbox.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 8
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -12
+              },
+              {
+                "type": "relationship",
+                "npc": "gus",
+                "affection": -8
+              },
+              {
+                "type": "remember",
+                "npc": "gus",
+                "kind": "complained",
+                "weight": -0.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Sleep around the hole",
+        "hint": "Free. Bad for health and sleep.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You learn which side of the bed is weatherproof.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -10
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -15
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rent_outpaces",
+    "category": "housing",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["housing", "in", ["studio", "one_bedroom"]],
+      ["day", ">=", 120]
+    ],
+    "npc": null,
+    "title": "The renewal letter",
+    "text": "The new lease is up by more than your pay went up all year. You check the math twice. Rent sprinted; wages are still tying their shoes.",
+    "choices": [
+      {
+        "label": "Sign it",
+        "hint": "Costs $180 up front. Stay put.",
+        "conditions": [["money", ">=", 180]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You sign. The pen is the landlord's and he takes it back.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -180,
+                "reason": "Lease renewal difference"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Negotiate with evidence",
+        "hint": "4 hours of comparing. May save money.",
+        "conditions": [["money", ">=", 180]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Three listings and a straight face. The increase shrinks.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "money",
+                "amount": -60,
+                "reason": "Smaller increase"
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "\"Then take one of those,\" says the letting office. Two are already gone.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "money",
+                "amount": -180,
+                "reason": "Lease renewal difference"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Decide next month",
+        "hint": "No cost today. The worry stays.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The letter sits on the table, facing up.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -12
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alder_inspection",
+    "category": "housing",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 120,
+    "once": false,
+    "conditions": [
+      ["housing", "in", ["studio", "one_bedroom"]],
+      ["npc.gus.met", "==", true],
+      ["npc.gus.gone", "==", false]
+    ],
+    "npc": "gus",
+    "title": "Surprise inspection",
+    "text": "Gus will inspect this afternoon. His rules include no hotplates, no candles and no \"atmosphere\".",
+    "choices": [
+      {
+        "label": "Tidy everything",
+        "hint": "3 hours. A good mark as tenant.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "He checks behind the door and finds, to his distress, nothing.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "relationship",
+                "npc": "gus",
+                "trust": 8,
+                "respect": 8
+              },
+              {
+                "type": "remember",
+                "npc": "gus",
+                "kind": "good_tenant",
+                "weight": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Hide the hotplate and hope",
+        "hint": "Free. A fine if he finds it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "He never looks in the oven. Nobody does.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "He looks in the oven. That's a fee and a speech.",
+            "effects": [
+              {
+                "type": "debt",
+                "kind": "bill",
+                "amount": 75,
+                "label": "Lease violation fee"
+              },
+              {
+                "type": "relationship",
+                "npc": "gus",
+                "trust": -8
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "address_letter",
+    "category": "housing",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["housing", "in", ["street", "shelter", "couch", "motel", "shared_room"]],
+      ["npc.priya.met", "==", true],
+      ["npc.priya.gone", "==", false]
+    ],
+    "npc": "priya",
+    "title": "Proof of address",
+    "text": "A $40 refund needs proof of address. To get proof of address you need a bill. To get a bill you need an address.",
+    "choices": [
+      {
+        "label": "Ask Priya for an agency letter",
+        "hint": "3 hours at the county office. Gets you the $40.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Priya prints one, stamps it and says \"there is a form for having no form.\"",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "money",
+                "amount": 40,
+                "reason": "Refund released"
+              },
+              {
+                "type": "flag",
+                "flag": "address_letter",
+                "value": 1
+              },
+              {
+                "type": "relationship",
+                "npc": "priya",
+                "trust": 5
+              },
+              {
+                "type": "remember",
+                "npc": "priya",
+                "kind": "showed_up",
+                "weight": 0.3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The printer is down. She writes it by hand and stamps it harder.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 5
+              },
+              {
+                "type": "money",
+                "amount": 40,
+                "reason": "Refund released"
+              },
+              {
+                "type": "flag",
+                "flag": "address_letter",
+                "value": 1
+              },
+              {
+                "type": "relationship",
+                "npc": "priya",
+                "trust": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Try the post office",
+        "hint": "2 hours. It will not help.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You learn about a second form, which requires the first.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -7
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Give up for today",
+        "hint": "Free. Nothing changes.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The loop remains undefeated.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

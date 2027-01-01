@@ -1,0 +1,29 @@
+{
+  "appId": "game.american-dream.day-one",
+  "productName": "American Dream",
+  "directories": { "output": "release" },
+  "files": [
+    "dist/**",
+    "dist-desktop/*.cjs",
+    "package.json",
+    "LICENSE",
+    "THIRD-PARTY-LICENSES.txt",
+    "!node_modules/**"
+  ],
+  "electronLanguages": ["en-US"],
+  "npmRebuild": false,
+  "win": { "target": ["nsis", "portable"], "icon": "dist-desktop/icon.png" },
+  "linux": {
+    "target": ["tar.gz"],
+    "icon": "dist-desktop/icon.png",
+    "category": "Game",
+    "executableName": "american-dream",
+    "artifactName": "American-Dream-Linux-${version}.${ext}"
+  },
+  "nsis": {
+    "oneClick": true,
+    "perMachine": false,
+    "artifactName": "American-Dream-Setup-${version}.${ext}"
+  },
+  "portable": { "artifactName": "American-Dream-Portable-${version}.${ext}" }
+}

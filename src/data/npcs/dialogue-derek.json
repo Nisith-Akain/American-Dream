@@ -1,0 +1,108 @@
+[
+  {
+    "id": "derek_greet_1",
+    "npc": "derek",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey, champ. Early today? Me, earlier."
+  },
+  {
+    "id": "derek_greet_2",
+    "npc": "derek",
+    "intent": "greet",
+    "conditions": [],
+    "text": "{player}! Still at it. Love that for you."
+  },
+  {
+    "id": "derek_greet_3",
+    "npc": "derek",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Can't talk long, somebody important might walk past."
+  },
+  {
+    "id": "derek_greet_warm_1",
+    "npc": "derek",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Honestly? You're alright. Don't quote me, I'll deny it."
+  },
+  {
+    "id": "derek_greet_warm_2",
+    "npc": "derek",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I put your name in for a thing. Under mine, but in."
+  },
+  {
+    "id": "derek_greet_cold_1",
+    "npc": "derek",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Oh. It's you."
+  },
+  {
+    "id": "derek_greet_cold_2",
+    "npc": "derek",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Busy. Visibly."
+  },
+  {
+    "id": "derek_chat_1",
+    "npc": "derek",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I've got a system. It's mostly standing near the manager."
+  },
+  {
+    "id": "derek_chat_2",
+    "npc": "derek",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I don't take credit. Credit gets left around and I tidy it."
+  },
+  {
+    "id": "derek_chat_3",
+    "npc": "derek",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Networking is just remembering birthdays of people who can promote you."
+  },
+  {
+    "id": "derek_chat_4",
+    "npc": "derek",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I read half a leadership book. The top half of each page."
+  },
+  {
+    "id": "derek_goal_1",
+    "npc": "derek",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Manager by spring. I've already picked the lanyard."
+  },
+  {
+    "id": "derek_goal_2",
+    "npc": "derek",
+    "intent": "goal",
+    "conditions": [],
+    "text": "It's between me and somebody. I won't say who. It's you."
+  },
+  {
+    "id": "derek_economy_1",
+    "npc": "derek",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Cuts coming? Then be seen. Carry a clipboard. Nobody fires a clipboard."
+  },
+  {
+    "id": "derek_memory_called_out_1",
+    "npc": "derek",
+    "intent": "memory",
+    "memory": "called_out",
+    "conditions": [],
+    "text": "{month}. You had a FILE. Who keeps a file?"
+  }
+]

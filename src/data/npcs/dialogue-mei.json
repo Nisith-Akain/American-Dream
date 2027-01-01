@@ -1,0 +1,116 @@
+[
+  {
+    "id": "mei_greet_1",
+    "npc": "mei",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Sit anywhere. Not there. That one wobbles."
+  },
+  {
+    "id": "mei_greet_2",
+    "npc": "mei",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Coffee? Good, it's the only thing that's ready."
+  },
+  {
+    "id": "mei_greet_3",
+    "npc": "mei",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hold that door, it's eating my heat."
+  },
+  {
+    "id": "mei_greet_warm_1",
+    "npc": "mei",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I made too much of the soup. You will help me with this problem."
+  },
+  {
+    "id": "mei_greet_warm_2",
+    "npc": "mei",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Your stool is free. I chased a man off it."
+  },
+  {
+    "id": "mei_greet_cold_1",
+    "npc": "mei",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Order at the counter."
+  },
+  {
+    "id": "mei_greet_cold_2",
+    "npc": "mei",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "We're busy. Even if it doesn't look it."
+  },
+  {
+    "id": "mei_chat_1",
+    "npc": "mei",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Eleven tables. I've named the wobbly ones."
+  },
+  {
+    "id": "mei_chat_2",
+    "npc": "mei",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The supplier calls it a fuel charge. He lives four blocks away."
+  },
+  {
+    "id": "mei_chat_3",
+    "npc": "mei",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I had a day off in spring. I came in to see how it was going."
+  },
+  {
+    "id": "mei_chat_4",
+    "npc": "mei",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The health inspector likes my floors. That's the only person I've pleased all month."
+  },
+  {
+    "id": "mei_goal_1",
+    "npc": "mei",
+    "intent": "goal",
+    "conditions": [],
+    "text": "One day this diner is mine and not the bank's with me standing in it."
+  },
+  {
+    "id": "mei_goal_2",
+    "npc": "mei",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Another payment made. I celebrated by doing the dishes."
+  },
+  {
+    "id": "mei_economy_1",
+    "npc": "mei",
+    "intent": "economy",
+    "conditions": [],
+    "text": "When people stop ordering pie, I start worrying. Pie goes first."
+  },
+  {
+    "id": "mei_memory_helped_1",
+    "npc": "mei",
+    "intent": "memory",
+    "memory": "helped",
+    "conditions": [],
+    "text": "The fryer in {month}. I've told that story to customers who didn't ask."
+  },
+  {
+    "id": "mei_memory_gave_grill_1",
+    "npc": "mei",
+    "intent": "memory",
+    "memory": "gave_grill",
+    "conditions": [],
+    "text": "That grill from {month} is on my counter. Don't expect it back."
+  }
+]

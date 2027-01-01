@@ -1,0 +1,443 @@
+[
+  {
+    "id": "any_help_yes_1",
+    "npc": "any",
+    "intent": "help_yes",
+    "conditions": [],
+    "text": "Yeah, I can do that. Don't make a ceremony of it."
+  },
+  {
+    "id": "any_help_yes_2",
+    "npc": "any",
+    "intent": "help_yes",
+    "conditions": [],
+    "text": "Sit down. We'll sort it."
+  },
+  {
+    "id": "any_help_yes_3",
+    "npc": "any",
+    "intent": "help_yes",
+    "conditions": [],
+    "text": "Alright. You'd do it for me, or you'll learn to."
+  },
+  {
+    "id": "any_help_yes_4",
+    "npc": "any",
+    "intent": "help_yes",
+    "conditions": [],
+    "text": "I can help. Not forever, but today."
+  },
+  {
+    "id": "any_help_yes_5",
+    "npc": "any",
+    "intent": "help_yes",
+    "conditions": [],
+    "text": "Say no more. Well, say a little more, then fine."
+  },
+  {
+    "id": "any_help_no_1",
+    "npc": "any",
+    "intent": "help_no",
+    "conditions": [],
+    "text": "I can't. I wish I had a better word than can't."
+  },
+  {
+    "id": "any_help_no_2",
+    "npc": "any",
+    "intent": "help_no",
+    "conditions": [],
+    "text": "Not this time. I'm scraping the bottom myself."
+  },
+  {
+    "id": "any_help_no_3",
+    "npc": "any",
+    "intent": "help_no",
+    "conditions": [],
+    "text": "No. Try the county, and bring a book."
+  },
+  {
+    "id": "any_help_no_4",
+    "npc": "any",
+    "intent": "help_no",
+    "conditions": [],
+    "text": "I'd be promising something I don't have."
+  },
+  {
+    "id": "any_help_no_5",
+    "npc": "any",
+    "intent": "help_no",
+    "conditions": [],
+    "text": "Not from me. Not right now."
+  },
+  {
+    "id": "any_gift_1",
+    "npc": "any",
+    "intent": "gift",
+    "conditions": [],
+    "text": "For me? What's wrong with it? ...Nothing? Oh."
+  },
+  {
+    "id": "any_gift_2",
+    "npc": "any",
+    "intent": "gift",
+    "conditions": [],
+    "text": "You didn't have to. I'm keeping it, but you didn't have to."
+  },
+  {
+    "id": "any_gift_3",
+    "npc": "any",
+    "intent": "gift",
+    "conditions": [],
+    "text": "Well, look at that. Somebody was paying attention."
+  },
+  {
+    "id": "any_gift_4",
+    "npc": "any",
+    "intent": "gift",
+    "conditions": [],
+    "text": "I'm no good at this part. Thank you."
+  },
+  {
+    "id": "any_gift_5",
+    "npc": "any",
+    "intent": "gift",
+    "conditions": [],
+    "text": "Now I have to be nice all week."
+  },
+  {
+    "id": "any_borrow_yes_1",
+    "npc": "any",
+    "intent": "borrow_yes",
+    "conditions": [],
+    "text": "Here. Count it, so we both did."
+  },
+  {
+    "id": "any_borrow_yes_2",
+    "npc": "any",
+    "intent": "borrow_yes",
+    "conditions": [],
+    "text": "Fine. I want it back before I start doing sums at night."
+  },
+  {
+    "id": "any_borrow_yes_3",
+    "npc": "any",
+    "intent": "borrow_yes",
+    "conditions": [],
+    "text": "I can cover that. Don't vanish on me."
+  },
+  {
+    "id": "any_borrow_yes_4",
+    "npc": "any",
+    "intent": "borrow_yes",
+    "conditions": [],
+    "text": "Take it. Pay it when you said, not when you meant."
+  },
+  {
+    "id": "any_borrow_yes_5",
+    "npc": "any",
+    "intent": "borrow_yes",
+    "conditions": [],
+    "text": "You've got it. I'm writing the date down."
+  },
+  {
+    "id": "any_borrow_no_1",
+    "npc": "any",
+    "intent": "borrow_no",
+    "conditions": [],
+    "text": "I don't lend what I can't lose."
+  },
+  {
+    "id": "any_borrow_no_2",
+    "npc": "any",
+    "intent": "borrow_no",
+    "conditions": [],
+    "text": "Not happening. Money and me have an arrangement: it leaves on its own."
+  },
+  {
+    "id": "any_borrow_no_3",
+    "npc": "any",
+    "intent": "borrow_no",
+    "conditions": [],
+    "text": "I like you too much to be owed by you."
+  },
+  {
+    "id": "any_borrow_no_4",
+    "npc": "any",
+    "intent": "borrow_no",
+    "conditions": [],
+    "text": "Ask me for anything that isn't that."
+  },
+  {
+    "id": "any_borrow_no_5",
+    "npc": "any",
+    "intent": "borrow_no",
+    "conditions": [],
+    "text": "No. And not the loan shop either, if you can help it."
+  },
+  {
+    "id": "any_repaid_1",
+    "npc": "any",
+    "intent": "repaid",
+    "conditions": [],
+    "text": "All of it, and on time. Look at you."
+  },
+  {
+    "id": "any_repaid_2",
+    "npc": "any",
+    "intent": "repaid",
+    "conditions": [],
+    "text": "I'd half written that off. I'm glad I was wrong."
+  },
+  {
+    "id": "any_repaid_3",
+    "npc": "any",
+    "intent": "repaid",
+    "conditions": [],
+    "text": "Good. Now we're two people again and not a debt."
+  },
+  {
+    "id": "any_repaid_4",
+    "npc": "any",
+    "intent": "repaid",
+    "conditions": [],
+    "text": "Huh. It's all here. Thanks."
+  },
+  {
+    "id": "any_repaid_5",
+    "npc": "any",
+    "intent": "repaid",
+    "conditions": [],
+    "text": "That's us square."
+  },
+  {
+    "id": "any_lend_thanks_1",
+    "npc": "any",
+    "intent": "lend_thanks",
+    "conditions": [],
+    "text": "You're a lifesaver. A small, specific one."
+  },
+  {
+    "id": "any_lend_thanks_2",
+    "npc": "any",
+    "intent": "lend_thanks",
+    "conditions": [],
+    "text": "I'll pay it back. I'm saying it out loud so it's real."
+  },
+  {
+    "id": "any_lend_thanks_3",
+    "npc": "any",
+    "intent": "lend_thanks",
+    "conditions": [],
+    "text": "Thank you. I hated asking."
+  },
+  {
+    "id": "any_lend_thanks_4",
+    "npc": "any",
+    "intent": "lend_thanks",
+    "conditions": [],
+    "text": "That gets me to Friday. Friday and I will talk."
+  },
+  {
+    "id": "any_lend_thanks_5",
+    "npc": "any",
+    "intent": "lend_thanks",
+    "conditions": [],
+    "text": "I owe you. In dollars, and otherwise."
+  },
+  {
+    "id": "any_couch_yes_1",
+    "npc": "any",
+    "intent": "couch_yes",
+    "conditions": [],
+    "text": "Couch is yours. The blanket has a hole; that's the vent."
+  },
+  {
+    "id": "any_couch_yes_2",
+    "npc": "any",
+    "intent": "couch_yes",
+    "conditions": [],
+    "text": "Come on. Shoes off by the door."
+  },
+  {
+    "id": "any_couch_yes_3",
+    "npc": "any",
+    "intent": "couch_yes",
+    "conditions": [],
+    "text": "For a bit, sure. We'll say a bit and see what a bit is."
+  },
+  {
+    "id": "any_couch_yes_4",
+    "npc": "any",
+    "intent": "couch_yes",
+    "conditions": [],
+    "text": "It's lumpy, but it's indoors."
+  },
+  {
+    "id": "any_couch_yes_5",
+    "npc": "any",
+    "intent": "couch_yes",
+    "conditions": [],
+    "text": "You can stay. Don't finish the milk."
+  },
+  {
+    "id": "any_couch_no_1",
+    "npc": "any",
+    "intent": "couch_no",
+    "conditions": [],
+    "text": "I can't. There's no couch in my situation."
+  },
+  {
+    "id": "any_couch_no_2",
+    "npc": "any",
+    "intent": "couch_no",
+    "conditions": [],
+    "text": "Not right now. It's complicated where I live."
+  },
+  {
+    "id": "any_couch_no_3",
+    "npc": "any",
+    "intent": "couch_no",
+    "conditions": [],
+    "text": "My lease has opinions about guests."
+  },
+  {
+    "id": "any_couch_no_4",
+    "npc": "any",
+    "intent": "couch_no",
+    "conditions": [],
+    "text": "If I had room, you'd have it."
+  },
+  {
+    "id": "any_couch_no_5",
+    "npc": "any",
+    "intent": "couch_no",
+    "conditions": [],
+    "text": "I'm going to have to say no, and I don't love saying it."
+  },
+  {
+    "id": "any_reference_yes_1",
+    "npc": "any",
+    "intent": "reference_yes",
+    "conditions": [],
+    "text": "Put my name down. I'll say good things and mostly mean all of them."
+  },
+  {
+    "id": "any_reference_yes_2",
+    "npc": "any",
+    "intent": "reference_yes",
+    "conditions": [],
+    "text": "Sure. Give them my number. I'll use my phone voice."
+  },
+  {
+    "id": "any_reference_yes_3",
+    "npc": "any",
+    "intent": "reference_yes",
+    "conditions": [],
+    "text": "I'll vouch. You've earned a sentence or two."
+  },
+  {
+    "id": "any_reference_yes_4",
+    "npc": "any",
+    "intent": "reference_yes",
+    "conditions": [],
+    "text": "Happy to. What do you want me to leave out?"
+  },
+  {
+    "id": "any_reference_yes_5",
+    "npc": "any",
+    "intent": "reference_yes",
+    "conditions": [],
+    "text": "Yes. You show up. I'll lead with that."
+  },
+  {
+    "id": "any_reference_no_1",
+    "npc": "any",
+    "intent": "reference_no",
+    "conditions": [],
+    "text": "I don't know you well enough to swear to anything."
+  },
+  {
+    "id": "any_reference_no_2",
+    "npc": "any",
+    "intent": "reference_no",
+    "conditions": [],
+    "text": "I'd rather not put my name on that yet."
+  },
+  {
+    "id": "any_reference_no_3",
+    "npc": "any",
+    "intent": "reference_no",
+    "conditions": [],
+    "text": "If they ask me, I have to answer honestly. Don't make me."
+  },
+  {
+    "id": "any_reference_no_4",
+    "npc": "any",
+    "intent": "reference_no",
+    "conditions": [],
+    "text": "Give it some time and ask again."
+  },
+  {
+    "id": "any_reference_no_5",
+    "npc": "any",
+    "intent": "reference_no",
+    "conditions": [],
+    "text": "Not right now. My name's about all I've got."
+  },
+  {
+    "id": "any_economy_1",
+    "npc": "any",
+    "intent": "economy",
+    "conditions": [["phase", "==", "boom"]],
+    "text": "Everybody's hiring and nobody trusts it."
+  },
+  {
+    "id": "any_economy_2",
+    "npc": "any",
+    "intent": "economy",
+    "conditions": [["phase", "==", "boom"]],
+    "text": "Signs in every window. Get something while they're still being polite."
+  },
+  {
+    "id": "any_economy_3",
+    "npc": "any",
+    "intent": "economy",
+    "conditions": [["phase", "==", "normal"]],
+    "text": "Prices went up and called it an adjustment."
+  },
+  {
+    "id": "any_economy_4",
+    "npc": "any",
+    "intent": "economy",
+    "conditions": [["phase", "==", "normal"]],
+    "text": "Things are about as fine as they ever claim to be."
+  },
+  {
+    "id": "any_economy_5",
+    "npc": "any",
+    "intent": "economy",
+    "conditions": [["phase", "==", "slowdown"]],
+    "text": "Shifts are getting shorter. Nobody's said why."
+  },
+  {
+    "id": "any_economy_6",
+    "npc": "any",
+    "intent": "economy",
+    "conditions": [["phase", "==", "slowdown"]],
+    "text": "The help-wanted signs are coming down one at a time."
+  },
+  {
+    "id": "any_economy_7",
+    "npc": "any",
+    "intent": "economy",
+    "conditions": [["phase", "==", "recession"]],
+    "text": "I've stopped asking how people are. It's all 'you know'."
+  },
+  {
+    "id": "any_economy_8",
+    "npc": "any",
+    "intent": "economy",
+    "conditions": [["phase", "==", "recession"]],
+    "text": "Half my block is between things. The things are not close together."
+  }
+]

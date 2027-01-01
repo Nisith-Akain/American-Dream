@@ -1,0 +1,4023 @@
+[
+  {
+    "id": "stranger_directions",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 20,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger}, lost",
+    "text": "{stranger} is holding a phone at arm's length and turning in place. \"It says I'm in the river.\"",
+    "choices": [
+      {
+        "label": "Walk them there",
+        "hint": "1 hour. A good turn.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "It was two streets over. {stranger} thanks you as if you had built the streets.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "{stranger} insists on buying you lunch for it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 25
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Point and wish them luck",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They set off confidently in a third direction.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_bench",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["park", "library", "bus_stop", "cafe"],
+    "weight": 10,
+    "cooldownDays": 20,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Room on the bench",
+    "text": "{stranger} moves a bag so you can sit. \"I come here to not be asked things,\" they say. \"So. How are you?\"",
+    "choices": [
+      {
+        "label": "Tell the truth",
+        "hint": "It might feel good to say it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} listens to all of it, says \"well, that's a lot,\" and offers half an orange.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 7
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "\"Fine, you?\"",
+        "hint": "The standard form.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Fine,\" says {stranger}. You are both lying, comfortably.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_cot",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["shelter"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Two cots over",
+    "text": "{stranger} is sewing a button back on with dental floss. \"First week? You keep looking at the door.\"",
+    "choices": [
+      {
+        "label": "Say yes, first week",
+        "hint": "A little company.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Shoes under the pillow,\" says {stranger}. \"Everything else is manners.\"",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Offer to hold the coat",
+        "hint": "Learn a small trick.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You learn a knot that will outlast the coat.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You nod and keep going.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_form",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["shelter", "county"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Small print",
+    "text": "{stranger} holds up a form. \"Is this asking where I live or where I get mail? Because those are two questions.\"",
+    "choices": [
+      {
+        "label": "Work through it together",
+        "hint": "1 hour. Practice with people.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You find the line that means both. {stranger} underlines it, twice.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say you are not sure either",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Good,\" says {stranger}. \"I thought it was me.\"",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_line_early",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["labor_office"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Place in line",
+    "text": "{stranger} has two coffees and one person to drink them. \"My buddy overslept. You want this before it dies?\"",
+    "choices": [
+      {
+        "label": "Take the coffee",
+        "hint": "Free. Warm.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It is terrible and hot and exactly right.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ask which foremen are fair",
+        "hint": "Listen and learn.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} rates them one by one, with gestures.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You keep your place.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_gloves",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["labor_office"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Spare gloves",
+    "text": "{stranger} is selling work gloves out of a grocery bag. \"Seven dollars. Barely bled on.\"",
+    "choices": [
+      {
+        "label": "Buy a pair",
+        "hint": "Costs $7. Your hands will thank you.",
+        "conditions": [["money", ">=", 7]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They fit. You try not to think about \"barely.\"",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -7,
+                "reason": "Work gloves"
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $7."
+      },
+      {
+        "label": "Haggle for the fun of it",
+        "hint": "Free. Practice.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You talk them down to six and then buy nothing. A rich exchange.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You nod and keep going.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_counter_pie",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["diner"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Last slice",
+    "text": "There is one slice of pie left. {stranger} sees you see it. \"We could be adults about this.\"",
+    "choices": [
+      {
+        "label": "Split it",
+        "hint": "Costs $2.",
+        "conditions": [["money", ">=", 2]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You cut, they choose. Civilization holds.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -2,
+                "reason": "Half a slice of pie"
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 10
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $2."
+      },
+      {
+        "label": "Let them have it",
+        "hint": "Free. A good turn.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"You are a better person than pie deserves,\" says {stranger}.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_crossword",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["diner", "cafe"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Seven letters",
+    "text": "\"Seven letters,\" says {stranger}, without looking up. \"'To put up with.' Starts with E.\"",
+    "choices": [
+      {
+        "label": "\"Endure\"",
+        "hint": "A guess.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Six letters. {stranger} is very kind about it.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "\"Endures!\" It fits. You are briefly a genius.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Do the whole corner together",
+        "hint": "1 hour. Good for the head.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You finish three clues and invent a fourth.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"E-something,\" you say, leaving.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_chess",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["park"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Missing a rook",
+    "text": "{stranger} has a chess set with a bottle cap standing in for a rook. \"Sit. I need someone to beat.\"",
+    "choices": [
+      {
+        "label": "Play a game",
+        "hint": "1 hour. A good head-clearer.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "You lose slowly, which {stranger} calls promising.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 7
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "You win with the bottle cap. There will be talk.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Coward,\" says {stranger}, fondly.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_dog",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["park"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "A very long leash",
+    "text": "A dog has wrapped its leash twice around your ankles. {stranger} is at the far end of it, apologizing.",
+    "choices": [
+      {
+        "label": "Untangle and meet the dog",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The dog is named Biscuit and has never regretted anything.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Offer to walk the dog for a bit",
+        "hint": "1 hour. A few dollars.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} naps on a bench and pays you for the privilege.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "money",
+                "amount": 6,
+                "reason": "Walked a dog"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_printer",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["library"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Paper jam",
+    "text": "{stranger} is pleading quietly with the printer. It has their only copy of something.",
+    "choices": [
+      {
+        "label": "Open the back and have a look",
+        "hint": "Might teach you something.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "A receipt from another century was wedged in the roller.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "You make it worse, then better. Mostly better.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Fetch the librarian",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} thanks you as if you had performed surgery.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_whisper",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["library", "college"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Study partner",
+    "text": "{stranger} slides a note across the table: \"Quiz me? I will quiz you back. Promise.\"",
+    "choices": [
+      {
+        "label": "Trade questions",
+        "hint": "1 hour. You both learn.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You now know far too much about the water cycle.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You shake your head kindly. They nod.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_waiting",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["clinic"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Number forty-one",
+    "text": "{stranger} is holding ticket forty. You have forty-one. \"So we are practically family.\"",
+    "choices": [
+      {
+        "label": "Talk until they call",
+        "hint": "Passes the wait.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You cover soup, knees and one very long movie.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Swap tickets; they look unwell",
+        "hint": "1 extra hour. A good turn.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"I owe you,\" says {stranger}, and goes in weak with relief.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_pamphlet",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["clinic"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Free samples",
+    "text": "{stranger} is refilling the pamphlet rack. \"Take the toothbrush. Nobody takes the toothbrush.\"",
+    "choices": [
+      {
+        "label": "Take the toothbrush",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It is purple. You are delighted out of all proportion.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": 6
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ask what else is free",
+        "hint": "Free. Useful answers.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A blood pressure check, it turns out, and {stranger} does it on the spot.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_pen",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["bank"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "The chained pen",
+    "text": "{stranger} and you reach for the same pen. It is on a chain. \"After you. I have got to work out what a routing number is.\"",
+    "choices": [
+      {
+        "label": "Show them where it is printed",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The bottom of the check. {stranger} looks betrayed by how easy that was.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Wait your turn",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} finishes and leaves you the good side of the counter.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_statement",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["bank"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Fees",
+    "text": "\"They charged me a fee,\" says {stranger}, \"for not having enough money to pay a fee.\"",
+    "choices": [
+      {
+        "label": "Sympathize",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You compare statements in spirit. It helps both of you a little.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Suggest they ask to have it waived",
+        "hint": "Practice speaking up.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They march to the desk and come back grinning.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They march to the desk and come back with a brochure.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_total",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["loan_shop"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Reading it twice",
+    "text": "{stranger} is frowning at a loan paper. \"Two hundred now. What do you think I pay back?\"",
+    "choices": [
+      {
+        "label": "Add it up with them",
+        "hint": "Practice with numbers.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The total is ugly. {stranger} folds the paper and walks out with you.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The total is ugly, and the roof still leaks. They sign, but with eyes open.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say it is their business",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"True enough,\" says {stranger}.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_ring",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["loan_shop"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Claim ticket",
+    "text": "{stranger} is counting coins to get a ring back. They are $3 short and pretending to recount.",
+    "choices": [
+      {
+        "label": "Cover the difference",
+        "hint": "Costs $3.",
+        "conditions": [["money", ">=", 3]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} puts the ring on before the clerk lets go of it.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -3,
+                "reason": "Helped a stranger"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 7
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $3."
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They recount. You go.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_melon",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["market"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "The knock test",
+    "text": "{stranger} is knocking on melons and listening. \"You hear that? No? Come here.\"",
+    "choices": [
+      {
+        "label": "Take the lesson",
+        "hint": "Free. Might eat.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A deep thunk is good. {stranger} buys it and cuts you a piece.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 10
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "A deep thunk is good. You hear only melon.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You trust your own melons.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_bags",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["market"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "One bag too many",
+    "text": "{stranger} has five bags and four hands' worth of trouble.",
+    "choices": [
+      {
+        "label": "Carry two to the corner",
+        "hint": "1 hour. A small tip, maybe.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} presses a few dollars on you and will not take them back.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "money",
+                "amount": 5,
+                "reason": "Carried bags"
+              },
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "{stranger} thanks you with two oranges.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 8
+              },
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The bags survive without you, probably.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_ice",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["motel"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Ice machine",
+    "text": "{stranger} is at the ice machine in slippers. \"It makes three cubes an hour. I have time. Do you?\"",
+    "choices": [
+      {
+        "label": "Wait with them",
+        "hint": "Free. Company.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You discuss carpet patterns of the nation.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Kick the machine, politely",
+        "hint": "Might work.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "An avalanche. You are a hero of the second floor.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Nothing. You both limp a little.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_jump",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["motel"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Dead battery",
+    "text": "{stranger} is staring under the hood of a car. \"Is that the battery? I want to be sure before I yell at it.\"",
+    "choices": [
+      {
+        "label": "Help with the cables",
+        "hint": "1 hour. Get your hands dirty.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It starts. {stranger} hands you five dollars through the window.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "money",
+                "amount": 5,
+                "reason": "Helped start a car"
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Point at the battery and go",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Knew it,\" says {stranger}, and begins yelling.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_couch_stairs",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["apartments"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Stuck on the stairs",
+    "text": "A couch is wedged in the stairwell. {stranger} is under it. \"I am fine. I am thinking.\"",
+    "choices": [
+      {
+        "label": "Take the low end",
+        "hint": "1 hour. Heavy.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It comes loose with a noise like an old door. Cold drinks follow.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 5
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Suggest taking off the legs",
+        "hint": "Free. Clever.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} is quiet for a long moment. \"Huh.\"",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Still thinking,\" they call after you.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_parcel",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["apartments"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Wrong door",
+    "text": "{stranger} is holding a parcel addressed to someone three floors up. \"The buzzer is broken. So is my knee.\"",
+    "choices": [
+      {
+        "label": "Run it upstairs",
+        "hint": "Good legs, good deed.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The neighbor answers with a plate of something fried and insists.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 10
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Nobody home. You leave it with a note. {stranger} salutes you.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              },
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Fair,\" says {stranger}, and sits on the parcel.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_elevator",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["offices"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Between floors",
+    "text": "{stranger} is holding the elevator and a stack of folders. \"Which floor? I push buttons for free.\"",
+    "choices": [
+      {
+        "label": "Chat on the way up",
+        "hint": "Practice small talk.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "By the fourth floor you know the name of their cat. A strong showing.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You take the stairs.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_interview",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["offices"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Practice run",
+    "text": "{stranger} is muttering in the corridor. \"If I ask you 'where do you see yourself,' what do you say?\"",
+    "choices": [
+      {
+        "label": "Rehearse with them",
+        "hint": "1 hour. Good practice both ways.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "By the third run neither of you says \"um.\" Much.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "\"Sitting down\"",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} laughs so hard the nerves fall out.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_ticket",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["county"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Window four",
+    "text": "\"Window four closed for lunch at ten,\" says {stranger}. \"Pull up a piece of floor.\"",
+    "choices": [
+      {
+        "label": "Sit and trade advice",
+        "hint": "Useful and free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} knows which form to bring so they cannot send you home.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Share a snack",
+        "hint": "Costs $2.",
+        "conditions": [["money", ">=", 2]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Crackers from the machine. A friendship of the floor is formed.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -2,
+                "reason": "Crackers to share"
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 8
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $2."
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You wait at your own wall.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_late_bus",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["bus_stop"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Sixteen minutes",
+    "text": "{stranger} checks the sign, then you. \"It has said 'due' for sixteen minutes. I no longer believe in it.\"",
+    "choices": [
+      {
+        "label": "Keep them company",
+        "hint": "Passes the time.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The bus arrives mid-sentence. You both act as if you expected it.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ask where they are headed",
+        "hint": "Listen a while.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A job interview. You wish them well and mean it.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You nod and keep going.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_fare",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["bus_stop"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Short a dollar",
+    "text": "{stranger} is turning out a pocket. \"I am one dollar short, and I have checked this lint twice.\"",
+    "choices": [
+      {
+        "label": "Give them the dollar",
+        "hint": "Costs $1.",
+        "conditions": [["money", ">=", 1]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} thanks you from the window, at length, as the bus leaves.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -1,
+                "reason": "Bus fare for a stranger"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "\"I never forget a dollar,\" says {stranger}, and writes something down.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -1,
+                "reason": "Bus fare for a stranger"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              },
+              {
+                "type": "schedule",
+                "event": "stranger_dollar_back",
+                "minDays": 6,
+                "maxDays": 25
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $1."
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You have a lint problem of your own.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_window",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["realty"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Window shopping",
+    "text": "{stranger} is pressed to the listings. \"That one has a bathtub. I would live in the bathtub.\"",
+    "choices": [
+      {
+        "label": "Pick your dream house too",
+        "hint": "Free. A pleasant lie.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You furnish it in full. It costs nothing and feels like something.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ask how buying works",
+        "hint": "Learn a little.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Down payment, closing costs, and then you pay forever,\" says {stranger}. \"But with a tub.\"",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You nod and keep going.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_keys",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["realty"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Moving day",
+    "text": "{stranger} comes out holding a single key at arm's length. \"It is mine. Thirty years of payments. I feel sick.\"",
+    "choices": [
+      {
+        "label": "Congratulate them",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They needed someone to say it. So, it turns out, did you.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ask how they managed it",
+        "hint": "Listen.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Boring lunches,\" says {stranger}. \"Nine years of boring lunches.\"",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_gate",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["airport"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Delayed",
+    "text": "{stranger} has made a small home out of three chairs. \"Delayed again. Want a chair? I have spares.\"",
+    "choices": [
+      {
+        "label": "Sit and hear about the trip",
+        "hint": "A rest.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A wedding, a sister, and a suit that is already in another state.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You leave them to their estate.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_suitcase",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["airport"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Runaway suitcase",
+    "text": "A suitcase rolls past on its own. {stranger} follows at a jog, shouting its name. It has a name.",
+    "choices": [
+      {
+        "label": "Head it off",
+        "hint": "Quick feet.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You catch Harold at the curb. {stranger} tips you as if for a runaway horse.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 4,
+                "reason": "Caught a suitcase"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "You catch it with your shin.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Harold goes on to find himself.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_flyer",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["college"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Sign-up sheet",
+    "text": "{stranger} has a clipboard. \"Free résumé workshop. I need one more body or they cancel it.\"",
+    "choices": [
+      {
+        "label": "Go to the workshop",
+        "hint": "2 hours. Real skills.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You learn that \"responsible for things\" is not a bullet point.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Sign, but skip it",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} knows. {stranger} takes the signature anyway.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You nod and keep going.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_corridor",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["hospital"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Waiting on news",
+    "text": "{stranger} is in a corridor chair, holding a cold cup. \"They said an hour. That was three hours ago.\"",
+    "choices": [
+      {
+        "label": "Sit with them",
+        "hint": "1 hour. You do not have to say much.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A nurse comes with good news. {stranger} grabs your sleeve and laughs.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 7
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Still no word. \"Thanks for sitting,\" says {stranger}. It was enough.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Bring them a fresh cup",
+        "hint": "Costs $2.",
+        "conditions": [["money", ">=", 2]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} holds it with both hands.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -2,
+                "reason": "Coffee for a stranger"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $2."
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You leave them the quiet.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_lost_ward",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["hospital"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Follow the yellow line",
+    "text": "{stranger} has flowers and no idea. \"The yellow line just stops. Who stops a line?\"",
+    "choices": [
+      {
+        "label": "Walk them to the ward",
+        "hint": "You will learn the building.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Past radiology, left at the gift shop. {stranger} gives you one carnation.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You point at a sign that is also lost.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_outlet",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["cafe"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "The one outlet",
+    "text": "{stranger} has the only outlet and a guilty look. \"I can share. I am at nine percent. Be gentle.\"",
+    "choices": [
+      {
+        "label": "Sit and share the table",
+        "hint": "Company.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You talk until the battery hits forty, a shared achievement.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Buy two cookies to share",
+        "hint": "Costs $3.",
+        "conditions": [["money", ">=", 3]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} says nobody has bought them a cookie since a birthday.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -3,
+                "reason": "Cookies to share"
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 9
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $3."
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You nod and keep going.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_spotter",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["gym"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Spot me?",
+    "text": "\"Spot me?\" says {stranger}. \"You only have to look concerned.\"",
+    "choices": [
+      {
+        "label": "Spot them properly",
+        "hint": "A little work.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You catch the bar once. {stranger} pretends that was the plan.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ask for tips instead",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Lift with your legs, and go home before you are proud.\"",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Someone else looks concerned.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_treadmill",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["gym"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Next machine over",
+    "text": "{stranger} is walking at a gentle pace and talking. \"Doctor said walk. Did not say quietly.\"",
+    "choices": [
+      {
+        "label": "Walk alongside",
+        "hint": "1 hour. Good for you.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "An hour goes by. You learn about their whole bowling league.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They continue to the next listener.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_sizes",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["mall"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Second opinion",
+    "text": "{stranger} steps out of the fitting room. \"Funeral or job interview? This jacket. Which.\"",
+    "choices": [
+      {
+        "label": "Give an honest answer",
+        "hint": "Practice tact.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Funeral.\" \"Thank you,\" says {stranger}, sincerely, and changes.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say it looks great",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They buy it. It is for something, at least.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You nod and keep going.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_sample",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["mall"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Sample table",
+    "text": "{stranger} stands behind a tray of cheese cubes. \"Nobody stops. Please stop.\"",
+    "choices": [
+      {
+        "label": "Stop, and hear the whole pitch",
+        "hint": "You get fed.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Nine cubes and everything known about smoked gouda.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 10
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You avoid eye contact with the cheese.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_pallet",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["warehouse"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Loose load",
+    "text": "{stranger} is eyeing a leaning stack. \"That is going to go. Give me ten minutes of your back?\"",
+    "choices": [
+      {
+        "label": "Help restack it",
+        "hint": "1 hour. Honest work.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The stack stands. {stranger} splits a sandwich and slips you a few dollars.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "money",
+                "amount": 8,
+                "reason": "Helped restack a load"
+              },
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Suggest they get a supervisor",
+        "hint": "Free. Sensible.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Boring. Correct,\" says {stranger}, and goes.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 1
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_smoke_break",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["warehouse"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "On the loading dock",
+    "text": "{stranger} sits on an upturned crate with a thermos. \"Sit. I do ten minutes of nothing, professionally.\"",
+    "choices": [
+      {
+        "label": "Do nothing with them",
+        "hint": "Restful.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You watch a plastic bag cross the lot. Superb.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ask about the work",
+        "hint": "Learn how it runs.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Lift plans, shift bids, and who not to follow with a forklift.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 1
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You nod and keep going.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_lobby",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["hotel"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Lobby piano",
+    "text": "{stranger} is playing the lobby piano with one finger. \"I know exactly half a song.\"",
+    "choices": [
+      {
+        "label": "Supply the other half, badly",
+        "hint": "Good fun.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A bellman winces. {stranger} is radiant.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 7
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The half song follows you out.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_tie",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["hotel"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "The knot",
+    "text": "{stranger} is losing to a necktie by the lobby mirror. \"Conference in five minutes.\"",
+    "choices": [
+      {
+        "label": "Tie it for them",
+        "hint": "A small kindness.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} insists on five dollars and runs.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 5,
+                "reason": "Tied a tie"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "You make a knot nobody has seen before. They wear it proudly.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Recommend no tie",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} takes it off and visibly becomes a person.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_badge",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["tower"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Locked out",
+    "text": "{stranger} is patting every pocket by the turnstiles. \"My badge is upstairs, on my desk, being useless.\"",
+    "choices": [
+      {
+        "label": "Keep them company while they wait",
+        "hint": "Chat a little.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} works in software and explains it with sugar packets.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Tell the guard for them",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A temporary badge appears. You are thanked profusely.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You nod and keep going.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_pitch",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["tower"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Elevator pitch",
+    "text": "{stranger} stops you by the lifts. \"Thirty seconds: would you pay for a subscription box of spoons?\"",
+    "choices": [
+      {
+        "label": "Give real feedback",
+        "hint": "Practice honesty.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} writes \"no spoons?\" and thanks you with a voucher you can cash.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 4,
+                "reason": "Cashed a survey voucher"
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say you have enough spoons",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Everyone does,\" says {stranger}, to the floor.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_usher",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["theater"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Spare seat",
+    "text": "{stranger} has two tickets and one companion who is not coming. \"It is a long play. Want it?\"",
+    "choices": [
+      {
+        "label": "Watch the show",
+        "hint": "3 hours. A real rest.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The second act is wonderful and you forget your own life entirely.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 12
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It is mostly a man shouting at a chair. Still, a seat.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} offers it to the next person.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_lines",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["theater"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Running lines",
+    "text": "{stranger} thrusts a script at you. \"Read the duke. Any duke voice.\"",
+    "choices": [
+      {
+        "label": "Commit to the duke",
+        "hint": "Speak up.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Your duke is enormous. {stranger} asks you to do it again for a friend.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Read it flatly",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Interesting choice,\" says {stranger}, and means the opposite.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You nod and keep going.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_birthday",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["restaurant"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Table of one",
+    "text": "{stranger} has a small cake and nobody across from it. \"It is my birthday. Do not make it sad.\"",
+    "choices": [
+      {
+        "label": "Sit and sing, quietly",
+        "hint": "A warm moment.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} gives you the slice with the flower on it.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 12
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Wish them a happy one",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They lift their fork to you.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You nod and keep going.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_recipe",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["restaurant"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Kitchen door",
+    "text": "{stranger} is on the back step in an apron. \"Smell this. Too much cumin? Be brave.\"",
+    "choices": [
+      {
+        "label": "Say what you think",
+        "hint": "Might get a taste.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Brave,\" says {stranger}, and brings you a bowl to prove you wrong.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 14
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They agree, and you have saved a pot. A nod of respect.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "service",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The cumin question stays open.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_doorbell",
+    "category": "housing",
+    "trigger": "stranger",
+    "places": ["home"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "At the door",
+    "text": "{stranger} is on your step holding a casserole dish. \"I am new two doors down and I have made far too much.\"",
+    "choices": [
+      {
+        "label": "Invite them in",
+        "hint": "1 hour. Meet a neighbor.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You eat at your own table and hear the whole street's history.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 20
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Take a plate and thank them",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Warm, heavy and unidentifiable. Very good.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 14
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Another time,\" you say, and close the door gently.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_ladder",
+    "category": "housing",
+    "trigger": "stranger",
+    "places": ["home"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Borrowing a ladder",
+    "text": "{stranger} waves from your gate. \"Do you own a ladder? My cat has made a decision.\"",
+    "choices": [
+      {
+        "label": "Go and help with the cat",
+        "hint": "1 hour. A neighborly thing.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The cat comes down on its own as soon as you arrive. Credit is yours anyway.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The cat will manage.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_umbrella",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["park", "bus_stop", "market"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [["weather", "==", "rain"]],
+    "npc": null,
+    "title": "Half an umbrella",
+    "text": "{stranger} tilts an umbrella your way. \"It has one good side. You can have the good side.\"",
+    "choices": [
+      {
+        "label": "Share it to the corner",
+        "hint": "Stay drier.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You walk in step, badly. Both of you arrive mostly dry.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You brave it.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_shade",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["park", "bus_stop", "market"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [["weather", "==", "heat"]],
+    "npc": null,
+    "title": "The only shade",
+    "text": "{stranger} shuffles along the one patch of shade. \"There is room for one and a half.\"",
+    "choices": [
+      {
+        "label": "Take the half",
+        "hint": "Cool off.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} passes a water bottle without being asked.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You carry on, broiling.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_soup",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["park", "bus_stop", "shelter"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [["weather", "==", "cold"]],
+    "npc": null,
+    "title": "Thermos",
+    "text": "{stranger} is pouring soup into the lid of a thermos. \"Cold enough to share with a stranger. Drink.\"",
+    "choices": [
+      {
+        "label": "Accept",
+        "hint": "Warm.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Lentil. Too much pepper. Perfect.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 10
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"More for me,\" says {stranger}, without malice.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_reference_letter",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["library", "cafe", "county"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "Proofreader wanted",
+    "text": "{stranger} turns a laptop toward you. \"Job application. Tell me if this sounds like a person.\"",
+    "choices": [
+      {
+        "label": "Read it and fix it with them",
+        "hint": "1 hour. They may remember.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"That is me, but better,\" says {stranger}, and saves it twice.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "schedule",
+                "event": "stranger_job_news",
+                "minDays": 8,
+                "maxDays": 20
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You say it sounds very much like a person.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_seedling",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["park", "market", "apartments"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "A plant",
+    "text": "{stranger} is giving away tomato seedlings in yogurt cups. \"They need somebody. You look like somebody.\"",
+    "choices": [
+      {
+        "label": "Take one and keep it alive",
+        "hint": "Free. A little responsibility.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You carry it level all the way, like soup.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              },
+              {
+                "type": "schedule",
+                "event": "stranger_tomato",
+                "minDays": 25,
+                "maxDays": 45
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The seedling watches you go.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_flat_tire",
+    "category": "luck",
+    "trigger": "stranger",
+    "places": ["mall", "warehouse", "airport"],
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "Flat tire",
+    "text": "{stranger} is kneeling by a flat tire with the manual upside down. \"I have a meeting and no idea.\"",
+    "choices": [
+      {
+        "label": "Change it together",
+        "hint": "1 hour. Dirty, useful.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The spare goes on. {stranger} takes a photo of you \"for later.\"",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -5
+              },
+              {
+                "type": "schedule",
+                "event": "stranger_tire_thanks",
+                "minDays": 3,
+                "maxDays": 9
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Move along",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You wish them luck with the manual.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_dollar_back",
+    "category": "luck",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "The dollar returns",
+    "text": "The person from the bus stop spots you and digs out a folded bill. \"I said I never forget.\"",
+    "choices": [
+      {
+        "label": "Take it, with interest",
+        "hint": "They insist.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Five dollars for one. \"Inflation,\" they explain.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 5,
+                "reason": "A dollar repaid"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Tell them to pass it on",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They look pleased to have a mission.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 7
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_job_news",
+    "category": "luck",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "They got it",
+    "text": "Someone calls your name, more or less. The person whose application you fixed got the job.",
+    "choices": [
+      {
+        "label": "Celebrate with them",
+        "hint": "1 hour. Lunch is on them.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They talk with their mouth full the whole time.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 25
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Shake hands and go",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"I will not forget it,\" they say.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_tomato",
+    "category": "luck",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "One tomato",
+    "text": "The seedling in the yogurt cup has produced a single tomato, red and entirely yours.",
+    "choices": [
+      {
+        "label": "Eat it now",
+        "hint": "Small and excellent.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It tastes like a whole summer in one bite.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 5
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Give it away",
+        "hint": "A good turn.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The recipient is baffled, then moved.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 7
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stranger_tire_thanks",
+    "category": "luck",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "For the tire",
+    "text": "The person with the flat tire recognizes you. \"I made the meeting. Here, before you argue.\"",
+    "choices": [
+      {
+        "label": "Accept the envelope",
+        "hint": "$15.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Gas money, they call it, though you did not mention gas.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 15,
+                "reason": "Thanks for a tire"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Refuse politely",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They shake your hand for slightly too long.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

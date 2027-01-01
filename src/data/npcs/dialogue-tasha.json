@@ -1,0 +1,116 @@
+[
+  {
+    "id": "tasha_greet_1",
+    "npc": "tasha",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Welcome to Lampwick. I have to say that. Hi."
+  },
+  {
+    "id": "tasha_greet_2",
+    "npc": "tasha",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey. Loan or just the air conditioning? Either's fine, one's cheaper."
+  },
+  {
+    "id": "tasha_greet_3",
+    "npc": "tasha",
+    "intent": "greet",
+    "conditions": [],
+    "text": "If you're signing, sit. If you're not, sit longer."
+  },
+  {
+    "id": "tasha_greet_warm_1",
+    "npc": "tasha",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Oh good, a face I like. Have a mint, they're the only free thing."
+  },
+  {
+    "id": "tasha_greet_warm_2",
+    "npc": "tasha",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I read the new terms this morning. Come here, don't take the Gold one."
+  },
+  {
+    "id": "tasha_greet_cold_1",
+    "npc": "tasha",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Fill out the top half. The top half."
+  },
+  {
+    "id": "tasha_greet_cold_2",
+    "npc": "tasha",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "This is the only window. Go ahead."
+  },
+  {
+    "id": "tasha_chat_1",
+    "npc": "tasha",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The poster says 'Bridge to Tomorrow'. It doesn't say what tomorrow costs."
+  },
+  {
+    "id": "tasha_chat_2",
+    "npc": "tasha",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I'm supposed to say 'convenient' three times per customer. I'm at one."
+  },
+  {
+    "id": "tasha_chat_3",
+    "npc": "tasha",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man paid off his loan today. We don't have a bell for that. I hit a stapler."
+  },
+  {
+    "id": "tasha_chat_4",
+    "npc": "tasha",
+    "intent": "chat",
+    "conditions": [],
+    "text": "They changed the fee's name to 'service contribution'. Same fee. Nicer hat."
+  },
+  {
+    "id": "tasha_goal_1",
+    "npc": "tasha",
+    "intent": "goal",
+    "conditions": [],
+    "text": "There's a credit union hiring. They have a plant. A real one."
+  },
+  {
+    "id": "tasha_goal_2",
+    "npc": "tasha",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Night course in accounting. I want to count money that isn't hurting anyone."
+  },
+  {
+    "id": "tasha_economy_1",
+    "npc": "tasha",
+    "intent": "economy",
+    "conditions": [],
+    "text": "When the line's out the door here, something's wrong everywhere else."
+  },
+  {
+    "id": "tasha_memory_informed_on_1",
+    "npc": "tasha",
+    "intent": "memory",
+    "memory": "informed_on",
+    "conditions": [],
+    "text": "I warned you about the total. In {month} you told my boss. I got written up for caring."
+  },
+  {
+    "id": "tasha_memory_kept_secret_1",
+    "npc": "tasha",
+    "intent": "memory",
+    "memory": "kept_secret",
+    "conditions": [],
+    "text": "You never said where the napkin math came from. {month}, and still nothing. Good."
+  }
+]

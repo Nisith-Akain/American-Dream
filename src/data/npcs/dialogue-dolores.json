@@ -1,0 +1,124 @@
+[
+  {
+    "id": "dolores_greet_1",
+    "npc": "dolores",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Sign the sheet, {player}. Name, time, and no, the pen doesn't come with you."
+  },
+  {
+    "id": "dolores_greet_2",
+    "npc": "dolores",
+    "intent": "greet",
+    "conditions": [],
+    "text": "You're here. Good. Count's at thirty-eight and I like to know who thirty-nine is."
+  },
+  {
+    "id": "dolores_greet_3",
+    "npc": "dolores",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Evening, hon. Soup's soup. Don't ask me which."
+  },
+  {
+    "id": "dolores_greet_warm_1",
+    "npc": "dolores",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "There's my {player}. I saved you the blanket without the mystery."
+  },
+  {
+    "id": "dolores_greet_warm_2",
+    "npc": "dolores",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Sit a minute. You look like somebody who's been polite all day."
+  },
+  {
+    "id": "dolores_greet_cold_1",
+    "npc": "dolores",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Rules are on the wall. I didn't write them small for you to miss them."
+  },
+  {
+    "id": "dolores_greet_cold_2",
+    "npc": "dolores",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Bed's first come. You're not first."
+  },
+  {
+    "id": "dolores_chat_1",
+    "npc": "dolores",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Forty beds, twenty-five beds' worth of budget. I do the other fifteen with tape."
+  },
+  {
+    "id": "dolores_chat_2",
+    "npc": "dolores",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The county sent a form asking how many people we turn away. There's no box big enough."
+  },
+  {
+    "id": "dolores_chat_3",
+    "npc": "dolores",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Somebody donated sixty left-foot slippers. I've had worse weeks."
+  },
+  {
+    "id": "dolores_chat_4",
+    "npc": "dolores",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I've been doing nights nine years. The building still makes one noise I can't place."
+  },
+  {
+    "id": "dolores_goal_1",
+    "npc": "dolores",
+    "intent": "goal",
+    "conditions": [],
+    "text": "A day center. A door open at ten in the morning, when there's nowhere to be. That's all."
+  },
+  {
+    "id": "dolores_goal_2",
+    "npc": "dolores",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The day center grant wants a traffic study. For people on foot."
+  },
+  {
+    "id": "dolores_economy_1",
+    "npc": "dolores",
+    "intent": "economy",
+    "conditions": [],
+    "text": "When the plants cut shifts, I know by Friday. It shows up at my door with a bag."
+  },
+  {
+    "id": "dolores_memory_helped_1",
+    "npc": "dolores",
+    "intent": "memory",
+    "memory": "helped",
+    "conditions": [],
+    "text": "You ladled for me in {month}. Forty people ate and I sat down once."
+  },
+  {
+    "id": "dolores_memory_lied_1",
+    "npc": "dolores",
+    "intent": "memory",
+    "memory": "lied",
+    "conditions": [],
+    "text": "That wallet in {month}. I run a house on trust, hon. There's not much spare."
+  },
+  {
+    "id": "dolores_memory_showed_up_1",
+    "npc": "dolores",
+    "intent": "memory",
+    "memory": "showed_up",
+    "conditions": [],
+    "text": "You kept that cot in {month}. Same time every night. I noticed."
+  }
+]

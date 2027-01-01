@@ -1,0 +1,146 @@
+{
+  "tax": {
+    "ficaEmployee": {
+      "value": 7.65,
+      "unit": "percent",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Sum of 6.2% Social Security and 1.45% Medicare, both on https://www.irs.gov/taxtopics/tc751. Social Security wage cap ignored."
+    },
+    "standardDeduction": {
+      "value": 16100,
+      "unit": "usd",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "sourceDate": "2026-01-01",
+      "isEstimate": false,
+      "note": "Tax year 2026, single."
+    },
+    "bracket10Top": {
+      "value": 12400,
+      "unit": "usd",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "sourceDate": "2026-01-01",
+      "isEstimate": false,
+      "note": "Tax year 2026, single."
+    },
+    "bracket12Top": {
+      "value": 50400,
+      "unit": "usd",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "sourceDate": "2026-01-01",
+      "isEstimate": false,
+      "note": "Tax year 2026, single."
+    },
+    "bracket22Top": {
+      "value": 105700,
+      "unit": "usd",
+      "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "sourceDate": "2026-01-01",
+      "isEstimate": false,
+      "note": "Tax year 2026, single."
+    }
+  },
+  "credit": {
+    "paydayFeePer100": {
+      "value": 15,
+      "unit": "usd",
+      "sourceUrl": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-payday-loan-en-1567/",
+      "sourceDate": "2026-12-28",
+      "isEstimate": false,
+      "note": "CFPB 'typical two-week' fee; page date not recorded, date is the day read."
+    },
+    "creditCardApr": {
+      "value": 22.36,
+      "unit": "percent",
+      "sourceUrl": "https://www.federalreserve.gov/releases/g19/current/",
+      "sourceDate": "2026-09-30",
+      "isEstimate": false,
+      "note": "Q3 2026, accounts assessed interest."
+    },
+    "personalLoanApr": {
+      "value": 11.9,
+      "unit": "percent",
+      "sourceUrl": "https://www.federalreserve.gov/releases/g19/current/",
+      "sourceDate": "2026-09-30",
+      "isEstimate": false,
+      "note": "Q3 2026, 24-month personal loan at commercial banks. Good-credit bank borrowers only."
+    },
+    "savingsApy": {
+      "value": 0.43,
+      "unit": "percent",
+      "sourceUrl": "https://www.fdic.gov/national-rates-and-rate-caps",
+      "sourceDate": "2026-12-21",
+      "isEstimate": false,
+      "note": "FDIC national deposit rate, savings."
+    },
+    "mortgageRate": {
+      "value": 7.21,
+      "unit": "percent",
+      "sourceUrl": "https://www.freddiemac.com/pmms",
+      "sourceDate": "2026-12-24",
+      "isEstimate": false,
+      "note": "30-year fixed average."
+    }
+  },
+  "market": {
+    "indexFundReturn": {
+      "value": 10.0,
+      "unit": "percent",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Compound annual return 1928-2025 computed from Damodaran's cumulative S&P 500 value with dividends (100 to 1,157,598.95), https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html."
+    },
+    "inflation": {
+      "value": 2.5,
+      "unit": "percent",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Compound annual change in CPI-U (series CUUR0000SA0) from November 1996 (158.6) to November 2026 (336.04), BLS public API."
+    }
+  },
+  "living": {
+    "prepaidPhoneMonth": {
+      "value": 30,
+      "unit": "usd_per_month",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed basic prepaid talk, text and data plan."
+    },
+    "basicPhone": {
+      "value": 50,
+      "unit": "usd",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed entry-level prepaid smartphone."
+    },
+    "laundryLoad": {
+      "value": 4.5,
+      "unit": "usd",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed one laundromat wash plus dry."
+    },
+    "workClothes": {
+      "value": 80,
+      "unit": "usd",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed one interview-ready or work outfit with shoes from discount stores."
+    },
+    "communityClass": {
+      "value": 97,
+      "unit": "usd",
+      "sourceUrl": "https://www.azfamily.com/2026/04/28/phoenix-area-community-colleges-keep-tuition-unchanged/",
+      "sourceDate": "2026-04-28",
+      "isEstimate": false,
+      "note": "Maricopa Community Colleges tuition per credit hour, 2026-27."
+    }
+  }
+}

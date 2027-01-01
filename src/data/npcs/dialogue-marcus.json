@@ -1,0 +1,124 @@
+[
+  {
+    "id": "marcus_greet_1",
+    "npc": "marcus",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Morning. Line's short. Don't get used to it."
+  },
+  {
+    "id": "marcus_greet_2",
+    "npc": "marcus",
+    "intent": "greet",
+    "conditions": [],
+    "text": "{player}. You eat yet? Don't lie, I've got half a bagel and a conscience."
+  },
+  {
+    "id": "marcus_greet_3",
+    "npc": "marcus",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey. Boots are dry, coffee's hot. Calling that a good start."
+  },
+  {
+    "id": "marcus_greet_warm_1",
+    "npc": "marcus",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Good to see you, partner. I mean that in the two-man-lift sense."
+  },
+  {
+    "id": "marcus_greet_warm_2",
+    "npc": "marcus",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Sat you a chair. Library's only got one good one."
+  },
+  {
+    "id": "marcus_greet_cold_1",
+    "npc": "marcus",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Yeah. Hi."
+  },
+  {
+    "id": "marcus_greet_cold_2",
+    "npc": "marcus",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I've got applications to do, if it's all the same."
+  },
+  {
+    "id": "marcus_chat_1",
+    "npc": "marcus",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Nineteen years on a lathe. You learn to hear when something's a thousandth off. Forms are about a mile off."
+  },
+  {
+    "id": "marcus_chat_2",
+    "npc": "marcus",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The online application wants a zip code, then tells me my zip code isn't a place."
+  },
+  {
+    "id": "marcus_chat_3",
+    "npc": "marcus",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Good boots are the last thing to sell. You can't walk back to work in a memory of boots."
+  },
+  {
+    "id": "marcus_chat_4",
+    "npc": "marcus",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Man at the desk said I'm overqualified. I told him I'm happy to be under-paid about it."
+  },
+  {
+    "id": "marcus_goal_1",
+    "npc": "marcus",
+    "intent": "goal",
+    "conditions": [],
+    "text": "A shop with chips on the floor and somebody swearing at a gauge. That's what I want."
+  },
+  {
+    "id": "marcus_goal_2",
+    "npc": "marcus",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Sent another one to a machine shop. They want five years on a machine that's three years old."
+  },
+  {
+    "id": "marcus_economy_1",
+    "npc": "marcus",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Order books go quiet before anybody says a word. Watch the loading docks, not the news."
+  },
+  {
+    "id": "marcus_memory_gave_shirt_1",
+    "npc": "marcus",
+    "intent": "memory",
+    "memory": "gave_shirt",
+    "conditions": [],
+    "text": "That shirt from {month}. I've ironed it so often it's afraid of me."
+  },
+  {
+    "id": "marcus_memory_helped_1",
+    "npc": "marcus",
+    "intent": "memory",
+    "memory": "helped",
+    "conditions": [],
+    "text": "You had my back in {month}. Some people watch. You picked up an end."
+  },
+  {
+    "id": "marcus_memory_showed_up_1",
+    "npc": "marcus",
+    "intent": "memory",
+    "memory": "showed_up",
+    "conditions": [],
+    "text": "You sat with me in {month} and didn't try to cheer me up. Right call."
+  }
+]

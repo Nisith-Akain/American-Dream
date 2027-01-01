@@ -1,0 +1,176 @@
+[
+  {
+    "id": "home_health_aide",
+    "track": "care",
+    "level": 1,
+    "title": "Home health aide",
+    "employer": "Gentle Hands Home Care",
+    "wageKey": "home_health_aide",
+    "place": "clinic",
+    "days": [0, 1, 2, 3, 4],
+    "startHour": 8,
+    "hours": 8,
+    "requires": {
+      "items": ["id_card", "work_clothes"],
+      "skills": {
+        "people": 14
+      },
+      "trackDays": 0,
+      "address": false
+    },
+    "mainSkill": "people",
+    "skillGains": {
+      "people": 0.32,
+      "service": 0.12
+    },
+    "strain": {
+      "sleep": -0.9,
+      "food": -0.3,
+      "hygiene": -1.4,
+      "calm": -0.7,
+      "health": 0
+    },
+    "openings": 0.5,
+    "layoffRisk": 0.01
+  },
+  {
+    "id": "nursing_assistant",
+    "track": "care",
+    "level": 2,
+    "title": "Nursing assistant",
+    "employer": "Eastside Community Clinic",
+    "wageKey": "nursing_assistant",
+    "place": "clinic",
+    "days": [0, 1, 2, 3, 4],
+    "startHour": 7,
+    "hours": 8,
+    "requires": {
+      "items": ["id_card", "work_clothes", "phone"],
+      "skills": {
+        "people": 34,
+        "technical": 20
+      },
+      "trackDays": 180,
+      "address": true
+    },
+    "mainSkill": "people",
+    "skillGains": {
+      "people": 0.25,
+      "technical": 0.22
+    },
+    "strain": {
+      "sleep": -1.1,
+      "food": -0.3,
+      "hygiene": -1.6,
+      "calm": -0.9,
+      "health": 0
+    },
+    "openings": 0.42,
+    "layoffRisk": 0.01
+  },
+  {
+    "id": "licensed_practical_nurse",
+    "track": "care",
+    "level": 3,
+    "title": "Practical nurse",
+    "employer": "Eastside Community Clinic",
+    "wageKey": "licensed_practical_nurse",
+    "place": "clinic",
+    "days": [0, 1, 2, 3, 4],
+    "startHour": 7,
+    "hours": 8,
+    "requires": {
+      "items": ["id_card", "work_clothes", "phone"],
+      "skills": {
+        "people": 50,
+        "technical": 58
+      },
+      "trackDays": 700,
+      "address": true
+    },
+    "mainSkill": "technical",
+    "skillGains": {
+      "technical": 0.2,
+      "people": 0.15
+    },
+    "strain": {
+      "sleep": -1.1,
+      "food": -0.3,
+      "hygiene": -1.4,
+      "calm": -1.1,
+      "health": 0
+    },
+    "openings": 0.12,
+    "layoffRisk": 0.01
+  },
+  {
+    "id": "patient_care_tech",
+    "track": "care",
+    "level": 2,
+    "title": "Patient care technician",
+    "employer": "Kestrel Ridge Medical Center",
+    "wageKey": "nursing_assistant",
+    "place": "hospital",
+    "days": [2, 3, 4, 5, 6],
+    "startHour": 7,
+    "hours": 9,
+    "requires": {
+      "items": ["id_card", "work_clothes", "phone"],
+      "skills": {
+        "people": 32,
+        "technical": 24
+      },
+      "trackDays": 180,
+      "address": true
+    },
+    "mainSkill": "people",
+    "skillGains": {
+      "people": 0.25,
+      "technical": 0.2
+    },
+    "strain": {
+      "sleep": -1.4,
+      "food": -0.7,
+      "hygiene": -1.8,
+      "calm": -0.8,
+      "health": -0.03
+    },
+    "openings": 0.4,
+    "layoffRisk": 0.01
+  },
+  {
+    "id": "registered_nurse",
+    "track": "care",
+    "level": 3,
+    "title": "Registered nurse",
+    "employer": "Kestrel Ridge Medical Center",
+    "wageKey": "registered_nurse",
+    "place": "hospital",
+    "days": [2, 3, 4, 5, 6],
+    "startHour": 7,
+    "hours": 12,
+    "requires": {
+      "items": ["id_card", "work_clothes", "phone"],
+      "skills": {
+        "people": 58,
+        "technical": 70
+      },
+      "trackDays": 1000,
+      "address": true
+    },
+    "mainSkill": "technical",
+    "skillGains": {
+      "technical": 0.15,
+      "people": 0.1
+    },
+    "strain": {
+      "sleep": -1.4,
+      "food": -0.7,
+      "hygiene": -1.6,
+      "calm": -0.9,
+      "health": 0
+    },
+    "openings": 0.08,
+    "layoffRisk": 0.008
+  }
+]

@@ -1,0 +1,985 @@
+[
+  {
+    "id": "found_wallet",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [["housing", "in", ["street", "shelter", "couch", "motel", "shared_room"]]],
+    "npc": null,
+    "title": "A wallet on the bench",
+    "text": "A wallet: sixty dollars, a bus pass, an ID with a tired face. Nobody is looking.",
+    "choices": [
+      {
+        "label": "Return it, all of it",
+        "hint": "2 hours. No reward promised.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The owner cries a little and gives you twenty.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "money",
+                "amount": 20,
+                "reason": "Reward for a returned wallet"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 12
+              },
+              {
+                "type": "moment",
+                "text": "Returned a full wallet while having almost nothing.",
+                "weight": 45
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The owner counts the cash in front of you, then shuts the door.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              },
+              {
+                "type": "moment",
+                "text": "Returned a full wallet while having almost nothing.",
+                "weight": 45
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Keep the cash",
+        "hint": "$60 now. You'll know, and others might.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The money spends the same. The face on the ID doesn't leave.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 60,
+                "reason": "Cash from a found wallet"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -9
+              },
+              {
+                "type": "schedule",
+                "event": "wallet_owner",
+                "minDays": 10,
+                "maxDays": 40
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Leave it there",
+        "hint": "Free. Not your problem.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Someone else's test now.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wallet_owner",
+    "category": "luck",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "That face",
+    "text": "The face from the wallet you emptied is in the line ahead of you, telling someone about the sixty dollars.",
+    "choices": [
+      {
+        "label": "Own up and pay it back",
+        "hint": "Costs $60. Ends it.",
+        "conditions": [["money", ">=", 60]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Huh,\" they say, and count it in front of you.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -60,
+                "reason": "Returned wallet cash"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Keep your head down",
+        "hint": "Free. It sits with you.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You give up your place in the line.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -12
+              },
+              {
+                "type": "time",
+                "hours": 2
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They look at you a moment too long. So does Dolores.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              },
+              {
+                "type": "relationship",
+                "npc": "dolores",
+                "trust": -10
+              },
+              {
+                "type": "remember",
+                "npc": "dolores",
+                "kind": "lied",
+                "weight": -0.4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scratch_card",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 5,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "A two-dollar card",
+    "text": "The counter has a card called Fortune Harvest. The odds are printed on the back in a font for ants.",
+    "choices": [
+      {
+        "label": "Buy one",
+        "hint": "Costs $2. Mostly loses.",
+        "conditions": [["money", ">=", 2]],
+        "outcomes": [
+          {
+            "weight": 8,
+            "text": "Nothing. A cartoon carrot grins.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -2,
+                "reason": "Scratch card"
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "text": "Twenty dollars. You do not buy another, heroically.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -2,
+                "reason": "Scratch card"
+              },
+              {
+                "type": "money",
+                "amount": 20,
+                "reason": "Scratch card win"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have two dollars to spare."
+      },
+      {
+        "label": "Keep your two dollars",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The carrot will live.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bike_offer",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [["has.bike", "==", false]],
+    "npc": null,
+    "title": "A bike, cheap",
+    "text": "A man with a van has a bike for $35. He says it was his nephew's. He says \"nephew\" like he's trying the word.",
+    "choices": [
+      {
+        "label": "Buy it",
+        "hint": "Costs $35. Good deal, or trouble later.",
+        "conditions": [["money", ">=", 35]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It rides. The bell is excellent.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -35,
+                "reason": "Second-hand bike"
+              },
+              {
+                "type": "item",
+                "item": "bike",
+                "gain": true
+              },
+              {
+                "type": "schedule",
+                "event": "bike_claim",
+                "minDays": 15,
+                "maxDays": 45
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Walk away",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The man tries the word \"nephew\" on the next person.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bike_claim",
+    "category": "luck",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [["has.bike", "==", true]],
+    "npc": null,
+    "title": "\"That's my bike\"",
+    "text": "The cheap bike from the man with the van has a previous owner, who has the receipt and a photo of the bell.",
+    "choices": [
+      {
+        "label": "Hand it over",
+        "hint": "Lose the bike. No trouble.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They thank you, which makes it worse.",
+            "effects": [
+              {
+                "type": "item",
+                "item": "bike",
+                "gain": false
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Offer to pay for it properly",
+        "hint": "Costs $50. Keep the bike.",
+        "conditions": [["money", ">=", 50]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They take it and leave you the bell.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -50,
+                "reason": "Paid the bike's owner"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      }
+    ]
+  },
+  {
+    "id": "flyer_study",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 100,
+    "once": false,
+    "conditions": [["housing", "in", ["street", "shelter", "couch", "motel", "shared_room"]]],
+    "npc": null,
+    "title": "Paid study volunteers",
+    "text": "A flyer: a sleep study pays for one night. You will be wired up and watched by graduate students.",
+    "choices": [
+      {
+        "label": "Sign up",
+        "hint": "A night in a bed, paid. Odd sleep.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Forty wires and the best mattress of the year.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 10
+              },
+              {
+                "type": "money",
+                "amount": 75,
+                "reason": "Sleep study"
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 10
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "A student says \"interesting\" at 4 a.m. and won't say why.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 10
+              },
+              {
+                "type": "money",
+                "amount": 75,
+                "reason": "Sleep study"
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -10
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Not for you",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The flyer keeps flapping.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "free_clothes",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [
+      ["housing", "in", ["street", "shelter", "couch", "motel", "shared_room"]],
+      ["has.work_clothes", "==", false]
+    ],
+    "npc": null,
+    "title": "A clothing drive",
+    "text": "A church lot full of folding tables. Among the holiday sweaters, one good interview outfit, roughly your size.",
+    "choices": [
+      {
+        "label": "Line up early for it",
+        "hint": "3 hours. You might get the outfit.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It fits everywhere but the wrists. Wrists are optional.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "item",
+                "item": "work_clothes",
+                "gain": true
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": 8
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Someone beats you by one place. You get a very warm sweater.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Skip it",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The sweaters find other homes.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "phone_dies",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 120,
+    "once": false,
+    "conditions": [["has.phone", "==", true]],
+    "npc": null,
+    "title": "Black screen",
+    "text": "Your phone dies mid-sentence. It holds your contacts, your alarm and a photo of a dog you met once.",
+    "choices": [
+      {
+        "label": "Pay for a repair",
+        "hint": "Costs $40. Saves the phone.",
+        "conditions": [["money", ">=", 40]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It returns, dog and all.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -40,
+                "reason": "Phone repair"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Try rice and prayer",
+        "hint": "Free. It might not come back.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It flickers awake. You tell no one how.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Dead. The dog is gone.",
+            "effects": [
+              {
+                "type": "item",
+                "item": "phone",
+                "gain": false
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -12
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tax_refund",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [["day", ">=", 90]],
+    "npc": null,
+    "title": "An unexpected deposit",
+    "text": "The tax office has sent money and a letter explaining it may want some of it back.",
+    "choices": [
+      {
+        "label": "Bank it and wait a month",
+        "hint": "Safe. Get most of it later.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It sits there, untouched, radiating temptation.",
+            "effects": [
+              {
+                "type": "schedule",
+                "event": "refund_review",
+                "minDays": 20,
+                "maxDays": 40
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Spend it now",
+        "hint": "$260 today. Expect to repay some.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Groceries, socks, a moment of being rich.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 260,
+                "reason": "Tax refund"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 12
+              },
+              {
+                "type": "schedule",
+                "event": "refund_clawback",
+                "minDays": 25,
+                "maxDays": 50
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "refund_review",
+    "category": "luck",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "Review complete",
+    "text": "The refund you left alone has finished being reviewed.",
+    "choices": [
+      {
+        "label": "See what's left",
+        "hint": "No cost.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "All yours. The first letter was just being dramatic.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 260,
+                "reason": "Tax refund"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              },
+              {
+                "type": "credit",
+                "amount": 5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They keep a slice. The rest is yours.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 170,
+                "reason": "Tax refund, adjusted"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "refund_clawback",
+    "category": "luck",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "They want some back",
+    "text": "The tax office's letter warned you. You spent the refund. Now they would like $90 of it.",
+    "choices": [
+      {
+        "label": "Pay it now",
+        "hint": "Costs $90. Clean slate.",
+        "conditions": [["money", ">=", 90]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Done. No further letters, for now.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -90,
+                "reason": "Refund repayment"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Set up payments",
+        "hint": "Free today. Adds $110 of debt.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Small bites, small extra, large envelope.",
+            "effects": [
+              {
+                "type": "debt",
+                "kind": "bill",
+                "amount": 110,
+                "label": "Tax repayment plan"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "car_splash",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [["weather", "==", "rain"]],
+    "npc": null,
+    "title": "Puddle",
+    "text": "A delivery van takes the corner through the only puddle in the county. You are its whole target.",
+    "choices": [
+      {
+        "label": "Find a wash",
+        "hint": "Costs $6. Clean again.",
+        "conditions": [["money", ">=", 6]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A laundromat, a bathroom tap, dignity restored.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -6,
+                "reason": "Wash and dry"
+              },
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": 10
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Drip dry",
+        "hint": "Free. You'll look it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You dry in stripes.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -18
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "A stranger offers napkins and swears at the van on your behalf.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -12
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "raffle_win",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["npc.mei.met", "==", true],
+      ["npc.mei.gone", "==", false]
+    ],
+    "npc": "mei",
+    "title": "You won a raffle",
+    "text": "You don't remember entering. The prize is a countertop grill and a year of a magazine about boats.",
+    "choices": [
+      {
+        "label": "Sell the grill",
+        "hint": "1 hour. Cash.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The buyer haggles over a free grill.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "money",
+                "amount": 45,
+                "reason": "Sold a raffle grill"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Give it to someone who cooks",
+        "hint": "Mei would use it. She remembers.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Where did you get this.\" She plugs it in before you answer.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "mei",
+                "trust": 5,
+                "affection": 10
+              },
+              {
+                "type": "remember",
+                "npc": "mei",
+                "kind": "gave_grill",
+                "weight": 0.5
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 15
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stolen_bike",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 5,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["has.bike", "==", true],
+      ["day", ">=", 20]
+    ],
+    "npc": null,
+    "title": "The lock held. The post didn't.",
+    "text": "Your lock is fine. It is lying on the ground beside the stump of what it was attached to.",
+    "choices": [
+      {
+        "label": "Buy a used replacement",
+        "hint": "Costs $110. Back on wheels.",
+        "conditions": [["money", ">=", 110]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "This one squeaks, which you choose to call a security feature.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -110,
+                "reason": "Replacement bike"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Walk for now",
+        "hint": "Free. Lose the bike.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Miles again.",
+            "effects": [
+              {
+                "type": "item",
+                "item": "bike",
+                "gain": false
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

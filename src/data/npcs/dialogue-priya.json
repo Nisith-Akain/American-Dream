@@ -1,0 +1,116 @@
+[
+  {
+    "id": "priya_greet_1",
+    "npc": "priya",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi, {player}. I have your tab. It's a real tab, it's yellow."
+  },
+  {
+    "id": "priya_greet_2",
+    "npc": "priya",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Take a number. I know, you're the only one here. Take it anyway."
+  },
+  {
+    "id": "priya_greet_3",
+    "npc": "priya",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Give me one second, I'm losing an argument with a portal."
+  },
+  {
+    "id": "priya_greet_warm_1",
+    "npc": "priya",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Good, someone who brings the right documents. You have no idea."
+  },
+  {
+    "id": "priya_greet_warm_2",
+    "npc": "priya",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I moved you to the top of the pile. There are several piles."
+  },
+  {
+    "id": "priya_greet_cold_1",
+    "npc": "priya",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I can see you at two-fifteen. It's nine."
+  },
+  {
+    "id": "priya_greet_cold_2",
+    "npc": "priya",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I'll need that in writing, with a date."
+  },
+  {
+    "id": "priya_chat_1",
+    "npc": "priya",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Ninety-one open cases. I closed three and four arrived."
+  },
+  {
+    "id": "priya_chat_2",
+    "npc": "priya",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The form changed on Monday. The instructions for the form change next year."
+  },
+  {
+    "id": "priya_chat_3",
+    "npc": "priya",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I ate lunch sitting down on Tuesday. I'm still riding it."
+  },
+  {
+    "id": "priya_chat_4",
+    "npc": "priya",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Someone upstairs wants us to be 'client-centered' and also removed the chairs."
+  },
+  {
+    "id": "priya_goal_1",
+    "npc": "priya",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Torts exam Thursday. I've been reading on the bus with my whole face."
+  },
+  {
+    "id": "priya_goal_2",
+    "npc": "priya",
+    "intent": "goal",
+    "conditions": [],
+    "text": "When I finish law school I'm going to sue a form."
+  },
+  {
+    "id": "priya_economy_1",
+    "npc": "priya",
+    "intent": "economy",
+    "conditions": [],
+    "text": "My waiting room is a leading indicator. Right now it's standing room."
+  },
+  {
+    "id": "priya_memory_helped_1",
+    "npc": "priya",
+    "intent": "memory",
+    "memory": "helped",
+    "conditions": [],
+    "text": "You chased those documents in {month}. I nearly cried at a stamp."
+  },
+  {
+    "id": "priya_memory_gave_lunch_1",
+    "npc": "priya",
+    "intent": "memory",
+    "memory": "gave_lunch",
+    "conditions": [],
+    "text": "The sandwich in {month}. I remember it better than my last exam."
+  }
+]

@@ -1,0 +1,1498 @@
+[
+  {
+    "id": "any_memory_repaid_loan_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "repaid_loan",
+    "conditions": [],
+    "text": "You paid me back in {month}. I don't forget that."
+  },
+  {
+    "id": "any_memory_repaid_loan_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "repaid_loan",
+    "conditions": [],
+    "text": "{month}. Every dollar, right when you said. That counts."
+  },
+  {
+    "id": "any_memory_repaid_loan_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "repaid_loan",
+    "conditions": [],
+    "text": "I still think about {month}, when the money just came back without me asking."
+  },
+  {
+    "id": "any_memory_repaid_loan_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "repaid_loan",
+    "conditions": [],
+    "text": "You squared up in {month}. You'd be surprised how rare."
+  },
+  {
+    "id": "any_memory_repaid_loan_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "repaid_loan",
+    "conditions": [],
+    "text": "After {month}, I'd lend to you again."
+  },
+  {
+    "id": "any_heard_repaid_loan_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "repaid_loan",
+    "conditions": [],
+    "text": "{from} tells me you pay people back. Good to know."
+  },
+  {
+    "id": "any_heard_repaid_loan_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "repaid_loan",
+    "conditions": [],
+    "text": "Money you borrow comes home, apparently. That's {from}'s report."
+  },
+  {
+    "id": "any_memory_stiffed_loan_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stiffed_loan",
+    "conditions": [],
+    "text": "About {month}. The money. I haven't forgotten, in case you were hoping."
+  },
+  {
+    "id": "any_memory_stiffed_loan_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stiffed_loan",
+    "conditions": [],
+    "text": "You said you'd pay me. That was {month}."
+  },
+  {
+    "id": "any_memory_stiffed_loan_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stiffed_loan",
+    "conditions": [],
+    "text": "I did the sums again. {month} still doesn't add up."
+  },
+  {
+    "id": "any_memory_stiffed_loan_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stiffed_loan",
+    "conditions": [],
+    "text": "I'd like to be friendlier. {month} keeps getting in the way."
+  },
+  {
+    "id": "any_memory_stiffed_loan_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stiffed_loan",
+    "conditions": [],
+    "text": "Lending to you was a lesson. Tuition was due in {month}."
+  },
+  {
+    "id": "any_heard_stiffed_loan_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stiffed_loan",
+    "conditions": [],
+    "text": "{from} is still waiting on money from {month}. Funny what comes up over coffee."
+  },
+  {
+    "id": "any_heard_stiffed_loan_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stiffed_loan",
+    "conditions": [],
+    "text": "Before you ask me for anything: I've talked to {from}."
+  },
+  {
+    "id": "any_memory_lent_money_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "lent_money",
+    "conditions": [],
+    "text": "You came through in {month}, when I was short."
+  },
+  {
+    "id": "any_memory_lent_money_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "lent_money",
+    "conditions": [],
+    "text": "That money in {month} kept my lights on."
+  },
+  {
+    "id": "any_memory_lent_money_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "lent_money",
+    "conditions": [],
+    "text": "I remember who had a few dollars for me in {month}. It was a short list."
+  },
+  {
+    "id": "any_memory_lent_money_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "lent_money",
+    "conditions": [],
+    "text": "You lent it in {month} and didn't make me feel small. That's the bit I kept."
+  },
+  {
+    "id": "any_memory_lent_money_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "lent_money",
+    "conditions": [],
+    "text": "I've meant to say it properly for a while. {month}: thanks."
+  },
+  {
+    "id": "any_heard_lent_money_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "lent_money",
+    "conditions": [],
+    "text": "{from} got through a tight patch on your dime. That was decent."
+  },
+  {
+    "id": "any_heard_lent_money_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "lent_money",
+    "conditions": [],
+    "text": "So you're the one who helped {from} out. In {month}, was it?"
+  },
+  {
+    "id": "any_memory_forgave_loan_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "forgave_loan",
+    "conditions": [],
+    "text": "You told me to forget what I owed. {month}. I can't forget it."
+  },
+  {
+    "id": "any_memory_forgave_loan_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "forgave_loan",
+    "conditions": [],
+    "text": "In {month} you let me off. I slept that night."
+  },
+  {
+    "id": "any_memory_forgave_loan_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "forgave_loan",
+    "conditions": [],
+    "text": "You could've chased me for it. You didn't."
+  },
+  {
+    "id": "any_memory_forgave_loan_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "forgave_loan",
+    "conditions": [],
+    "text": "That debt you tore up in {month}: I'm still surprised."
+  },
+  {
+    "id": "any_memory_forgave_loan_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "forgave_loan",
+    "conditions": [],
+    "text": "Nobody writes things off for people like me. You did, in {month}."
+  },
+  {
+    "id": "any_heard_forgave_loan_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "forgave_loan",
+    "conditions": [],
+    "text": "You tore up what {from} owed? I had to hear it twice."
+  },
+  {
+    "id": "any_heard_forgave_loan_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "forgave_loan",
+    "conditions": [],
+    "text": "{from} can't stop saying you let a debt go in {month}."
+  },
+  {
+    "id": "any_memory_gift_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gift",
+    "conditions": [],
+    "text": "I still have what you gave me in {month}."
+  },
+  {
+    "id": "any_memory_gift_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gift",
+    "conditions": [],
+    "text": "That thing in {month}, the present. It landed at a good moment."
+  },
+  {
+    "id": "any_memory_gift_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gift",
+    "conditions": [],
+    "text": "You showed up with something for me in {month}. I've been nicer since."
+  },
+  {
+    "id": "any_memory_gift_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gift",
+    "conditions": [],
+    "text": "I think about {month}. Nobody else brought me anything."
+  },
+  {
+    "id": "any_memory_gift_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gift",
+    "conditions": [],
+    "text": "Small thing, in {month}. Big deal, to me."
+  },
+  {
+    "id": "any_heard_gift_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gift",
+    "conditions": [],
+    "text": "I hear {from} got a present. Don't look so shy about it."
+  },
+  {
+    "id": "any_heard_gift_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gift",
+    "conditions": [],
+    "text": "{from} showed me what you gave them. Thoughtful."
+  },
+  {
+    "id": "any_memory_good_date_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "good_date",
+    "conditions": [],
+    "text": "I keep going back to that evening in {month}."
+  },
+  {
+    "id": "any_memory_good_date_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "good_date",
+    "conditions": [],
+    "text": "{month} was a good night. I don't get many."
+  },
+  {
+    "id": "any_memory_good_date_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "good_date",
+    "conditions": [],
+    "text": "You made me laugh in {month} and I'm still a bit annoyed about it."
+  },
+  {
+    "id": "any_memory_good_date_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "good_date",
+    "conditions": [],
+    "text": "That night in {month}. Yes. That one."
+  },
+  {
+    "id": "any_memory_good_date_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "good_date",
+    "conditions": [],
+    "text": "If someone asked for a good memory, I'd hand them {month}."
+  },
+  {
+    "id": "any_heard_good_date_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "good_date",
+    "conditions": [],
+    "text": "{from} was humming. Your name came up."
+  },
+  {
+    "id": "any_heard_good_date_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "good_date",
+    "conditions": [],
+    "text": "A nice night in {month}, {from} says. No further questions."
+  },
+  {
+    "id": "any_memory_helped_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "helped",
+    "conditions": [],
+    "text": "You pitched in during {month}. I noticed."
+  },
+  {
+    "id": "any_memory_helped_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "helped",
+    "conditions": [],
+    "text": "When I needed a hand in {month}, there were yours."
+  },
+  {
+    "id": "any_memory_helped_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "helped",
+    "conditions": [],
+    "text": "{month}. You didn't have to, and you did."
+  },
+  {
+    "id": "any_memory_helped_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "helped",
+    "conditions": [],
+    "text": "I still owe you for {month}. Not money. The other thing."
+  },
+  {
+    "id": "any_memory_helped_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "helped",
+    "conditions": [],
+    "text": "You helped me out in {month}. That buys a lot with me."
+  },
+  {
+    "id": "any_heard_helped_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "helped",
+    "conditions": [],
+    "text": "{from} says you turn up with your sleeves already rolled."
+  },
+  {
+    "id": "any_heard_helped_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "helped",
+    "conditions": [],
+    "text": "Word is you got {from} out of a jam in {month}."
+  },
+  {
+    "id": "any_memory_refused_help_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "refused_help",
+    "conditions": [],
+    "text": "I asked you for something in {month}. I remember the answer."
+  },
+  {
+    "id": "any_memory_refused_help_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "refused_help",
+    "conditions": [],
+    "text": "You couldn't, back in {month}. I understand it. I still felt it."
+  },
+  {
+    "id": "any_memory_refused_help_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "refused_help",
+    "conditions": [],
+    "text": "After {month} I stopped asking you things."
+  },
+  {
+    "id": "any_memory_refused_help_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "refused_help",
+    "conditions": [],
+    "text": "You said no in {month}. Fair. Noted, but fair."
+  },
+  {
+    "id": "any_memory_refused_help_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "refused_help",
+    "conditions": [],
+    "text": "I'm not sore about {month}. Much."
+  },
+  {
+    "id": "any_heard_refused_help_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "refused_help",
+    "conditions": [],
+    "text": "{from} asked you for a hand, I gather. Didn't get one."
+  },
+  {
+    "id": "any_heard_refused_help_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "refused_help",
+    "conditions": [],
+    "text": "I'd ask you a favor, but {from} told me how that goes."
+  },
+  {
+    "id": "any_memory_broke_up_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "broke_up",
+    "conditions": [],
+    "text": "It's been since {month}. I'm alright. Mostly alright."
+  },
+  {
+    "id": "any_memory_broke_up_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "broke_up",
+    "conditions": [],
+    "text": "I still walk the long way because of {month}."
+  },
+  {
+    "id": "any_memory_broke_up_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "broke_up",
+    "conditions": [],
+    "text": "We ended in {month}. Let's be decent about it."
+  },
+  {
+    "id": "any_memory_broke_up_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "broke_up",
+    "conditions": [],
+    "text": "I'm not angry about {month}. I had to practice that."
+  },
+  {
+    "id": "any_memory_broke_up_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "broke_up",
+    "conditions": [],
+    "text": "{month} left me not knowing where to put my eyes."
+  },
+  {
+    "id": "any_heard_broke_up_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "broke_up",
+    "conditions": [],
+    "text": "{from} told me how it ended. I won't ask."
+  },
+  {
+    "id": "any_heard_broke_up_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "broke_up",
+    "conditions": [],
+    "text": "Breakups are rotten. {from} mentioned {month}, that's all."
+  },
+  {
+    "id": "any_memory_hired_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "hired",
+    "conditions": [],
+    "text": "You took me on in {month}. Regular meals. Imagine."
+  },
+  {
+    "id": "any_memory_hired_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "hired",
+    "conditions": [],
+    "text": "I've had a schedule ever since {month}. You did that."
+  },
+  {
+    "id": "any_memory_hired_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "hired",
+    "conditions": [],
+    "text": "You gave me work in {month}, and didn't ask for my life story."
+  },
+  {
+    "id": "any_memory_hired_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "hired",
+    "conditions": [],
+    "text": "That job from {month}: I'm trying not to let you down."
+  },
+  {
+    "id": "any_memory_hired_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "hired",
+    "conditions": [],
+    "text": "A yes, in {month}. I'd had a lot of the other one."
+  },
+  {
+    "id": "any_heard_hired_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "hired",
+    "conditions": [],
+    "text": "You gave {from} a job? They won't shut up about having a schedule."
+  },
+  {
+    "id": "any_heard_hired_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "hired",
+    "conditions": [],
+    "text": "I hear you're hiring people who need it. {from} says since {month}."
+  },
+  {
+    "id": "any_memory_fired_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "fired",
+    "conditions": [],
+    "text": "You let me go in {month}. I haven't got a speech."
+  },
+  {
+    "id": "any_memory_fired_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "fired",
+    "conditions": [],
+    "text": "{month} was a bad month. You were in it."
+  },
+  {
+    "id": "any_memory_fired_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "fired",
+    "conditions": [],
+    "text": "Rent didn't care that it was just business, back in {month}."
+  },
+  {
+    "id": "any_memory_fired_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "fired",
+    "conditions": [],
+    "text": "I found my feet after {month}. The timing did not help."
+  },
+  {
+    "id": "any_memory_fired_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "fired",
+    "conditions": [],
+    "text": "You looked sorry in {month}. It didn't pay anything."
+  },
+  {
+    "id": "any_heard_fired_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "fired",
+    "conditions": [],
+    "text": "{from} is out of a job, and says that was you. Sleep alright?"
+  },
+  {
+    "id": "any_heard_fired_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "fired",
+    "conditions": [],
+    "text": "I know about {month}. {from} didn't dress it up."
+  },
+  {
+    "id": "any_memory_hard_worker_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "hard_worker",
+    "conditions": [],
+    "text": "You put your back into it in {month}. People saw."
+  },
+  {
+    "id": "any_memory_hard_worker_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "hard_worker",
+    "conditions": [],
+    "text": "I watched you in {month}. No standing around. Good."
+  },
+  {
+    "id": "any_memory_hard_worker_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "hard_worker",
+    "conditions": [],
+    "text": "I tell people you can work. {month} is my evidence."
+  },
+  {
+    "id": "any_memory_hard_worker_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "hard_worker",
+    "conditions": [],
+    "text": "That job in {month}, you did it right the first time."
+  },
+  {
+    "id": "any_memory_hard_worker_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "hard_worker",
+    "conditions": [],
+    "text": "You earned it in {month}. Every bit."
+  },
+  {
+    "id": "any_heard_hard_worker_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "hard_worker",
+    "conditions": [],
+    "text": "{from} says you work like the rent's due."
+  },
+  {
+    "id": "any_heard_hard_worker_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "hard_worker",
+    "conditions": [],
+    "text": "You came recommended: {from} watched you work in {month}."
+  },
+  {
+    "id": "any_memory_no_show_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "no_show",
+    "conditions": [],
+    "text": "{month}. I waited. You didn't."
+  },
+  {
+    "id": "any_memory_no_show_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "no_show",
+    "conditions": [],
+    "text": "I held a place for you in {month}. It stayed empty."
+  },
+  {
+    "id": "any_memory_no_show_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "no_show",
+    "conditions": [],
+    "text": "You were expected, back in {month}."
+  },
+  {
+    "id": "any_memory_no_show_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "no_show",
+    "conditions": [],
+    "text": "After {month}, I count you when I see you."
+  },
+  {
+    "id": "any_memory_no_show_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "no_show",
+    "conditions": [],
+    "text": "Things happen. In {month}, one of them happened to me: you weren't there."
+  },
+  {
+    "id": "any_heard_no_show_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "no_show",
+    "conditions": [],
+    "text": "{from} waited for you. Should I bother?"
+  },
+  {
+    "id": "any_heard_no_show_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "no_show",
+    "conditions": [],
+    "text": "Hard to count on, says {from}. Prove them wrong."
+  },
+  {
+    "id": "any_memory_rent_late_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "rent_late",
+    "conditions": [],
+    "text": "The rent was late in {month}. Dates matter to me."
+  },
+  {
+    "id": "any_memory_rent_late_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "rent_late",
+    "conditions": [],
+    "text": "I had to chase you in {month}. I hate chasing."
+  },
+  {
+    "id": "any_memory_rent_late_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "rent_late",
+    "conditions": [],
+    "text": "{month}'s rent arrived eventually. 'Eventually' isn't in the lease."
+  },
+  {
+    "id": "any_memory_rent_late_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "rent_late",
+    "conditions": [],
+    "text": "I've circled {month} in red."
+  },
+  {
+    "id": "any_memory_rent_late_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "rent_late",
+    "conditions": [],
+    "text": "{month}'s rent was late. I noticed, and I'm still noticing."
+  },
+  {
+    "id": "any_heard_rent_late_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "rent_late",
+    "conditions": [],
+    "text": "{from} mentions your rent has a relaxed relationship with dates."
+  },
+  {
+    "id": "any_heard_rent_late_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "rent_late",
+    "conditions": [],
+    "text": "Slow with the rent in {month}? {from} brought it up, not me."
+  },
+  {
+    "id": "any_memory_evicted_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "evicted",
+    "conditions": [],
+    "text": "Filing those papers in {month} wasn't my favorite morning."
+  },
+  {
+    "id": "any_memory_evicted_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "evicted",
+    "conditions": [],
+    "text": "You've had somewhere steady since {month}? I do wonder."
+  },
+  {
+    "id": "any_memory_evicted_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "evicted",
+    "conditions": [],
+    "text": "That notice in {month} was procedure. I know how it reads from your side."
+  },
+  {
+    "id": "any_memory_evicted_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "evicted",
+    "conditions": [],
+    "text": "{month} went badly for both of us. Worse for you, I'll grant."
+  },
+  {
+    "id": "any_memory_evicted_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "evicted",
+    "conditions": [],
+    "text": "No speeches about {month}. The locks got changed, and there it is."
+  },
+  {
+    "id": "any_heard_evicted_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "evicted",
+    "conditions": [],
+    "text": "{from} told me about your place. I'm sorry."
+  },
+  {
+    "id": "any_heard_evicted_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "evicted",
+    "conditions": [],
+    "text": "If you need a number for somewhere to stay, ask. {from} told me about {month}."
+  },
+  {
+    "id": "any_memory_good_tenant_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "good_tenant",
+    "conditions": [],
+    "text": "I had you down in {month} as no trouble. High praise."
+  },
+  {
+    "id": "any_memory_good_tenant_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "good_tenant",
+    "conditions": [],
+    "text": "You left things right in {month}. I took a photo."
+  },
+  {
+    "id": "any_memory_good_tenant_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "good_tenant",
+    "conditions": [],
+    "text": "{month}: rent on time, nothing on fire. Keep it up."
+  },
+  {
+    "id": "any_memory_good_tenant_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "good_tenant",
+    "conditions": [],
+    "text": "You respected the building in {month}. It doesn't get much of that."
+  },
+  {
+    "id": "any_memory_good_tenant_5",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "good_tenant",
+    "conditions": [],
+    "text": "I'd rent to you again. I said that in {month} and I'm not taking it back."
+  },
+  {
+    "id": "any_heard_good_tenant_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "good_tenant",
+    "conditions": [],
+    "text": "Quiet, pays up, doesn't keep a goose. {from} speaks well of you."
+  },
+  {
+    "id": "any_heard_good_tenant_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "good_tenant",
+    "conditions": [],
+    "text": "{from} calls you a tidy tenant. From them, that's poetry."
+  },
+  {
+    "id": "any_memory_gave_shirt_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_shirt",
+    "conditions": [],
+    "text": "That shirt in {month} fit. Nobody gets that right."
+  },
+  {
+    "id": "any_memory_gave_shirt_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_shirt",
+    "conditions": [],
+    "text": "I wore what you bought me. {month}. I remember."
+  },
+  {
+    "id": "any_memory_gave_shirt_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_shirt",
+    "conditions": [],
+    "text": "You dressed me for it in {month}."
+  },
+  {
+    "id": "any_heard_gave_shirt_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_shirt",
+    "conditions": [],
+    "text": "{from} is wearing a shirt you bought. Stands taller in it, too."
+  },
+  {
+    "id": "any_heard_gave_shirt_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_shirt",
+    "conditions": [],
+    "text": "The shirt in {month}: {from} told me. Good call."
+  },
+  {
+    "id": "any_memory_gave_grill_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_grill",
+    "conditions": [],
+    "text": "The grill from {month} has done four hundred sandwiches."
+  },
+  {
+    "id": "any_memory_gave_grill_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_grill",
+    "conditions": [],
+    "text": "Free grill, {month}. Best supplier I've had."
+  },
+  {
+    "id": "any_memory_gave_grill_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_grill",
+    "conditions": [],
+    "text": "You walked in with an appliance in {month}. Unusual. Welcome."
+  },
+  {
+    "id": "any_heard_gave_grill_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_grill",
+    "conditions": [],
+    "text": "{from} has a new grill and your name on the story."
+  },
+  {
+    "id": "any_heard_gave_grill_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_grill",
+    "conditions": [],
+    "text": "Kitchen equipment? {from} says you just hand it out."
+  },
+  {
+    "id": "any_memory_gave_lunch_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_lunch",
+    "conditions": [],
+    "text": "You fed me in {month}. I'd forgotten that was an option."
+  },
+  {
+    "id": "any_memory_gave_lunch_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_lunch",
+    "conditions": [],
+    "text": "Lunch, {month}. I ate it between two crises."
+  },
+  {
+    "id": "any_memory_gave_lunch_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_lunch",
+    "conditions": [],
+    "text": "Someone brought me food in {month}. It was you."
+  },
+  {
+    "id": "any_heard_gave_lunch_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_lunch",
+    "conditions": [],
+    "text": "{from} got fed, I hear. By you, of all people with no budget."
+  },
+  {
+    "id": "any_heard_gave_lunch_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "gave_lunch",
+    "conditions": [],
+    "text": "Lunch for {from} in {month}. That got around."
+  },
+  {
+    "id": "any_memory_showed_up_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "showed_up",
+    "conditions": [],
+    "text": "You turned up in {month}. That's most of it, turning up."
+  },
+  {
+    "id": "any_memory_showed_up_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "showed_up",
+    "conditions": [],
+    "text": "I looked up in {month} and there you were."
+  },
+  {
+    "id": "any_memory_showed_up_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "showed_up",
+    "conditions": [],
+    "text": "{month}. You came. I hadn't banked on it."
+  },
+  {
+    "id": "any_heard_showed_up_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "showed_up",
+    "conditions": [],
+    "text": "{from} says you were there when it counted."
+  },
+  {
+    "id": "any_heard_showed_up_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "showed_up",
+    "conditions": [],
+    "text": "You turned out for {from} in {month}. People talk."
+  },
+  {
+    "id": "any_memory_called_out_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "called_out",
+    "conditions": [],
+    "text": "You corrected me in front of people in {month}. With dates."
+  },
+  {
+    "id": "any_memory_called_out_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "called_out",
+    "conditions": [],
+    "text": "{month} taught me to be careful around your filing."
+  },
+  {
+    "id": "any_memory_called_out_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "called_out",
+    "conditions": [],
+    "text": "{month}, that meeting. Very cute."
+  },
+  {
+    "id": "any_heard_called_out_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "called_out",
+    "conditions": [],
+    "text": "{from} says you keep receipts. Literal ones."
+  },
+  {
+    "id": "any_heard_called_out_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "called_out",
+    "conditions": [],
+    "text": "So there was a meeting in {month}. {from} did all the voices."
+  },
+  {
+    "id": "any_memory_lied_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "lied",
+    "conditions": [],
+    "text": "I know what happened in {month}. I'd have liked to hear it from you."
+  },
+  {
+    "id": "any_memory_lied_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "lied",
+    "conditions": [],
+    "text": "That business in {month}: you weren't straight."
+  },
+  {
+    "id": "any_memory_lied_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "lied",
+    "conditions": [],
+    "text": "I double-check you now. Blame {month}."
+  },
+  {
+    "id": "any_heard_lied_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "lied",
+    "conditions": [],
+    "text": "{from} has doubts about your version of things."
+  },
+  {
+    "id": "any_heard_lied_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "lied",
+    "conditions": [],
+    "text": "Something {from} said about {month} has stuck with me."
+  },
+  {
+    "id": "any_memory_kept_secret_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "kept_secret",
+    "conditions": [],
+    "text": "What I told you in {month}, it stayed with you. Thank you."
+  },
+  {
+    "id": "any_memory_kept_secret_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "kept_secret",
+    "conditions": [],
+    "text": "You heard me out in {month} and never made it a story."
+  },
+  {
+    "id": "any_memory_kept_secret_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "kept_secret",
+    "conditions": [],
+    "text": "I said a lot in {month}. You were careful with it."
+  },
+  {
+    "id": "any_heard_kept_secret_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "kept_secret",
+    "conditions": [],
+    "text": "{from} says you can sit on a thing. That's rare."
+  },
+  {
+    "id": "any_heard_kept_secret_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "kept_secret",
+    "conditions": [],
+    "text": "According to {from}, you're safe to talk to."
+  },
+  {
+    "id": "any_memory_informed_on_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "informed_on",
+    "conditions": [],
+    "text": "You sold me out in {month}. For what, lunch money?"
+  },
+  {
+    "id": "any_memory_informed_on_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "informed_on",
+    "conditions": [],
+    "text": "I did you a kindness, and in {month} you invoiced it."
+  },
+  {
+    "id": "any_memory_informed_on_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "informed_on",
+    "conditions": [],
+    "text": "Don't. I remember {month}."
+  },
+  {
+    "id": "any_heard_informed_on_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "informed_on",
+    "conditions": [],
+    "text": "I heard what you did for a tip-off fee. {from} told me."
+  },
+  {
+    "id": "any_heard_informed_on_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "informed_on",
+    "conditions": [],
+    "text": "{from} says not to say anything near you. So: nice weather."
+  },
+  {
+    "id": "any_memory_let_down_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "let_down",
+    "conditions": [],
+    "text": "I got an earful for that nap in {month}. Worth mentioning."
+  },
+  {
+    "id": "any_memory_let_down_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "let_down",
+    "conditions": [],
+    "text": "In {month} I stuck my neck out and it got noticed."
+  },
+  {
+    "id": "any_memory_let_down_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "let_down",
+    "conditions": [],
+    "text": "{month}. Next time set an alarm."
+  },
+  {
+    "id": "any_heard_let_down_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "let_down",
+    "conditions": [],
+    "text": "A favor for you can cost a person, I hear. Ask {from}."
+  },
+  {
+    "id": "any_heard_let_down_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "let_down",
+    "conditions": [],
+    "text": "{from} got in trouble over your nap in {month}."
+  },
+  {
+    "id": "any_memory_stood_up_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stood_up",
+    "conditions": [],
+    "text": "That empty chair in {month} was yours."
+  },
+  {
+    "id": "any_memory_stood_up_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stood_up",
+    "conditions": [],
+    "text": "I looked for you in {month}. I counted the room twice."
+  },
+  {
+    "id": "any_memory_stood_up_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stood_up",
+    "conditions": [],
+    "text": "You slept through my thing in {month}. I hope it was a good sleep."
+  },
+  {
+    "id": "any_heard_stood_up_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stood_up",
+    "conditions": [],
+    "text": "{from} saved you a seat. You know the rest."
+  },
+  {
+    "id": "any_heard_stood_up_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stood_up",
+    "conditions": [],
+    "text": "You missed {from}'s night in {month}. It was noted."
+  },
+  {
+    "id": "any_memory_fell_for_it_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "fell_for_it",
+    "conditions": [],
+    "text": "You really believed me in {month}. Adorable."
+  },
+  {
+    "id": "any_memory_fell_for_it_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "fell_for_it",
+    "conditions": [],
+    "text": "{month}, the canceled shift. Classic."
+  },
+  {
+    "id": "any_memory_fell_for_it_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "fell_for_it",
+    "conditions": [],
+    "text": "Nothing personal about {month}. It was strategic."
+  },
+  {
+    "id": "any_heard_fell_for_it_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "fell_for_it",
+    "conditions": [],
+    "text": "{from} told me you'll believe a shift is canceled."
+  },
+  {
+    "id": "any_heard_fell_for_it_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "fell_for_it",
+    "conditions": [],
+    "text": "You slept in on somebody's say-so? {from} is delighted."
+  },
+  {
+    "id": "any_memory_complained_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "complained",
+    "conditions": [],
+    "text": "You brought the county into my building in {month}."
+  },
+  {
+    "id": "any_memory_complained_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "complained",
+    "conditions": [],
+    "text": "Your messages get my lawyer face. Ever since {month}."
+  },
+  {
+    "id": "any_memory_complained_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "complained",
+    "conditions": [],
+    "text": "That inspector in {month}. Friend of yours?"
+  },
+  {
+    "id": "any_heard_complained_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "complained",
+    "conditions": [],
+    "text": "You know your way to the county office, {from} tells me."
+  },
+  {
+    "id": "any_heard_complained_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "complained",
+    "conditions": [],
+    "text": "{from} says you went official in {month}. I'll mind my manners."
+  },
+  {
+    "id": "any_memory_cheated_me_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "cheated_me",
+    "conditions": [],
+    "text": "You and I remember {month} differently. Mine's got the arithmetic."
+  },
+  {
+    "id": "any_memory_cheated_me_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "cheated_me",
+    "conditions": [],
+    "text": "That split in {month} wasn't a split."
+  },
+  {
+    "id": "any_memory_cheated_me_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "cheated_me",
+    "conditions": [],
+    "text": "No more handshakes between us. See: {month}."
+  },
+  {
+    "id": "any_heard_cheated_me_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "cheated_me",
+    "conditions": [],
+    "text": "{from} says there was funny counting between you two."
+  },
+  {
+    "id": "any_heard_cheated_me_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "cheated_me",
+    "conditions": [],
+    "text": "A deal in {month} went sideways, {from} says. Your side, their side."
+  },
+  {
+    "id": "any_memory_stood_ground_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stood_ground",
+    "conditions": [],
+    "text": "You pushed back in {month}. I didn't enjoy it. Fair, though."
+  },
+  {
+    "id": "any_memory_stood_ground_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stood_ground",
+    "conditions": [],
+    "text": "You won't just take it. I learned that in {month}."
+  },
+  {
+    "id": "any_memory_stood_ground_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stood_ground",
+    "conditions": [],
+    "text": "{month}. You've got a spine; I found it."
+  },
+  {
+    "id": "any_heard_stood_ground_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stood_ground",
+    "conditions": [],
+    "text": "{from} found out you don't let things slide."
+  },
+  {
+    "id": "any_heard_stood_ground_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stood_ground",
+    "conditions": [],
+    "text": "Held your ground in {month}? {from} sounded almost impressed."
+  },
+  {
+    "id": "any_memory_forgave_them_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "forgave_them",
+    "conditions": [],
+    "text": "You let me off in {month}. I needed that more than I said."
+  },
+  {
+    "id": "any_memory_forgave_them_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "forgave_them",
+    "conditions": [],
+    "text": "I can look you in the eye again. {month} did that."
+  },
+  {
+    "id": "any_memory_forgave_them_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "forgave_them",
+    "conditions": [],
+    "text": "That apology in {month}: thanks for taking it."
+  },
+  {
+    "id": "any_heard_forgave_them_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "forgave_them",
+    "conditions": [],
+    "text": "{from} got forgiven and can't quite believe it."
+  },
+  {
+    "id": "any_heard_forgave_them_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "forgave_them",
+    "conditions": [],
+    "text": "You accepted {from}'s sorry. That says something."
+  }
+]

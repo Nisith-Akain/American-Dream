@@ -1,0 +1,116 @@
+[
+  {
+    "id": "walt_greet_1",
+    "npc": "walt",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hang on, I'm holding a spring. ...Gone. Hello."
+  },
+  {
+    "id": "walt_greet_2",
+    "npc": "walt",
+    "intent": "greet",
+    "conditions": [],
+    "text": "What's broken? Come on, something's broken."
+  },
+  {
+    "id": "walt_greet_3",
+    "npc": "walt",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Watch the toaster, it's live."
+  },
+  {
+    "id": "walt_greet_warm_1",
+    "npc": "walt",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Pull up a crate. You can hold the flashlight like you mean it."
+  },
+  {
+    "id": "walt_greet_warm_2",
+    "npc": "walt",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Saved you a doughnut. It's been near solder."
+  },
+  {
+    "id": "walt_greet_cold_1",
+    "npc": "walt",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I'm in the middle of something."
+  },
+  {
+    "id": "walt_greet_cold_2",
+    "npc": "walt",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Drop it in the bin with a note."
+  },
+  {
+    "id": "walt_chat_1",
+    "npc": "walt",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Nothing's made to open anymore. Glue. They're gluing radios."
+  },
+  {
+    "id": "walt_chat_2",
+    "npc": "walt",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I've got an invoice from two summers ago I keep meaning to send."
+  },
+  {
+    "id": "walt_chat_3",
+    "npc": "walt",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Fella brought me a clock that runs backwards. I told him that's a feature."
+  },
+  {
+    "id": "walt_chat_4",
+    "npc": "walt",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My back says retire. My hands say there's a mixer on the bench."
+  },
+  {
+    "id": "walt_goal_1",
+    "npc": "walt",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Somebody ought to take this shop on. Somebody who puts the screws back."
+  },
+  {
+    "id": "walt_goal_2",
+    "npc": "walt",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I showed a young man around the shop. He asked if it came with fewer things."
+  },
+  {
+    "id": "walt_economy_1",
+    "npc": "walt",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Hard times, people fix instead of buy. Then they can't pay for the fixing."
+  },
+  {
+    "id": "walt_memory_helped_1",
+    "npc": "walt",
+    "intent": "memory",
+    "memory": "helped",
+    "conditions": [],
+    "text": "Since you did that shoebox in {month}, I've been paid twice. Alarming."
+  },
+  {
+    "id": "walt_memory_showed_up_1",
+    "npc": "walt",
+    "intent": "memory",
+    "memory": "showed_up",
+    "conditions": [],
+    "text": "You came to the bench in {month}. Put every screw back, too."
+  }
+]

@@ -1,0 +1,517 @@
+{
+  "needs": {
+    "foodPerHour": 2.6,
+    "foodPerHourAsleep": 1.2,
+    "sleepPerHour": 3.6,
+    "hygienePerDay": 9,
+    "lowNeed": 20,
+    "healthLossPerHour": 0.55,
+    "healthGainPerHour": 0.14,
+    "calmBase": 58,
+    "calmRoughPerNight": -3,
+    "calmDebtPerDay": 1.5,
+    "calmIsolationPerDay": 1.2,
+    "calmRecoverPerDay": 0.09
+  },
+  "start": {
+    "needs": {
+      "food": 45,
+      "sleep": 55,
+      "health": 75,
+      "hygiene": 45,
+      "calm": 50
+    },
+    "skills": {
+      "labor": 12,
+      "service": 12,
+      "technical": 8,
+      "people": 12
+    },
+    "credit": 560
+  },
+  "people": [
+    {
+      "id": "nobody",
+      "name": "Nobody in particular",
+      "skills": {},
+      "needs": {},
+      "items": [],
+      "experience": {},
+      "job": "dishwasher"
+    },
+    {
+      "id": "cook",
+      "name": "The line cook",
+      "skills": { "service": 34, "technical": 5 },
+      "needs": {},
+      "credit": 540,
+      "items": ["id_card", "work_clothes"],
+      "experience": { "food": 120, "hospitality": 60 },
+      "job": "lunchroom_server"
+    },
+    {
+      "id": "mover",
+      "name": "The furniture mover",
+      "skills": { "labor": 36, "people": 8 },
+      "needs": {},
+      "fighting": 35,
+      "items": ["id_card", "bike"],
+      "experience": { "logistics": 100, "trades": 60 },
+      "job": "laborer"
+    },
+    {
+      "id": "student",
+      "name": "The night-school student",
+      "skills": { "technical": 36, "labor": 6 },
+      "needs": {},
+      "items": ["id_card", "phone"],
+      "experience": { "tech": 60 },
+      "job": "help_desk"
+    },
+    {
+      "id": "talker",
+      "name": "The smooth talker",
+      "skills": { "service": 18, "people": 36, "labor": 7 },
+      "needs": {},
+      "reputation": 65,
+      "items": ["id_card", "phone", "work_clothes"],
+      "experience": { "retail": 80 },
+      "job": "sales_associate"
+    },
+    {
+      "id": "retiree",
+      "name": "The careful retiree",
+      "skills": { "labor": 8, "service": 22, "people": 28 },
+      "needs": { "health": 60 },
+      "credit": 720,
+      "items": ["id_card", "phone"],
+      "experience": { "care": 60, "office": 60 },
+      "job": "home_health_aide"
+    }
+  ],
+  "meals": {
+    "free": {
+      "food": 36,
+      "calm": 0,
+      "health": 0,
+      "hours": 1
+    },
+    "cheap": {
+      "food": 46,
+      "calm": 1,
+      "health": -0.4,
+      "hours": 1
+    },
+    "home": {
+      "food": 52,
+      "calm": 1,
+      "health": 0.4,
+      "hours": 1
+    },
+    "restaurant": {
+      "food": 60,
+      "calm": 9,
+      "health": 0,
+      "hours": 2
+    }
+  },
+  "housing": {
+    "sleepPerHour": {
+      "street": 5,
+      "shelter": 7,
+      "couch": 8,
+      "motel": 8.5,
+      "shared_room": 9,
+      "studio": 10,
+      "one_bedroom": 10.5,
+      "owned": 10.5
+    },
+    "calmPerNight": {
+      "street": -4,
+      "shelter": -1.5,
+      "couch": 0.5,
+      "motel": -0.5,
+      "shared_room": 1,
+      "studio": 2,
+      "one_bedroom": 3,
+      "owned": 3.5
+    },
+    "robberyChance": 0.07,
+    "robberyShare": 0.6,
+    "shelterFirstHour": 17,
+    "shelterLastHour": 21,
+    "shelterChance": 0.95,
+    "shelterChanceLossPerHour": 0.2,
+    "depositMonths": 0.5,
+    "minCredit": {
+      "shared_room": 0,
+      "studio": 580,
+      "one_bedroom": 620,
+      "owned": 660
+    },
+    "incomeMultiple": 1.8,
+    "lateGraceDays": 5,
+    "noticeDays": 14,
+    "courtDays": 21,
+    "lateFeeShare": 0.05,
+    "couchDays": 21,
+    "downPaymentShare": 0.1,
+    "homeUpkeepShare": 0.001,
+    "partnerRentShare": 0.45
+  },
+  "hospital": {
+    "hours": 72,
+    "billShare": 1,
+    "jobLossChance": 0.4,
+    "secondCollapseDays": 30
+  },
+  "work": {
+    "wageShareOfMedian": 0.82,
+    "performanceStart": 50,
+    "performanceDrift": 0.12,
+    "raiseShare": 0.034,
+    "raiseEveryDays": 120,
+    "hustlePay": 0.04,
+    "noticeDays": 14,
+    "severanceWeeks": 1,
+    "fireBelow": 22,
+    "maxWarnings": 3,
+    "applyHours": 2,
+    "skillDiminish": 0.85,
+    "phoneBonus": 0.12,
+    "referenceBonus": 0.25,
+    "referenceFrom": 75,
+    "openingsByPhase": {
+      "boom": 0.91,
+      "normal": 0.7,
+      "slowdown": 0.45,
+      "recession": 0.28
+    },
+    "layoffsByPhase": {
+      "boom": 0.4,
+      "normal": 1,
+      "slowdown": 2.6,
+      "recession": 5
+    },
+    "dayLaborByPhase": {
+      "boom": 1.1,
+      "normal": 1,
+      "slowdown": 0.85,
+      "recession": 0.65
+    },
+    "skillPace": 0.27,
+    "wageCeiling": 1.12,
+    "reapplyDays": [3, 30, 90]
+  },
+  "study": {
+    "libraryPerHour": 0.13,
+    "classPerHour": 0.32,
+    "hours": 3
+  },
+  "business": {
+    "food_cart": {
+      "startup": 4500,
+      "skill": "service",
+      "minSkill": 35,
+      "revenuePerHour": 33.5,
+      "costShare": 0.38,
+      "fixedPerWeek": 140,
+      "place": "park"
+    },
+    "cleaning": {
+      "startup": 2200,
+      "skill": "labor",
+      "minSkill": 30,
+      "revenuePerHour": 20,
+      "costShare": 0.15,
+      "fixedPerWeek": 90,
+      "place": "bus_stop"
+    },
+    "repair_shop": {
+      "startup": 9000,
+      "skill": "technical",
+      "minSkill": 50,
+      "revenuePerHour": 30.5,
+      "costShare": 0.3,
+      "fixedPerWeek": 330,
+      "place": "market"
+    }
+  },
+  "businessDemand": {
+    "boom": 1.2,
+    "normal": 1,
+    "slowdown": 0.8,
+    "recession": 0.55
+  },
+  "businessFailWeeks": 8,
+  "employeeHours": 25,
+  "employeeWageShare": 1.1,
+  "economy": {
+    "leave": {
+      "boom": 0.07,
+      "normal": 0.045,
+      "slowdown": 0.13,
+      "recession": 0.13
+    },
+    "toWorse": {
+      "boom": 1,
+      "normal": 0.55,
+      "slowdown": 0.6,
+      "recession": 0
+    },
+    "warningMonths": [1, 2],
+    "inflation": {
+      "boom": 4,
+      "normal": 2.6,
+      "slowdown": 1.8,
+      "recession": 0.6
+    },
+    "fundReturn": {
+      "boom": 17,
+      "normal": 11,
+      "slowdown": -6,
+      "recession": -20
+    },
+    "fundVolatility": 0.035,
+    "rentLag": 0.25,
+    "wageLag": 0.12
+  },
+  "credit": {
+    "paydayMax": 500,
+    "cardLimit": 2000,
+    "cardMinScore": 600,
+    "personalMax": 5000,
+    "personalMinScore": 640,
+    "onTime": 4,
+    "missed": -28,
+    "eviction": -90
+  },
+  "npc": {
+    "memoryHalfLifeDays": 120,
+    "gossipShare": 0.5,
+    "gossipChancePerDay": 0.08,
+    "neglectPerDay": 0.3,
+    "initiativePerDay": 0.035,
+    "decisionNoise": 0.12
+  },
+  "events": {
+    "chanceByHousing": {
+      "street": 0.2,
+      "shelter": 0.18,
+      "couch": 0.13,
+      "motel": 0.09,
+      "shared_room": 0.024,
+      "studio": 0.014,
+      "one_bedroom": 0.012,
+      "owned": 0.012
+    },
+    "minGapHours": 30
+  },
+  "modes": {
+    "weekStableDays": 3,
+    "monthExpenseMonths": 3
+  },
+  "endings": {
+    "rich": 105000,
+    "comfortable": 75000,
+    "stable": 30000,
+    "lovedAffection": 65,
+    "lovedCount": 3
+  },
+  "living": {
+    "billsByHousing": {
+      "street": 0,
+      "shelter": 0,
+      "couch": 150,
+      "motel": 250,
+      "shared_room": 650,
+      "studio": 1250,
+      "one_bedroom": 1400,
+      "owned": 1650
+    },
+    "incomeShare": 0.1,
+    "incomeFloor": 1500
+  },
+  "businessLuck": [0.5, 1.4],
+  "stocks": {
+    "earningsJump": 0.09,
+    "failBelow": 1
+  },
+  "crime": {
+    "robberyChance": 0.0012,
+    "robberyChanceOutside": 0.01,
+    "knifeShare": 0.3,
+    "gunShare": 0.25,
+    "trainCost": 12,
+    "trainGain": 1.6,
+    "sprayCost": 18,
+    "gunCost": 450,
+    "shotgunCost": 620,
+    "rifleCost": 980,
+    "batCost": 35,
+    "wreckCost": 450,
+    "tills": {
+      "gas_station": { "from": 120, "to": 380, "stars": 3 },
+      "pharmacy": { "from": 150, "to": 480, "stars": 3 },
+      "market": { "from": 200, "to": 650, "stars": 3 },
+      "loan_shop": { "from": 500, "to": 1500, "stars": 4 },
+      "bank": { "from": 1800, "to": 5500, "stars": 5 }
+    },
+    "permitCost": 150,
+    "permitDays": 30,
+    "lawyerCost": 3500,
+    "unlicensedStopPerDay": 0.006,
+    "shotDeathShare": 0.3,
+    "rules": {
+      "shoplifting": {
+        "felony": false,
+        "jailDays": 2,
+        "fine": 300,
+        "bail": 0,
+        "heat": 8
+      },
+      "weapon": {
+        "felony": false,
+        "jailDays": 10,
+        "fine": 600,
+        "bail": 150,
+        "heat": 20
+      },
+      "assault": {
+        "felony": false,
+        "jailDays": 30,
+        "fine": 900,
+        "bail": 250,
+        "heat": 25
+      },
+      "robbery": {
+        "felony": true,
+        "jailDays": 240,
+        "fine": 1500,
+        "bail": 1000,
+        "heat": 40
+      },
+      "shooting": {
+        "felony": true,
+        "jailDays": 365,
+        "fine": 2500,
+        "bail": 2500,
+        "heat": 70
+      },
+      "killing": {
+        "felony": true,
+        "jailDays": 900,
+        "fine": 5000,
+        "bail": 5000,
+        "heat": 100
+      },
+      "theft": {
+        "felony": false,
+        "jailDays": 5,
+        "fine": 400,
+        "bail": 0,
+        "heat": 8
+      },
+      "car_theft": {
+        "felony": true,
+        "jailDays": 150,
+        "fine": 1500,
+        "bail": 800,
+        "heat": 35
+      },
+      "escape": {
+        "felony": true,
+        "jailDays": 180,
+        "fine": 1000,
+        "bail": 1500,
+        "heat": 100
+      }
+    },
+    "gunLaw": {
+      "detroit": {
+        "waitDays": 0,
+        "permit": true,
+        "license": true,
+        "assaultBarYears": 0
+      },
+      "phoenix": {
+        "waitDays": 0,
+        "permit": false,
+        "license": false,
+        "assaultBarYears": 0
+      },
+      "san-francisco": {
+        "waitDays": 10,
+        "permit": true,
+        "license": false,
+        "assaultBarYears": 10
+      }
+    },
+    "platesPerDay": 0.05,
+    "escapeChance": 0.07,
+    "ranShare": 0.25
+  },
+  "street": {
+    "carMonth": 210,
+    "stolenShare": 0.05
+  },
+  "empire": {
+    "unlock": 45000,
+    "loanShare": 0.7,
+    "loanApr": 9.5,
+    "loanMonths": 84,
+    "minCredit": 640,
+    "netWorthShare": 0.35,
+    "prices": {
+      "low": {
+        "price": 0.95,
+        "traffic": 1.01,
+        "standing": 8
+      },
+      "fair": {
+        "price": 1,
+        "traffic": 1,
+        "standing": 0
+      },
+      "high": {
+        "price": 1.06,
+        "traffic": 0.99,
+        "standing": -8
+      }
+    },
+    "pay": {
+      "low": {
+        "cost": 0.9,
+        "standing": -14
+      },
+      "fair": {
+        "cost": 1,
+        "standing": 0
+      },
+      "good": {
+        "cost": 1.1,
+        "standing": 12
+      }
+    },
+    "payrollShare": 1.15,
+    "standingPace": 0.07,
+    "luck": [0.9, 1.1],
+    "tax": 0.2,
+    "renovateCost": 0.18,
+    "renovateGain": 0.05,
+    "renovateMost": 2,
+    "saleFee": 0.06,
+    "valueByPhase": {
+      "boom": 1.15,
+      "normal": 1,
+      "slowdown": 0.9,
+      "recession": 0.75
+    },
+    "strikeChance": 0.05,
+    "pricePush": 0.006,
+    "wagePush": 0.006,
+    "mostProjects": 2,
+    "radioDiscount": 0.25,
+    "garage": 8
+  }
+}

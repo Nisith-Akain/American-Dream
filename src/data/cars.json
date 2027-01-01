@@ -1,0 +1,287 @@
+[
+  {
+    "id": "sedan",
+    "name": "Tired sedan",
+    "blurb": "Starts most mornings.",
+    "price": 3200,
+    "speed": 1,
+    "lock": 0.4,
+    "color": "steel"
+  },
+  {
+    "id": "hatchback",
+    "name": "Small hatchback",
+    "blurb": "Fits any space and one bag.",
+    "price": 5400,
+    "speed": 1.05,
+    "lock": 0.5,
+    "color": "teal"
+  },
+  {
+    "id": "pickup",
+    "name": "Work pickup",
+    "blurb": "Somebody's name is still on the door.",
+    "price": 8800,
+    "speed": 1.05,
+    "lock": 0.5,
+    "color": "red"
+  },
+  {
+    "id": "wagon",
+    "name": "Family wagon",
+    "blurb": "Crumbs included.",
+    "price": 11500,
+    "speed": 1.1,
+    "lock": 0.6,
+    "color": "moss"
+  },
+  {
+    "id": "coupe",
+    "name": "Fast coupe",
+    "blurb": "It wants you to have worse ideas.",
+    "price": 21000,
+    "speed": 1.3,
+    "lock": 0.72,
+    "color": "gold"
+  },
+  {
+    "id": "suv",
+    "name": "Glossy SUV",
+    "blurb": "Never been near a hill.",
+    "price": 38000,
+    "speed": 1.15,
+    "lock": 0.8,
+    "color": "mist"
+  },
+  {
+    "id": "clunker",
+    "name": "Rusty runabout",
+    "blurb": "The passenger door is decorative.",
+    "price": 1500,
+    "speed": 0.8,
+    "lock": 0.2,
+    "color": "steel"
+  },
+  {
+    "id": "old_compact",
+    "name": "Faded compact",
+    "blurb": "One hubcap, and proud of it.",
+    "price": 2300,
+    "speed": 0.9,
+    "lock": 0.3,
+    "color": "mist"
+  },
+  {
+    "id": "old_van",
+    "name": "Dented work van",
+    "blurb": "Smells permanently of paint.",
+    "price": 4200,
+    "speed": 0.9,
+    "lock": 0.35,
+    "color": "moss"
+  },
+  {
+    "id": "city_mini",
+    "name": "Tiny city car",
+    "blurb": "Parks where others only dream.",
+    "price": 6500,
+    "speed": 0.95,
+    "lock": 0.45,
+    "color": "red"
+  },
+  {
+    "id": "commuter",
+    "name": "Plain commuter",
+    "blurb": "Nobody will ever compliment it.",
+    "price": 9500,
+    "speed": 1.0,
+    "lock": 0.55,
+    "color": "teal"
+  },
+  {
+    "id": "minivan",
+    "name": "Sliding-door van",
+    "blurb": "Every cup holder is sticky.",
+    "price": 13500,
+    "speed": 0.95,
+    "lock": 0.55,
+    "color": "steel"
+  },
+  {
+    "id": "flatbed",
+    "name": "Flatbed truck",
+    "blurb": "Friends will call when they move.",
+    "price": 16500,
+    "speed": 0.95,
+    "lock": 0.5,
+    "color": "red"
+  },
+  {
+    "id": "roadster",
+    "name": "Little roadster",
+    "blurb": "The roof works on dry days.",
+    "price": 18000,
+    "speed": 1.2,
+    "lock": 0.45,
+    "color": "gold"
+  },
+  {
+    "id": "hybrid",
+    "name": "Quiet hybrid",
+    "blurb": "Sneaks up on people in lots.",
+    "price": 24000,
+    "speed": 1.05,
+    "lock": 0.65,
+    "color": "teal"
+  },
+  {
+    "id": "tall_van",
+    "name": "High-roof camper",
+    "blurb": "A bed, a stove and a plan.",
+    "price": 33000,
+    "speed": 0.9,
+    "lock": 0.6,
+    "color": "moss"
+  },
+  {
+    "id": "big_pickup",
+    "name": "Full-size pickup",
+    "blurb": "The tank is a commitment.",
+    "price": 46000,
+    "speed": 1.1,
+    "lock": 0.65,
+    "color": "steel"
+  },
+  {
+    "id": "sport_sedan",
+    "name": "Sport sedan",
+    "blurb": "Leather, and opinions about it.",
+    "price": 55000,
+    "speed": 1.3,
+    "lock": 0.8,
+    "color": "mist"
+  },
+  {
+    "id": "electric",
+    "name": "Sleek electric",
+    "blurb": "Silent, quick and very smug.",
+    "price": 62000,
+    "speed": 1.35,
+    "lock": 0.85,
+    "color": "teal"
+  },
+  {
+    "id": "luxury",
+    "name": "Long luxury sedan",
+    "blurb": "The doors close like a vault.",
+    "price": 74000,
+    "speed": 1.2,
+    "lock": 0.9,
+    "color": "gold"
+  },
+  {
+    "id": "supercar",
+    "name": "Low sports car",
+    "blurb": "Speed bumps are its enemy.",
+    "price": 90000,
+    "speed": 1.5,
+    "lock": 0.92,
+    "color": "red"
+  },
+  {
+    "id": "grand_tourer",
+    "name": "Grand tourer",
+    "blurb": "Crosses the state without raising its voice.",
+    "price": 135000,
+    "speed": 1.55,
+    "lock": 0.95,
+    "color": "moss",
+    "shape": "low",
+    "month": 650,
+    "prestige": 1
+  },
+  {
+    "id": "old_convertible",
+    "name": "Classic convertible",
+    "blurb": "Older than you, and better looked after.",
+    "price": 185000,
+    "speed": 1.25,
+    "lock": 0.8,
+    "color": "rose",
+    "shape": "classic",
+    "month": 700,
+    "prestige": 2
+  },
+  {
+    "id": "off_roader",
+    "name": "Armored off-roader",
+    "blurb": "Ready for a war, used for groceries.",
+    "price": 240000,
+    "speed": 1.35,
+    "lock": 0.98,
+    "color": "ink",
+    "shape": "tall",
+    "month": 900,
+    "prestige": 1
+  },
+  {
+    "id": "track_coupe",
+    "name": "Track-day coupe",
+    "blurb": "Legal on the road by about a millimeter.",
+    "price": 330000,
+    "speed": 1.75,
+    "lock": 0.96,
+    "color": "orange",
+    "shape": "low",
+    "month": 1300,
+    "prestige": 2
+  },
+  {
+    "id": "limousine",
+    "name": "Stretch limousine",
+    "blurb": "Nobody has ever parked it in one try.",
+    "price": 420000,
+    "speed": 1.3,
+    "lock": 0.97,
+    "color": "ink",
+    "shape": "long",
+    "month": 1600,
+    "prestige": 2
+  },
+  {
+    "id": "silver_classic",
+    "name": "Silver racing classic",
+    "blurb": "It won something in 1961 and still mentions it.",
+    "price": 780000,
+    "speed": 1.6,
+    "lock": 0.95,
+    "color": "mist",
+    "shape": "classic",
+    "month": 2200,
+    "prestige": 3
+  },
+  {
+    "id": "hypercar",
+    "name": "Carbon hypercar",
+    "blurb": "Zero to a speeding ticket in two seconds.",
+    "price": 1400000,
+    "speed": 1.95,
+    "lock": 0.98,
+    "color": "violet",
+    "shape": "low",
+    "month": 3800,
+    "prestige": 3
+  },
+  {
+    "id": "gold_limousine",
+    "name": "Gold-plated limousine",
+    "blurb": "Subtle was the other color.",
+    "price": 2400000,
+    "speed": 1.4,
+    "lock": 0.99,
+    "color": "gold",
+    "shape": "long",
+    "month": 5200,
+    "prestige": 3
+  }
+]

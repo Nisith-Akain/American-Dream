@@ -1,0 +1,3722 @@
+[
+  {
+    "id": "odalys_greet_1",
+    "npc": "odalys",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Evening. Mind the wet floor, it is wet on purpose."
+  },
+  {
+    "id": "odalys_greet_warm_1",
+    "npc": "odalys",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "There you are. I saved you a chair that has all four legs."
+  },
+  {
+    "id": "odalys_greet_cold_1",
+    "npc": "odalys",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "The building is closed to you tonight."
+  },
+  {
+    "id": "odalys_chat_1",
+    "npc": "odalys",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I found a shoe in the ceiling tiles. One shoe."
+  },
+  {
+    "id": "odalys_chat_2",
+    "npc": "odalys",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Kids leave notes on the boards for me. Mostly they are thank-yous. One was a diagram."
+  },
+  {
+    "id": "odalys_economy_1",
+    "npc": "odalys",
+    "intent": "economy",
+    "conditions": [],
+    "text": "When the budget shrinks, the mop is the last thing to be replaced and I am the second to last."
+  },
+  {
+    "id": "odalys_goal_1",
+    "npc": "odalys",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The floor bid is in. I have read it nine times."
+  },
+  {
+    "id": "odalys_money_yes_1",
+    "npc": "odalys",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Here. Pay it forward to somebody with a mop."
+  },
+  {
+    "id": "odalys_money_no_1",
+    "npc": "odalys",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No. My envelope for this month is already spoken for."
+  },
+  {
+    "id": "odalys_caught_you_1",
+    "npc": "odalys",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I saw your hand in my coat. Take it back out, slowly, and go."
+  },
+  {
+    "id": "odalys_threatened_1",
+    "npc": "odalys",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "You can have the bag. I have kids here in the morning and I want to see them."
+  },
+  {
+    "id": "odalys_memory_1",
+    "npc": "odalys",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from me in {month}. I still count my keys."
+  },
+  {
+    "id": "odalys_memory_2",
+    "npc": "odalys",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} says money walked off with you. I have moved my coat."
+  },
+  {
+    "id": "hyacinth_greet_1",
+    "npc": "hyacinth",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Good morning. Sign in, please, even if you are only here to say hello."
+  },
+  {
+    "id": "hyacinth_greet_warm_1",
+    "npc": "hyacinth",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Oh good, you. Sit. I have a biscuit with your name on it, loosely."
+  },
+  {
+    "id": "hyacinth_greet_cold_1",
+    "npc": "hyacinth",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I can help you in a moment. It may be a long moment."
+  },
+  {
+    "id": "hyacinth_chat_1",
+    "npc": "hyacinth",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The photocopier and I have reached an understanding. It jams on Fridays."
+  },
+  {
+    "id": "hyacinth_chat_2",
+    "npc": "hyacinth",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A parent brought me soup today and I nearly cried into the attendance book."
+  },
+  {
+    "id": "hyacinth_economy_1",
+    "npc": "hyacinth",
+    "intent": "economy",
+    "conditions": [],
+    "text": "More families ask about free lunches. I keep the forms on top now."
+  },
+  {
+    "id": "hyacinth_goal_1",
+    "npc": "hyacinth",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Two courses left. I have the dates circled in red."
+  },
+  {
+    "id": "hyacinth_money_yes_1",
+    "npc": "hyacinth",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Take it. I remember a week like yours."
+  },
+  {
+    "id": "hyacinth_money_no_1",
+    "npc": "hyacinth",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "I cannot, and I would rather say so than pretend."
+  },
+  {
+    "id": "hyacinth_caught_you_1",
+    "npc": "hyacinth",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I saw that. You will put it back, or I will write it down."
+  },
+  {
+    "id": "hyacinth_threatened_1",
+    "npc": "hyacinth",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "All right. All right. Here. Please do not come near the doors again."
+  },
+  {
+    "id": "hyacinth_memory_1",
+    "npc": "hyacinth",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "I remember what went missing in {month}. I remember it was you."
+  },
+  {
+    "id": "hyacinth_memory_2",
+    "npc": "hyacinth",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} told me about the money. I want to hear it was a mistake."
+  },
+  {
+    "id": "wendell_greet_1",
+    "npc": "wendell",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Window two. Take your time, the files are not going anywhere."
+  },
+  {
+    "id": "wendell_greet_warm_1",
+    "npc": "wendell",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My friend. Come round, the good stapler is out."
+  },
+  {
+    "id": "wendell_greet_cold_1",
+    "npc": "wendell",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Number first, please."
+  },
+  {
+    "id": "wendell_chat_1",
+    "npc": "wendell",
+    "intent": "chat",
+    "conditions": [],
+    "text": "People think court is shouting. It is mostly waiting and one man looking for his glasses."
+  },
+  {
+    "id": "wendell_chat_2",
+    "npc": "wendell",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I have a file from before the fire. It smells of it still."
+  },
+  {
+    "id": "wendell_economy_1",
+    "npc": "wendell",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Evictions come in waves. I can tell the month by the height of the stack."
+  },
+  {
+    "id": "wendell_goal_1",
+    "npc": "wendell",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Box two hundred and six. We are getting there."
+  },
+  {
+    "id": "wendell_money_yes_1",
+    "npc": "wendell",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "I will not miss it. Do not thank me, I will forget I did it."
+  },
+  {
+    "id": "wendell_money_no_1",
+    "npc": "wendell",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No. I have learned what happens to my loans."
+  },
+  {
+    "id": "wendell_caught_you_1",
+    "npc": "wendell",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Young person, we are standing in a courthouse."
+  },
+  {
+    "id": "wendell_threatened_1",
+    "npc": "wendell",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Very well. I am old and it is only paper money."
+  },
+  {
+    "id": "wendell_memory_1",
+    "npc": "wendell",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "I saw what you took in {month}. I did not file it anywhere. Yet."
+  },
+  {
+    "id": "wendell_memory_2",
+    "npc": "wendell",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} mentions that you help yourself. I hold my wallet when you pass."
+  },
+  {
+    "id": "perpetua_greet_1",
+    "npc": "perpetua",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Keys, phone, anything metal. And good morning."
+  },
+  {
+    "id": "perpetua_greet_warm_1",
+    "npc": "perpetua",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Line is short, you get the friendly version."
+  },
+  {
+    "id": "perpetua_greet_cold_1",
+    "npc": "perpetua",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Step back behind the tape."
+  },
+  {
+    "id": "perpetua_chat_1",
+    "npc": "perpetua",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Someone tried to bring in a whole rotisserie chicken. I respected it and said no."
+  },
+  {
+    "id": "perpetua_chat_2",
+    "npc": "perpetua",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My feet hurt in a way I want the county to pay for."
+  },
+  {
+    "id": "perpetua_economy_1",
+    "npc": "perpetua",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Security gets money when something goes wrong, and nothing when we stop it going wrong."
+  },
+  {
+    "id": "perpetua_goal_1",
+    "npc": "perpetua",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Practice test tonight. Seventy last time. I need eighty."
+  },
+  {
+    "id": "perpetua_money_yes_1",
+    "npc": "perpetua",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Here. Do not make it a habit, I have a habit of saying yes."
+  },
+  {
+    "id": "perpetua_money_no_1",
+    "npc": "perpetua",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Nope. Not this week."
+  },
+  {
+    "id": "perpetua_caught_you_1",
+    "npc": "perpetua",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I screen bags for a living. You thought I would not notice?"
+  },
+  {
+    "id": "perpetua_threatened_1",
+    "npc": "perpetua",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. It is not worth anything next to going home."
+  },
+  {
+    "id": "perpetua_memory_1",
+    "npc": "perpetua",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took something off me in {month}. I do not turn my back now."
+  },
+  {
+    "id": "perpetua_memory_2",
+    "npc": "perpetua",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} warned me about your hands. I am watching them."
+  },
+  {
+    "id": "bram_greet_1",
+    "npc": "bram",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Station. Go ahead. Sorry, habit. Hello."
+  },
+  {
+    "id": "bram_greet_warm_1",
+    "npc": "bram",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Pull up a chair. The kettle is nearly there."
+  },
+  {
+    "id": "bram_greet_cold_1",
+    "npc": "bram",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Make it quick, please."
+  },
+  {
+    "id": "bram_chat_1",
+    "npc": "bram",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Half my calls are smoke from toast. I love the toast calls."
+  },
+  {
+    "id": "bram_chat_2",
+    "npc": "bram",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man phoned about a cat, then about his mother. We stayed on for the mother."
+  },
+  {
+    "id": "bram_economy_1",
+    "npc": "bram",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Cold snaps fill the board. People heat rooms with what they have."
+  },
+  {
+    "id": "bram_goal_1",
+    "npc": "bram",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I put the second chair in the budget with a photograph of me at four in the morning."
+  },
+  {
+    "id": "bram_money_yes_1",
+    "npc": "bram",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Take it. Eat something."
+  },
+  {
+    "id": "bram_money_no_1",
+    "npc": "bram",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Not today. I have promised mine elsewhere."
+  },
+  {
+    "id": "bram_caught_you_1",
+    "npc": "bram",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I heard the zipper. Leave it where it was."
+  },
+  {
+    "id": "bram_threatened_1",
+    "npc": "bram",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "You can have it. Breathe. Nobody needs to get hurt."
+  },
+  {
+    "id": "bram_memory_1",
+    "npc": "bram",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "In {month} you took what was mine. I kept my voice level. I did not forget."
+  },
+  {
+    "id": "bram_memory_2",
+    "npc": "bram",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} says be careful around you. I am sorry to hear it."
+  },
+  {
+    "id": "thandiwe_greet_1",
+    "npc": "thandiwe",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey. You smell chili? Yes you do."
+  },
+  {
+    "id": "thandiwe_greet_warm_1",
+    "npc": "thandiwe",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Look who it is. Taste this and lie kindly."
+  },
+  {
+    "id": "thandiwe_greet_cold_1",
+    "npc": "thandiwe",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Not a good time."
+  },
+  {
+    "id": "thandiwe_chat_1",
+    "npc": "thandiwe",
+    "intent": "chat",
+    "conditions": [],
+    "text": "We check the same hose we checked yesterday. That is the job, mostly."
+  },
+  {
+    "id": "thandiwe_chat_2",
+    "npc": "thandiwe",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A kid asked if I was scared of fire. I said respectful, which they found boring."
+  },
+  {
+    "id": "thandiwe_economy_1",
+    "npc": "thandiwe",
+    "intent": "economy",
+    "conditions": [],
+    "text": "They want us to run the old truck one more year. It said no, on the highway."
+  },
+  {
+    "id": "thandiwe_goal_1",
+    "npc": "thandiwe",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Study group on Thursdays. I bring food so they come."
+  },
+  {
+    "id": "thandiwe_money_yes_1",
+    "npc": "thandiwe",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Go on. Somebody fed me once."
+  },
+  {
+    "id": "thandiwe_money_no_1",
+    "npc": "thandiwe",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Sorry. Rent beat you to it."
+  },
+  {
+    "id": "thandiwe_caught_you_1",
+    "npc": "thandiwe",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Hand out of my bag. Now."
+  },
+  {
+    "id": "thandiwe_threatened_1",
+    "npc": "thandiwe",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "It is yours. Take it and walk. I have dealt with scarier things, but I am off duty."
+  },
+  {
+    "id": "thandiwe_memory_1",
+    "npc": "thandiwe",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You lifted money off me in {month}. You know who puts out your fires."
+  },
+  {
+    "id": "thandiwe_memory_2",
+    "npc": "thandiwe",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} tells me you take things. Say it is not true."
+  },
+  {
+    "id": "fennimore_greet_1",
+    "npc": "fennimore",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Name and date of birth. Or just hello, if that is all."
+  },
+  {
+    "id": "fennimore_greet_warm_1",
+    "npc": "fennimore",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Good to see you. I set aside the coupons nobody reads."
+  },
+  {
+    "id": "fennimore_greet_cold_1",
+    "npc": "fennimore",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "There is a line."
+  },
+  {
+    "id": "fennimore_chat_1",
+    "npc": "fennimore",
+    "intent": "chat",
+    "conditions": [],
+    "text": "People tell me things at this counter they have not told their families."
+  },
+  {
+    "id": "fennimore_chat_2",
+    "npc": "fennimore",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I read the leaflet inside the box. All of it. Someone should."
+  },
+  {
+    "id": "fennimore_economy_1",
+    "npc": "fennimore",
+    "intent": "economy",
+    "conditions": [],
+    "text": "I watch people choose which of two medicines to pick up. I hate that arithmetic."
+  },
+  {
+    "id": "fennimore_goal_1",
+    "npc": "fennimore",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I have a folding table and a cuff. I need one signature."
+  },
+  {
+    "id": "fennimore_money_yes_1",
+    "npc": "fennimore",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Take it, and take care of yourself with it."
+  },
+  {
+    "id": "fennimore_money_no_1",
+    "npc": "fennimore",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "I am afraid not."
+  },
+  {
+    "id": "fennimore_caught_you_1",
+    "npc": "fennimore",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "There are cameras, and there is me. Put it down."
+  },
+  {
+    "id": "fennimore_threatened_1",
+    "npc": "fennimore",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Here is my money. Please leave the shelves alone, people need them."
+  },
+  {
+    "id": "fennimore_memory_1",
+    "npc": "fennimore",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from me in {month}. I count my change in front of you now."
+  },
+  {
+    "id": "fennimore_memory_2",
+    "npc": "fennimore",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} said something troubling about you and money. I hope it was wrong."
+  },
+  {
+    "id": "delia_greet_1",
+    "npc": "delia",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. Do you have a rewards number? Nobody does."
+  },
+  {
+    "id": "delia_greet_warm_1",
+    "npc": "delia",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Yay, a person I like. The next one in line can wait five seconds."
+  },
+  {
+    "id": "delia_greet_cold_1",
+    "npc": "delia",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Next."
+  },
+  {
+    "id": "delia_chat_1",
+    "npc": "delia",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I have sold one man the same throat drops every day since spring."
+  },
+  {
+    "id": "delia_chat_2",
+    "npc": "delia",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The radio in here plays the same nine songs. I have ranked them."
+  },
+  {
+    "id": "delia_economy_1",
+    "npc": "delia",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Everyone pays in coins at the end of the month. I know the date by the jingle."
+  },
+  {
+    "id": "delia_goal_1",
+    "npc": "delia",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Deposit fund is at a number I will not say in case it hears."
+  },
+  {
+    "id": "delia_money_yes_1",
+    "npc": "delia",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Sure. I know what broke feels like."
+  },
+  {
+    "id": "delia_money_no_1",
+    "npc": "delia",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "I literally cannot. I checked."
+  },
+  {
+    "id": "delia_caught_you_1",
+    "npc": "delia",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Did you just go in my apron? Seriously?"
+  },
+  {
+    "id": "delia_threatened_1",
+    "npc": "delia",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Okay, okay, take it. It is my deposit money. I hope you feel that."
+  },
+  {
+    "id": "delia_memory_1",
+    "npc": "delia",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took money from me in {month}. I had to move my date back."
+  },
+  {
+    "id": "delia_memory_2",
+    "npc": "delia",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} says you go through pockets. My apron has a zip now."
+  },
+  {
+    "id": "augusto_greet_1",
+    "npc": "augusto",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Machine three is free. Machine five thinks it is free."
+  },
+  {
+    "id": "augusto_greet_warm_1",
+    "npc": "augusto",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Sit, sit. I have coffee and a stool with your shape in it."
+  },
+  {
+    "id": "augusto_greet_cold_1",
+    "npc": "augusto",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Change machine is over there."
+  },
+  {
+    "id": "augusto_chat_1",
+    "npc": "augusto",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A woman proposed here, by the folding table. He said yes and then moved her wet things."
+  },
+  {
+    "id": "augusto_chat_2",
+    "npc": "augusto",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I have a basket of single socks. I call it the waiting room."
+  },
+  {
+    "id": "augusto_economy_1",
+    "npc": "augusto",
+    "intent": "economy",
+    "conditions": [],
+    "text": "When people stop dry cleaning and start coming to me, the city is tightening its belt."
+  },
+  {
+    "id": "augusto_goal_1",
+    "npc": "augusto",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The dryer man gave me a price. I sat down."
+  },
+  {
+    "id": "augusto_money_yes_1",
+    "npc": "augusto",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Take, take. Pay me when the sun is on your side."
+  },
+  {
+    "id": "augusto_money_no_1",
+    "npc": "augusto",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No, my friend. The dryers come first."
+  },
+  {
+    "id": "augusto_caught_you_1",
+    "npc": "augusto",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I see you in the mirror by the soap. That is why it is there."
+  },
+  {
+    "id": "augusto_threatened_1",
+    "npc": "augusto",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take the coin box. Leave the people folding their clothes alone."
+  },
+  {
+    "id": "augusto_memory_1",
+    "npc": "augusto",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "In {month} you took from my pocket. You may still wash here. I watch."
+  },
+  {
+    "id": "augusto_memory_2",
+    "npc": "augusto",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} tells me to count my quarters when you come. Why would they say that?"
+  },
+  {
+    "id": "nadine_greet_1",
+    "npc": "nadine",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Drop-off or just visiting?"
+  },
+  {
+    "id": "nadine_greet_warm_1",
+    "npc": "nadine",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Ah, my favorite. Hold this corner."
+  },
+  {
+    "id": "nadine_greet_cold_1",
+    "npc": "nadine",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Not now, I have nine bags."
+  },
+  {
+    "id": "nadine_chat_1",
+    "npc": "nadine",
+    "intent": "chat",
+    "conditions": [],
+    "text": "You learn a lot from a stranger's laundry. I keep all of it to myself."
+  },
+  {
+    "id": "nadine_chat_2",
+    "npc": "nadine",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My hands smell like lavender until Sunday."
+  },
+  {
+    "id": "nadine_economy_1",
+    "npc": "nadine",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Bags get lighter when money is tight. People wash at the sink."
+  },
+  {
+    "id": "nadine_goal_1",
+    "npc": "nadine",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Three customers already say they would sign up."
+  },
+  {
+    "id": "nadine_money_yes_1",
+    "npc": "nadine",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Here. Fold it into your week carefully."
+  },
+  {
+    "id": "nadine_money_no_1",
+    "npc": "nadine",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No. I worked too many sheets for it."
+  },
+  {
+    "id": "nadine_caught_you_1",
+    "npc": "nadine",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "That is my apron and that is my tip money."
+  },
+  {
+    "id": "nadine_threatened_1",
+    "npc": "nadine",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. It is tips. Take it and go."
+  },
+  {
+    "id": "nadine_memory_1",
+    "npc": "nadine",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took my tips in {month}. That was a day of folding."
+  },
+  {
+    "id": "nadine_memory_2",
+    "npc": "nadine",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} said watch the tip jar around you. So I am."
+  },
+  {
+    "id": "cosima_greet_1",
+    "npc": "cosima",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Morning. Nothing for you, or else everything is for you. I cannot say."
+  },
+  {
+    "id": "cosima_greet_warm_1",
+    "npc": "cosima",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Hey, you. Walk with me a block."
+  },
+  {
+    "id": "cosima_greet_cold_1",
+    "npc": "cosima",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I am on the clock."
+  },
+  {
+    "id": "cosima_chat_1",
+    "npc": "cosima",
+    "intent": "chat",
+    "conditions": [],
+    "text": "There is a dog on the corner who has decided I am fine on even days."
+  },
+  {
+    "id": "cosima_chat_2",
+    "npc": "cosima",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I carried a letter with no stamp and a drawing of a house. I delivered it anyway."
+  },
+  {
+    "id": "cosima_economy_1",
+    "npc": "cosima",
+    "intent": "economy",
+    "conditions": [],
+    "text": "More red envelopes lately. I do not read them. I do not have to."
+  },
+  {
+    "id": "cosima_goal_1",
+    "npc": "cosima",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Route bids open soon. I have my pencil sharpened."
+  },
+  {
+    "id": "cosima_money_yes_1",
+    "npc": "cosima",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Sure. Catch me on payday, or do not."
+  },
+  {
+    "id": "cosima_money_no_1",
+    "npc": "cosima",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Can't. These boots cost a fortune."
+  },
+  {
+    "id": "cosima_caught_you_1",
+    "npc": "cosima",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Hey. That is my pocket, not a mailbox."
+  },
+  {
+    "id": "cosima_threatened_1",
+    "npc": "cosima",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "You can have my cash. The mail bag stays with me."
+  },
+  {
+    "id": "cosima_memory_1",
+    "npc": "cosima",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from me in {month}. I cross the street when I see you."
+  },
+  {
+    "id": "cosima_memory_2",
+    "npc": "cosima",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} says you have light fingers. I keep the parcels in front of me."
+  },
+  {
+    "id": "ignatius_greet_1",
+    "npc": "ignatius",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Next. Anything liquid, fragile or alive?"
+  },
+  {
+    "id": "ignatius_greet_warm_1",
+    "npc": "ignatius",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Ah. One of the good ones. No pen needed, I assume."
+  },
+  {
+    "id": "ignatius_greet_cold_1",
+    "npc": "ignatius",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Fill out the form first."
+  },
+  {
+    "id": "ignatius_chat_1",
+    "npc": "ignatius",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I can tell what is in a parcel by how people hold it. Usually socks."
+  },
+  {
+    "id": "ignatius_chat_2",
+    "npc": "ignatius",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The stamps this year have owls. I have sold a great many owls."
+  },
+  {
+    "id": "ignatius_economy_1",
+    "npc": "ignatius",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Money orders go up when people lose their bank accounts. I sell more every winter."
+  },
+  {
+    "id": "ignatius_goal_1",
+    "npc": "ignatius",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Twenty-eight years and five months."
+  },
+  {
+    "id": "ignatius_money_yes_1",
+    "npc": "ignatius",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Very well. Do not tell the next window."
+  },
+  {
+    "id": "ignatius_money_no_1",
+    "npc": "ignatius",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No. I have a pension to protect and a sandwich to buy."
+  },
+  {
+    "id": "ignatius_caught_you_1",
+    "npc": "ignatius",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I have watched hands cross this counter for decades. Remove yours."
+  },
+  {
+    "id": "ignatius_threatened_1",
+    "npc": "ignatius",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. The drawer is counted and my life is not replaceable."
+  },
+  {
+    "id": "ignatius_memory_1",
+    "npc": "ignatius",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "I recall {month}. You helped yourself. The pen is now on a chain."
+  },
+  {
+    "id": "ignatius_memory_2",
+    "npc": "ignatius",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} informed me of your habits. I was sorry to be informed."
+  },
+  {
+    "id": "rosalind_greet_1",
+    "npc": "rosalind",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Pump number? You walked. Right. Hi."
+  },
+  {
+    "id": "rosalind_greet_warm_1",
+    "npc": "rosalind",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Stay a minute, it is dead and I need an opinion on chapter nine."
+  },
+  {
+    "id": "rosalind_greet_cold_1",
+    "npc": "rosalind",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "What can I get you."
+  },
+  {
+    "id": "rosalind_chat_1",
+    "npc": "rosalind",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man paid for two dollars of gas entirely in nickels and we both took it seriously."
+  },
+  {
+    "id": "rosalind_chat_2",
+    "npc": "rosalind",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The hot dog roller has been turning since before I was hired. Philosophically."
+  },
+  {
+    "id": "rosalind_economy_1",
+    "npc": "rosalind",
+    "intent": "economy",
+    "conditions": [],
+    "text": "When prices jump people yell at me as though I set them in the back."
+  },
+  {
+    "id": "rosalind_goal_1",
+    "npc": "rosalind",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Forty thousand words. About six good ones in a row, here and there."
+  },
+  {
+    "id": "rosalind_money_yes_1",
+    "npc": "rosalind",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Yeah, okay. Put yourself in the acknowledgments."
+  },
+  {
+    "id": "rosalind_money_no_1",
+    "npc": "rosalind",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No can do. I count the drawer and my own pockets."
+  },
+  {
+    "id": "rosalind_caught_you_1",
+    "npc": "rosalind",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "The mirror up there is not decoration."
+  },
+  {
+    "id": "rosalind_threatened_1",
+    "npc": "rosalind",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. Drawer is low, it always is. Just go."
+  },
+  {
+    "id": "rosalind_memory_1",
+    "npc": "rosalind",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took my money in {month}. You are in the novel now. Not kindly."
+  },
+  {
+    "id": "rosalind_memory_2",
+    "npc": "rosalind",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} says you are quick with other people's cash. Noted."
+  },
+  {
+    "id": "tavi_greet_1",
+    "npc": "tavi",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey. Night rate on conversation is free."
+  },
+  {
+    "id": "tavi_greet_warm_1",
+    "npc": "tavi",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Oh, it is you. The cat says hello, or wants food."
+  },
+  {
+    "id": "tavi_greet_cold_1",
+    "npc": "tavi",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Window only after ten."
+  },
+  {
+    "id": "tavi_chat_1",
+    "npc": "tavi",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I made a mole diagram on a receipt roll. It is two meters long."
+  },
+  {
+    "id": "tavi_chat_2",
+    "npc": "tavi",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The cat has three names because three shifts feed it."
+  },
+  {
+    "id": "tavi_economy_1",
+    "npc": "tavi",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Late nights more people ask for one of something. One egg, one battery."
+  },
+  {
+    "id": "tavi_goal_1",
+    "npc": "tavi",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Exam in three weeks. I am at the panic stage, which is a study stage."
+  },
+  {
+    "id": "tavi_money_yes_1",
+    "npc": "tavi",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Sure, I guess. Buy the cat something someday."
+  },
+  {
+    "id": "tavi_money_no_1",
+    "npc": "tavi",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "I am literally eating crackers for dinner. No."
+  },
+  {
+    "id": "tavi_caught_you_1",
+    "npc": "tavi",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Uh, I saw that. Please don't."
+  },
+  {
+    "id": "tavi_threatened_1",
+    "npc": "tavi",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Okay. It is yours. I am not fighting anyone over a register."
+  },
+  {
+    "id": "tavi_memory_1",
+    "npc": "tavi",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took stuff off me in {month}. I do not come out from behind the glass for you."
+  },
+  {
+    "id": "tavi_memory_2",
+    "npc": "tavi",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} texted me about you. I believed about half."
+  },
+  {
+    "id": "lucan_greet_1",
+    "npc": "lucan",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Pop the hood or pull up a crate."
+  },
+  {
+    "id": "lucan_greet_warm_1",
+    "npc": "lucan",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My friend. Listen to this engine and tell me that is not beautiful."
+  },
+  {
+    "id": "lucan_greet_cold_1",
+    "npc": "lucan",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Busy."
+  },
+  {
+    "id": "lucan_chat_1",
+    "npc": "lucan",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A woman drove here on a tire that was mostly hope."
+  },
+  {
+    "id": "lucan_chat_2",
+    "npc": "lucan",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I keep a jar of things found under seats. There is a tooth. Do not ask."
+  },
+  {
+    "id": "lucan_economy_1",
+    "npc": "lucan",
+    "intent": "economy",
+    "conditions": [],
+    "text": "People put off brakes when money is short. I wish they would put off something else."
+  },
+  {
+    "id": "lucan_goal_1",
+    "npc": "lucan",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The bank wants one more year of books."
+  },
+  {
+    "id": "lucan_money_yes_1",
+    "npc": "lucan",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Take it. Fix whatever it is."
+  },
+  {
+    "id": "lucan_money_no_1",
+    "npc": "lucan",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No. I have parts on order and no slack."
+  },
+  {
+    "id": "lucan_caught_you_1",
+    "npc": "lucan",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Hand out of my jacket before I set this wrench down to talk about it."
+  },
+  {
+    "id": "lucan_threatened_1",
+    "npc": "lucan",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. Tools and people stay."
+  },
+  {
+    "id": "lucan_memory_1",
+    "npc": "lucan",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took money from my jacket in {month}. It hangs inside now."
+  },
+  {
+    "id": "lucan_memory_2",
+    "npc": "lucan",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} says count your cash around you. I count it."
+  },
+  {
+    "id": "birdie_greet_1",
+    "npc": "birdie",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. Is it making a noise? Do the noise."
+  },
+  {
+    "id": "birdie_greet_warm_1",
+    "npc": "birdie",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Hey! Sit. I have estimates and gossip and only one is billable."
+  },
+  {
+    "id": "birdie_greet_cold_1",
+    "npc": "birdie",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Take a number. There are no numbers. Wait."
+  },
+  {
+    "id": "birdie_chat_1",
+    "npc": "birdie",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A customer said the car smells like regret. It was a sandwich."
+  },
+  {
+    "id": "birdie_chat_2",
+    "npc": "birdie",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Lucan writes invoices like ransom notes. I decode them."
+  },
+  {
+    "id": "birdie_economy_1",
+    "npc": "birdie",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Payment plans are up. I say yes to more than I should."
+  },
+  {
+    "id": "birdie_goal_1",
+    "npc": "birdie",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I scanned March. March fought back."
+  },
+  {
+    "id": "birdie_money_yes_1",
+    "npc": "birdie",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Here you go. Zero interest, some judgment."
+  },
+  {
+    "id": "birdie_money_no_1",
+    "npc": "birdie",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Not this time. My own car needs a thing."
+  },
+  {
+    "id": "birdie_caught_you_1",
+    "npc": "birdie",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Excuse me. That is my purse."
+  },
+  {
+    "id": "birdie_threatened_1",
+    "npc": "birdie",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Fine. Take it. It is just money and I can type a report."
+  },
+  {
+    "id": "birdie_memory_1",
+    "npc": "birdie",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You helped yourself to my purse in {month}. The drawer locks now."
+  },
+  {
+    "id": "birdie_memory_2",
+    "npc": "birdie",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} told me. I am choosing to hear your side, from over here."
+  },
+  {
+    "id": "casimir_greet_1",
+    "npc": "casimir",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Sit. I already know what you want. You are wrong, but I know it."
+  },
+  {
+    "id": "casimir_greet_warm_1",
+    "npc": "casimir",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My best customer. I say that to few people, and mean it to fewer."
+  },
+  {
+    "id": "casimir_greet_cold_1",
+    "npc": "casimir",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "We are closed for you."
+  },
+  {
+    "id": "casimir_chat_1",
+    "npc": "casimir",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man wanted a picture of an actor. I gave him a picture of a man with a haircut."
+  },
+  {
+    "id": "casimir_chat_2",
+    "npc": "casimir",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I hear every argument in this city twice, once from each side."
+  },
+  {
+    "id": "casimir_economy_1",
+    "npc": "casimir",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Hard times, men cut their own hair. I see the results. We all see them."
+  },
+  {
+    "id": "casimir_goal_1",
+    "npc": "casimir",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The boy has good hands. He talks while cutting. We will fix that."
+  },
+  {
+    "id": "casimir_money_yes_1",
+    "npc": "casimir",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Take it. Come back looking respectable."
+  },
+  {
+    "id": "casimir_money_no_1",
+    "npc": "casimir",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No. I do not lend. I trim."
+  },
+  {
+    "id": "casimir_caught_you_1",
+    "npc": "casimir",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "There are three mirrors in here. Think."
+  },
+  {
+    "id": "casimir_threatened_1",
+    "npc": "casimir",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take the till. I am too old to argue with a stranger about paper."
+  },
+  {
+    "id": "casimir_memory_1",
+    "npc": "casimir",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "In {month} you robbed an old man. I still hold the razor steady. That is professionalism."
+  },
+  {
+    "id": "casimir_memory_2",
+    "npc": "casimir",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} says things in my chair about you. I did not like hearing them."
+  },
+  {
+    "id": "quincy_greet_1",
+    "npc": "quincy",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Yo. You need an edge up. I am saying it with love."
+  },
+  {
+    "id": "quincy_greet_warm_1",
+    "npc": "quincy",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "There they are. Chair is warm, rate is friend rate, which is still a rate."
+  },
+  {
+    "id": "quincy_greet_cold_1",
+    "npc": "quincy",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Appointments only."
+  },
+  {
+    "id": "quincy_chat_1",
+    "npc": "quincy",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Casimir says silence is part of the cut. I have tried. It was nine seconds."
+  },
+  {
+    "id": "quincy_chat_2",
+    "npc": "quincy",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I practiced on my cousin. We are not speaking."
+  },
+  {
+    "id": "quincy_economy_1",
+    "npc": "quincy",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Bookings drop right after rent day. Like clockwork."
+  },
+  {
+    "id": "quincy_goal_1",
+    "npc": "quincy",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Contest is next month. I have been working on a fade you could cry at."
+  },
+  {
+    "id": "quincy_money_yes_1",
+    "npc": "quincy",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Got you. Look sharp with it."
+  },
+  {
+    "id": "quincy_money_no_1",
+    "npc": "quincy",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Bro. I make tips."
+  },
+  {
+    "id": "quincy_caught_you_1",
+    "npc": "quincy",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Nah. I saw you in the mirror. Everybody did."
+  },
+  {
+    "id": "quincy_threatened_1",
+    "npc": "quincy",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Aight, take it. Not worth it."
+  },
+  {
+    "id": "quincy_memory_1",
+    "npc": "quincy",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took my tips in {month}. That was my clipper money."
+  },
+  {
+    "id": "quincy_memory_2",
+    "npc": "quincy",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} told me you dip in pockets. Say it ain't so."
+  },
+  {
+    "id": "winifred_greet_1",
+    "npc": "winifred",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Welcome. Touch nothing, ask everything."
+  },
+  {
+    "id": "winifred_greet_warm_1",
+    "npc": "winifred",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I hoped you would come in. There is a new loom and I need someone to be amazed with."
+  },
+  {
+    "id": "winifred_greet_cold_1",
+    "npc": "winifred",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "The museum closes at five."
+  },
+  {
+    "id": "winifred_chat_1",
+    "npc": "winifred",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A child asked if I was in the exhibit. I said only on Sundays."
+  },
+  {
+    "id": "winifred_chat_2",
+    "npc": "winifred",
+    "intent": "chat",
+    "conditions": [],
+    "text": "People stand longest in front of the old lunch pails."
+  },
+  {
+    "id": "winifred_economy_1",
+    "npc": "winifred",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Admissions fall when times are tight, so we made one day free. It fills."
+  },
+  {
+    "id": "winifred_goal_1",
+    "npc": "winifred",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Eleven recordings. One man talked for two hours about streetcars."
+  },
+  {
+    "id": "winifred_money_yes_1",
+    "npc": "winifred",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Of course. Pay it to the donation box if you lose my address."
+  },
+  {
+    "id": "winifred_money_no_1",
+    "npc": "winifred",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "I am on a teacher's pension, dear."
+  },
+  {
+    "id": "winifred_caught_you_1",
+    "npc": "winifred",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I taught for thirty years. I see everything behind my back."
+  },
+  {
+    "id": "winifred_threatened_1",
+    "npc": "winifred",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. I will not argue, and I will not forget your face."
+  },
+  {
+    "id": "winifred_memory_1",
+    "npc": "winifred",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from my purse in {month}. I had believed better of you."
+  },
+  {
+    "id": "winifred_memory_2",
+    "npc": "winifred",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} told me about the money. I asked them to repeat it."
+  },
+  {
+    "id": "lazlo_greet_1",
+    "npc": "lazlo",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Not too close, please."
+  },
+  {
+    "id": "lazlo_greet_warm_1",
+    "npc": "lazlo",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Ah. Come, I will show you the dog in the corner of the big painting."
+  },
+  {
+    "id": "lazlo_greet_cold_1",
+    "npc": "lazlo",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Behind the line."
+  },
+  {
+    "id": "lazlo_chat_1",
+    "npc": "lazlo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The boat in room three is wrong. The ropes are wrong. I cannot tell anyone."
+  },
+  {
+    "id": "lazlo_chat_2",
+    "npc": "lazlo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I draw on my break. Mostly hands."
+  },
+  {
+    "id": "lazlo_economy_1",
+    "npc": "lazlo",
+    "intent": "economy",
+    "conditions": [],
+    "text": "The guards' hours are cut before the lights are."
+  },
+  {
+    "id": "lazlo_goal_1",
+    "npc": "lazlo",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The local room committee meets in spring. I have chosen the hands."
+  },
+  {
+    "id": "lazlo_money_yes_1",
+    "npc": "lazlo",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Take it. Bring it back when the boat is fixed."
+  },
+  {
+    "id": "lazlo_money_no_1",
+    "npc": "lazlo",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No, sorry. I am stretched."
+  },
+  {
+    "id": "lazlo_caught_you_1",
+    "npc": "lazlo",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I notice movement. It is the whole of my profession."
+  },
+  {
+    "id": "lazlo_threatened_1",
+    "npc": "lazlo",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. Only please step away from the paintings."
+  },
+  {
+    "id": "lazlo_memory_1",
+    "npc": "lazlo",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took money from me in {month}. I watch you as I watch the valuables."
+  },
+  {
+    "id": "lazlo_memory_2",
+    "npc": "lazlo",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} warned me. I have moved you to my attention."
+  },
+  {
+    "id": "bettina_greet_1",
+    "npc": "bettina",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Peanuts, hot and otherwise!"
+  },
+  {
+    "id": "bettina_greet_warm_1",
+    "npc": "bettina",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "There's my regular. Catch."
+  },
+  {
+    "id": "bettina_greet_cold_1",
+    "npc": "bettina",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "You buying or blocking?"
+  },
+  {
+    "id": "bettina_chat_1",
+    "npc": "bettina",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I know who is losing by how much they eat."
+  },
+  {
+    "id": "bettina_chat_2",
+    "npc": "bettina",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My voice gives out in August. I have a whistle for August."
+  },
+  {
+    "id": "bettina_economy_1",
+    "npc": "bettina",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Nobody buys the second hot dog anymore. That is how I know."
+  },
+  {
+    "id": "bettina_goal_1",
+    "npc": "bettina",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The stand costs more than the car. I do not have the car."
+  },
+  {
+    "id": "bettina_money_yes_1",
+    "npc": "bettina",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Here. Win something and pay me."
+  },
+  {
+    "id": "bettina_money_no_1",
+    "npc": "bettina",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Can't, hon. Every coin has a job."
+  },
+  {
+    "id": "bettina_caught_you_1",
+    "npc": "bettina",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I count that apron with my hip. Try again, never."
+  },
+  {
+    "id": "bettina_threatened_1",
+    "npc": "bettina",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take the apron. It's peanut money."
+  },
+  {
+    "id": "bettina_memory_1",
+    "npc": "bettina",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You lifted my takings in {month}. I throw peanuts past you now."
+  },
+  {
+    "id": "bettina_memory_2",
+    "npc": "bettina",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} says mind my apron around you. Consider it minded."
+  },
+  {
+    "id": "mack_greet_1",
+    "npc": "mack",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Off the grass."
+  },
+  {
+    "id": "mack_greet_warm_1",
+    "npc": "mack",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "You walked around it. I noticed. Coffee?"
+  },
+  {
+    "id": "mack_greet_cold_1",
+    "npc": "mack",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Not now."
+  },
+  {
+    "id": "mack_chat_1",
+    "npc": "mack",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Somebody proposed on my pitcher's mound. She said yes. Heel marks everywhere."
+  },
+  {
+    "id": "mack_chat_2",
+    "npc": "mack",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Morning dew is the only quiet this place has."
+  },
+  {
+    "id": "mack_economy_1",
+    "npc": "mack",
+    "intent": "economy",
+    "conditions": [],
+    "text": "They cut the crew by one and added two events."
+  },
+  {
+    "id": "mack_goal_1",
+    "npc": "mack",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The stage crew promises plywood. They have promised before."
+  },
+  {
+    "id": "mack_money_yes_1",
+    "npc": "mack",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Take it. Don't spend it on anything you have to mow."
+  },
+  {
+    "id": "mack_money_no_1",
+    "npc": "mack",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No. Got a kid's braces to think of."
+  },
+  {
+    "id": "mack_caught_you_1",
+    "npc": "mack",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I can hear a footstep on turf from the dugout. You think I missed a zipper?"
+  },
+  {
+    "id": "mack_threatened_1",
+    "npc": "mack",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it and stay off the field on your way."
+  },
+  {
+    "id": "mack_memory_1",
+    "npc": "mack",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from me in {month}. You're not even allowed near the grass."
+  },
+  {
+    "id": "mack_memory_2",
+    "npc": "mack",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} told me you're handy with other people's money. Hm."
+  },
+  {
+    "id": "zella_greet_1",
+    "npc": "zella",
+    "intent": "greet",
+    "conditions": [],
+    "text": "ID, please. Smile optional."
+  },
+  {
+    "id": "zella_greet_warm_1",
+    "npc": "zella",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "You skip the line. Do not make it a thing."
+  },
+  {
+    "id": "zella_greet_cold_1",
+    "npc": "zella",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Not tonight."
+  },
+  {
+    "id": "zella_chat_1",
+    "npc": "zella",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The best part of my job is talking someone into a cab."
+  },
+  {
+    "id": "zella_chat_2",
+    "npc": "zella",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My feet and I are in negotiations."
+  },
+  {
+    "id": "zella_economy_1",
+    "npc": "zella",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Cover charge went down and the line got shorter anyway."
+  },
+  {
+    "id": "zella_goal_1",
+    "npc": "zella",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Found a room over a bakery. Smells wrong for it. Might work."
+  },
+  {
+    "id": "zella_money_yes_1",
+    "npc": "zella",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Here. Get home all right."
+  },
+  {
+    "id": "zella_money_no_1",
+    "npc": "zella",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No. I do not lend to the line."
+  },
+  {
+    "id": "zella_caught_you_1",
+    "npc": "zella",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I watch hands for a living. Yours just told on you."
+  },
+  {
+    "id": "zella_threatened_1",
+    "npc": "zella",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Here. It is money. Nobody gets hurt over money, that is the rule."
+  },
+  {
+    "id": "zella_memory_1",
+    "npc": "zella",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from me in {month}. You are on a list now. A different one."
+  },
+  {
+    "id": "zella_memory_2",
+    "npc": "zella",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} says watch my pockets with you. I watch everyone's. Yours first."
+  },
+  {
+    "id": "idris_greet_1",
+    "npc": "idris",
+    "intent": "greet",
+    "conditions": [],
+    "text": "One, two. Hey. Sorry, habit."
+  },
+  {
+    "id": "idris_greet_warm_1",
+    "npc": "idris",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "You! Listen to this and tell me if the low end is muddy."
+  },
+  {
+    "id": "idris_greet_cold_1",
+    "npc": "idris",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Can't, soundcheck."
+  },
+  {
+    "id": "idris_chat_1",
+    "npc": "idris",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Somebody asks for the same song every Friday. I have never once played it."
+  },
+  {
+    "id": "idris_chat_2",
+    "npc": "idris",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Quiet is expensive. I rent it by the night."
+  },
+  {
+    "id": "idris_economy_1",
+    "npc": "idris",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Bookings are thin. When money is short, people dance in kitchens."
+  },
+  {
+    "id": "idris_goal_1",
+    "npc": "idris",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Track six is almost there. Track six has been almost there since spring."
+  },
+  {
+    "id": "idris_money_yes_1",
+    "npc": "idris",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Yeah, take it. Put your name in the liner notes."
+  },
+  {
+    "id": "idris_money_no_1",
+    "npc": "idris",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No chance. New cable ate it."
+  },
+  {
+    "id": "idris_caught_you_1",
+    "npc": "idris",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Uh, that's my bag. With my drives in it."
+  },
+  {
+    "id": "idris_threatened_1",
+    "npc": "idris",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take the cash. Leave the drive, please, it is everything."
+  },
+  {
+    "id": "idris_memory_1",
+    "npc": "idris",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took money off me in {month}. I keep my bag under the desk now."
+  },
+  {
+    "id": "idris_memory_2",
+    "npc": "idris",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} told me something about you. I turned it over all night."
+  },
+  {
+    "id": "ottilie_greet_1",
+    "npc": "ottilie",
+    "intent": "greet",
+    "conditions": [],
+    "text": "You are not on the air. Relax. Hello."
+  },
+  {
+    "id": "ottilie_greet_warm_1",
+    "npc": "ottilie",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My favorite voice. Sit where the microphone cannot hear you."
+  },
+  {
+    "id": "ottilie_greet_cold_1",
+    "npc": "ottilie",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I am about to go on."
+  },
+  {
+    "id": "ottilie_chat_1",
+    "npc": "ottilie",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A baker calls every night at two to say the bread is rising. We all cheer."
+  },
+  {
+    "id": "ottilie_chat_2",
+    "npc": "ottilie",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I talk to a dark window for five hours and somehow it talks back."
+  },
+  {
+    "id": "ottilie_economy_1",
+    "npc": "ottilie",
+    "intent": "economy",
+    "conditions": [],
+    "text": "The calls change before the news does. First the hours go, then the callers stay up."
+  },
+  {
+    "id": "ottilie_goal_1",
+    "npc": "ottilie",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The review wants numbers. I have letters."
+  },
+  {
+    "id": "ottilie_money_yes_1",
+    "npc": "ottilie",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Of course. Call in and tell me how it went."
+  },
+  {
+    "id": "ottilie_money_no_1",
+    "npc": "ottilie",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Darling, I am on public radio wages."
+  },
+  {
+    "id": "ottilie_caught_you_1",
+    "npc": "ottilie",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Sweetheart. I can see your reflection in the booth glass."
+  },
+  {
+    "id": "ottilie_threatened_1",
+    "npc": "ottilie",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. I would rather you came to me and asked."
+  },
+  {
+    "id": "ottilie_memory_1",
+    "npc": "ottilie",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "Someone took from me in {month}. I did not say your name on air. I thought about it."
+  },
+  {
+    "id": "ottilie_memory_2",
+    "npc": "ottilie",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} phoned in something about you. I cut them off, but I heard it."
+  },
+  {
+    "id": "linnea_greet_1",
+    "npc": "linnea",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. If the stream is down, I know."
+  },
+  {
+    "id": "linnea_greet_warm_1",
+    "npc": "linnea",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Oh good, a human. Pull that cable when I say."
+  },
+  {
+    "id": "linnea_greet_cold_1",
+    "npc": "linnea",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "In a build. One sec. Or an hour."
+  },
+  {
+    "id": "linnea_chat_1",
+    "npc": "linnea",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The archive has a 1990s cooking segment that is mostly coughing. I love it."
+  },
+  {
+    "id": "linnea_chat_2",
+    "npc": "linnea",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I fixed one bug and met its family."
+  },
+  {
+    "id": "linnea_economy_1",
+    "npc": "linnea",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Small stations buy hardware secondhand. Then they buy it again."
+  },
+  {
+    "id": "linnea_goal_1",
+    "npc": "linnea",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Sixty-one percent copied. Do not breathe near it."
+  },
+  {
+    "id": "linnea_money_yes_1",
+    "npc": "linnea",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Sure. No rush. Actually a little rush."
+  },
+  {
+    "id": "linnea_money_no_1",
+    "npc": "linnea",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "I'd love to, and I can't."
+  },
+  {
+    "id": "linnea_caught_you_1",
+    "npc": "linnea",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "My laptop bag zipper squeaks. It squeaked."
+  },
+  {
+    "id": "linnea_threatened_1",
+    "npc": "linnea",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take the wallet. Not the drive. You don't even want the drive."
+  },
+  {
+    "id": "linnea_memory_1",
+    "npc": "linnea",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from me in {month}. I changed every password, which was unrelated and felt good."
+  },
+  {
+    "id": "linnea_memory_2",
+    "npc": "linnea",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} messaged me about you. I am being careful, not rude."
+  },
+  {
+    "id": "merle_greet_1",
+    "npc": "merle",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Morning. You're standing where the hose goes."
+  },
+  {
+    "id": "merle_greet_warm_1",
+    "npc": "merle",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "There's hands I trust. Eat a tomato, it's warm."
+  },
+  {
+    "id": "merle_greet_cold_1",
+    "npc": "merle",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Gate's the way you came."
+  },
+  {
+    "id": "merle_chat_1",
+    "npc": "merle",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A goose has claimed the shed. I pay it rent in lettuce."
+  },
+  {
+    "id": "merle_chat_2",
+    "npc": "merle",
+    "intent": "chat",
+    "conditions": [],
+    "text": "You can't hurry a bean."
+  },
+  {
+    "id": "merle_economy_1",
+    "npc": "merle",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Seed went up again. Prices at the stand can't follow all the way."
+  },
+  {
+    "id": "merle_goal_1",
+    "npc": "merle",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Dug a new ditch. The water will have opinions."
+  },
+  {
+    "id": "merle_money_yes_1",
+    "npc": "merle",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Take it. Come pull weeds when you feel like paying."
+  },
+  {
+    "id": "merle_money_no_1",
+    "npc": "merle",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Can't. It's all in the ground till autumn."
+  },
+  {
+    "id": "merle_caught_you_1",
+    "npc": "merle",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I've caught raccoons quieter than you."
+  },
+  {
+    "id": "merle_threatened_1",
+    "npc": "merle",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take the cash box. Leave the plants be."
+  },
+  {
+    "id": "merle_memory_1",
+    "npc": "merle",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from me in {month}. I count the eggs now, and the money."
+  },
+  {
+    "id": "merle_memory_2",
+    "npc": "merle",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} says keep my cash box shut when you're about. Shame."
+  },
+  {
+    "id": "solomon_greet_1",
+    "npc": "solomon",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey! Grab the other end of this."
+  },
+  {
+    "id": "solomon_greet_warm_1",
+    "npc": "solomon",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My friend! I have eggs that need a home."
+  },
+  {
+    "id": "solomon_greet_cold_1",
+    "npc": "solomon",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "We are busy here."
+  },
+  {
+    "id": "solomon_chat_1",
+    "npc": "solomon",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The goose chased me twice today. It is keeping score."
+  },
+  {
+    "id": "solomon_chat_2",
+    "npc": "solomon",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My mother asks on the phone if I am eating. I hold up a carrot."
+  },
+  {
+    "id": "solomon_economy_1",
+    "npc": "solomon",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Harvest work ends and everyone looks for the same winter job."
+  },
+  {
+    "id": "solomon_goal_1",
+    "npc": "solomon",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The land office has a list. I am on it, somewhere."
+  },
+  {
+    "id": "solomon_money_yes_1",
+    "npc": "solomon",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Here. When you have it, not before."
+  },
+  {
+    "id": "solomon_money_no_1",
+    "npc": "solomon",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Sorry. It has already gone home."
+  },
+  {
+    "id": "solomon_caught_you_1",
+    "npc": "solomon",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Brother, that is my pocket."
+  },
+  {
+    "id": "solomon_threatened_1",
+    "npc": "solomon",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. Money grows again. Slowly."
+  },
+  {
+    "id": "solomon_memory_1",
+    "npc": "solomon",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took my money in {month}. That was for home."
+  },
+  {
+    "id": "solomon_memory_2",
+    "npc": "solomon",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} told me you took from others. I hope you have stopped."
+  },
+  {
+    "id": "kit_greet_1",
+    "npc": "kit",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Charger? Cable? Directions? One of those is free."
+  },
+  {
+    "id": "kit_greet_warm_1",
+    "npc": "kit",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Hey hey. Sit, the seven is late, we have an age."
+  },
+  {
+    "id": "kit_greet_cold_1",
+    "npc": "kit",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Keep walking, I'm working."
+  },
+  {
+    "id": "kit_chat_1",
+    "npc": "kit",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I sold a man a cable for a phone that does not exist anymore. He seemed happy."
+  },
+  {
+    "id": "kit_chat_2",
+    "npc": "kit",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The bus driver honks at me. I think it is affection."
+  },
+  {
+    "id": "kit_economy_1",
+    "npc": "kit",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Everybody buys the cheap one now."
+  },
+  {
+    "id": "kit_goal_1",
+    "npc": "kit",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Stall list opens monthly. I set an alarm."
+  },
+  {
+    "id": "kit_money_yes_1",
+    "npc": "kit",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Cool. Interest is one snack."
+  },
+  {
+    "id": "kit_money_no_1",
+    "npc": "kit",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Nah, stock money is stock money."
+  },
+  {
+    "id": "kit_caught_you_1",
+    "npc": "kit",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Whoa, the bag stays zipped."
+  },
+  {
+    "id": "kit_threatened_1",
+    "npc": "kit",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it, take it. It's cables and coins."
+  },
+  {
+    "id": "kit_memory_1",
+    "npc": "kit",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took my takings in {month}. That was a week on the bench."
+  },
+  {
+    "id": "kit_memory_2",
+    "npc": "kit",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} says you're grabby. I'm moving my bag to the other side."
+  },
+  {
+    "id": "thaddeus_greet_1",
+    "npc": "thaddeus",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Sit, sit. Quietly. They are watching me."
+  },
+  {
+    "id": "thaddeus_greet_warm_1",
+    "npc": "thaddeus",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "There you are. I have found a mistake in the paper and need a witness."
+  },
+  {
+    "id": "thaddeus_greet_cold_1",
+    "npc": "thaddeus",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I am reading."
+  },
+  {
+    "id": "thaddeus_chat_1",
+    "npc": "thaddeus",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I worked nights unloading fruit. I have not wanted a banana since."
+  },
+  {
+    "id": "thaddeus_chat_2",
+    "npc": "thaddeus",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The librarian and I have a treaty about my thermos."
+  },
+  {
+    "id": "thaddeus_economy_1",
+    "npc": "thaddeus",
+    "intent": "economy",
+    "conditions": [],
+    "text": "I have seen four bad patches. The line at this desk is how you measure them."
+  },
+  {
+    "id": "thaddeus_goal_1",
+    "npc": "thaddeus",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Chapter eight. The strike. I am taking my time with it."
+  },
+  {
+    "id": "thaddeus_money_yes_1",
+    "npc": "thaddeus",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Here. Someone did the same for me in a bad winter."
+  },
+  {
+    "id": "thaddeus_money_no_1",
+    "npc": "thaddeus",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Not this month, I am afraid. Pension."
+  },
+  {
+    "id": "thaddeus_caught_you_1",
+    "npc": "thaddeus",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "My hearing is poor. My eyes are not."
+  },
+  {
+    "id": "thaddeus_threatened_1",
+    "npc": "thaddeus",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. At my age you choose your battles, and this is not one."
+  },
+  {
+    "id": "thaddeus_memory_1",
+    "npc": "thaddeus",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from an old man in {month}. I read the same page four times after."
+  },
+  {
+    "id": "thaddeus_memory_2",
+    "npc": "thaddeus",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} told me about you. I did not care to believe it, and then I did."
+  },
+  {
+    "id": "paloma_greet_1",
+    "npc": "paloma",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Watch the doors, coming through. Oh, hi."
+  },
+  {
+    "id": "paloma_greet_warm_1",
+    "npc": "paloma",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My walking partner! Keep up."
+  },
+  {
+    "id": "paloma_greet_cold_1",
+    "npc": "paloma",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Not now, I have someone waiting on a gurney."
+  },
+  {
+    "id": "paloma_chat_1",
+    "npc": "paloma",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The elevator on the east side has moods."
+  },
+  {
+    "id": "paloma_chat_2",
+    "npc": "paloma",
+    "intent": "chat",
+    "conditions": [],
+    "text": "People ask me if it will be all right. I say I will stay while they wait."
+  },
+  {
+    "id": "paloma_economy_1",
+    "npc": "paloma",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Waiting room fills up when people have put off coming."
+  },
+  {
+    "id": "paloma_goal_1",
+    "npc": "paloma",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Interview is soon. I practice answers on patients who agree."
+  },
+  {
+    "id": "paloma_money_yes_1",
+    "npc": "paloma",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Of course. Eat first, pay whenever."
+  },
+  {
+    "id": "paloma_money_no_1",
+    "npc": "paloma",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "I can't, I'm short till Friday."
+  },
+  {
+    "id": "paloma_caught_you_1",
+    "npc": "paloma",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Hey. That is my pocket, and I am very tired."
+  },
+  {
+    "id": "paloma_threatened_1",
+    "npc": "paloma",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. I have a family and twelve more hours."
+  },
+  {
+    "id": "paloma_memory_1",
+    "npc": "paloma",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from me in {month}. I walk the long way around you."
+  },
+  {
+    "id": "paloma_memory_2",
+    "npc": "paloma",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} says you took money. Please tell me you needed it, at least."
+  },
+  {
+    "id": "sterling_greet_1",
+    "npc": "sterling",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Now that is a face that needs a car."
+  },
+  {
+    "id": "sterling_greet_warm_1",
+    "npc": "sterling",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My friend in the industry of walking! Not for long."
+  },
+  {
+    "id": "sterling_greet_cold_1",
+    "npc": "sterling",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Just looking? Look from there."
+  },
+  {
+    "id": "sterling_chat_1",
+    "npc": "sterling",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I sold a sedan to a man who only wanted to use the restroom."
+  },
+  {
+    "id": "sterling_chat_2",
+    "npc": "sterling",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Every car has a story. I improve them."
+  },
+  {
+    "id": "sterling_economy_1",
+    "npc": "sterling",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Nobody buys, everybody repairs. Terrible for a man of my talents."
+  },
+  {
+    "id": "sterling_goal_1",
+    "npc": "sterling",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Four cars behind with nine days left. I have shined my shoes."
+  },
+  {
+    "id": "sterling_money_yes_1",
+    "npc": "sterling",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Certainly. Zero percent, which pains me to say aloud."
+  },
+  {
+    "id": "sterling_money_no_1",
+    "npc": "sterling",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "My wallet is closed for the season."
+  },
+  {
+    "id": "sterling_caught_you_1",
+    "npc": "sterling",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I have sold cars to better pickpockets than you."
+  },
+  {
+    "id": "sterling_threatened_1",
+    "npc": "sterling",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. It was commission on a car I am not proud of."
+  },
+  {
+    "id": "sterling_memory_1",
+    "npc": "sterling",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from me in {month}. I locked your future financing in my heart."
+  },
+  {
+    "id": "sterling_memory_2",
+    "npc": "sterling",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} mentioned your habits. In my line one hears things."
+  },
+  {
+    "id": "mercy_greet_1",
+    "npc": "mercy",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Careful, there's fluid. Hi."
+  },
+  {
+    "id": "mercy_greet_warm_1",
+    "npc": "mercy",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Hey. Honest answer on any car here, friends only."
+  },
+  {
+    "id": "mercy_greet_cold_1",
+    "npc": "mercy",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Busy under here."
+  },
+  {
+    "id": "mercy_chat_1",
+    "npc": "mercy",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I can tell you which one not to buy. It is shiny."
+  },
+  {
+    "id": "mercy_chat_2",
+    "npc": "mercy",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I keep a list of things Sterling has called a feature."
+  },
+  {
+    "id": "mercy_economy_1",
+    "npc": "mercy",
+    "intent": "economy",
+    "conditions": [],
+    "text": "People hang on to cars longer now. Good for repairs, hard on wallets."
+  },
+  {
+    "id": "mercy_goal_1",
+    "npc": "mercy",
+    "intent": "goal",
+    "conditions": [],
+    "text": "One more module. Brakes and I are old friends."
+  },
+  {
+    "id": "mercy_money_yes_1",
+    "npc": "mercy",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Sure. Do not spend it on the blue hatchback."
+  },
+  {
+    "id": "mercy_money_no_1",
+    "npc": "mercy",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Can't, exam fees."
+  },
+  {
+    "id": "mercy_caught_you_1",
+    "npc": "mercy",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "My wallet. My pocket. No."
+  },
+  {
+    "id": "mercy_threatened_1",
+    "npc": "mercy",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. Then please leave my shop."
+  },
+  {
+    "id": "mercy_memory_1",
+    "npc": "mercy",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took my money in {month}. I still check my pocket every time."
+  },
+  {
+    "id": "mercy_memory_2",
+    "npc": "mercy",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} told me. I want it not to be true."
+  },
+  {
+    "id": "juniper_greet_1",
+    "npc": "juniper",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Sign in, stretch, then talk."
+  },
+  {
+    "id": "juniper_greet_warm_1",
+    "npc": "juniper",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My strongest and most late. Good to see you."
+  },
+  {
+    "id": "juniper_greet_cold_1",
+    "npc": "juniper",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Members only past here."
+  },
+  {
+    "id": "juniper_chat_1",
+    "npc": "juniper",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man lifted for an hour to avoid a phone call. I let him."
+  },
+  {
+    "id": "juniper_chat_2",
+    "npc": "juniper",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I count reps and invoices. Reps are more honest."
+  },
+  {
+    "id": "juniper_economy_1",
+    "npc": "juniper",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Memberships drop first. Walking stays free, I tell them."
+  },
+  {
+    "id": "juniper_goal_1",
+    "npc": "juniper",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Mondays at ten, if the owner keeps his word."
+  },
+  {
+    "id": "juniper_money_yes_1",
+    "npc": "juniper",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Take it. Pay me in showing up."
+  },
+  {
+    "id": "juniper_money_no_1",
+    "npc": "juniper",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No. Treadmill repair."
+  },
+  {
+    "id": "juniper_caught_you_1",
+    "npc": "juniper",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "There are mirrors on four walls. Really?"
+  },
+  {
+    "id": "juniper_threatened_1",
+    "npc": "juniper",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. I teach people when not to fight. This is when."
+  },
+  {
+    "id": "juniper_memory_1",
+    "npc": "juniper",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from my bag in {month}. Lockers for everyone now."
+  },
+  {
+    "id": "juniper_memory_2",
+    "npc": "juniper",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} warned me about you. I am keeping my bag with me."
+  },
+  {
+    "id": "amias_greet_1",
+    "npc": "amias",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Good afternoon. How may I help you with your money?"
+  },
+  {
+    "id": "amias_greet_warm_1",
+    "npc": "amias",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Off the record, that fee is dumb. Hello."
+  },
+  {
+    "id": "amias_greet_cold_1",
+    "npc": "amias",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Next, please."
+  },
+  {
+    "id": "amias_chat_1",
+    "npc": "amias",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Someone deposited a jar of coins and apologized to each one."
+  },
+  {
+    "id": "amias_chat_2",
+    "npc": "amias",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I count other people's money all day and pack my own lunch."
+  },
+  {
+    "id": "amias_economy_1",
+    "npc": "amias",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Withdrawals go up before the news admits anything."
+  },
+  {
+    "id": "amias_goal_1",
+    "npc": "amias",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Review next quarter. I am practicing enthusiasm."
+  },
+  {
+    "id": "amias_money_yes_1",
+    "npc": "amias",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Yes, and I will not even make you fill in a form."
+  },
+  {
+    "id": "amias_money_no_1",
+    "npc": "amias",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "I am unable to assist with that. Sorry, that was the work voice. No."
+  },
+  {
+    "id": "amias_caught_you_1",
+    "npc": "amias",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "There are four cameras and me."
+  },
+  {
+    "id": "amias_threatened_1",
+    "npc": "amias",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Here is my own wallet. The drawer you cannot have."
+  },
+  {
+    "id": "amias_memory_1",
+    "npc": "amias",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from me in {month}. I smile at you exactly as required."
+  },
+  {
+    "id": "amias_memory_2",
+    "npc": "amias",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} said something. I cannot confirm or deny that I believed it."
+  },
+  {
+    "id": "greer_greet_1",
+    "npc": "greer",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Fresh today! Well, fresh enough to say loudly."
+  },
+  {
+    "id": "greer_greet_warm_1",
+    "npc": "greer",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "There's my customer. I put something aside, don't argue."
+  },
+  {
+    "id": "greer_greet_cold_1",
+    "npc": "greer",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Buy or move."
+  },
+  {
+    "id": "greer_chat_1",
+    "npc": "greer",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A gull has learned the hours of my stall."
+  },
+  {
+    "id": "greer_chat_2",
+    "npc": "greer",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I smell of fish. It keeps the bus seat beside me free."
+  },
+  {
+    "id": "greer_economy_1",
+    "npc": "greer",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Ice costs more than it did. Guess who pays."
+  },
+  {
+    "id": "greer_goal_1",
+    "npc": "greer",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Six payments left on the case."
+  },
+  {
+    "id": "greer_money_yes_1",
+    "npc": "greer",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Take it, pet. Eat something green with it."
+  },
+  {
+    "id": "greer_money_no_1",
+    "npc": "greer",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No, love. The ice man wants his."
+  },
+  {
+    "id": "greer_caught_you_1",
+    "npc": "greer",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Put that back or wear a mackerel."
+  },
+  {
+    "id": "greer_threatened_1",
+    "npc": "greer",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. Cash is cash. I have a stall to stand at tomorrow."
+  },
+  {
+    "id": "greer_memory_1",
+    "npc": "greer",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from my tin in {month}. The tin is inside my apron now."
+  },
+  {
+    "id": "greer_memory_2",
+    "npc": "greer",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} told me to mind the tin. I'm minding it."
+  },
+  {
+    "id": "ludmila_greet_1",
+    "npc": "ludmila",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Ear protection first, hello second."
+  },
+  {
+    "id": "ludmila_greet_warm_1",
+    "npc": "ludmila",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "You're early. I like you. Sit."
+  },
+  {
+    "id": "ludmila_greet_cold_1",
+    "npc": "ludmila",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Behind the yellow line."
+  },
+  {
+    "id": "ludmila_chat_1",
+    "npc": "ludmila",
+    "intent": "chat",
+    "conditions": [],
+    "text": "We made ten thousand of a part and nobody will tell us what it is for."
+  },
+  {
+    "id": "ludmila_chat_2",
+    "npc": "ludmila",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My knees know the concrete personally."
+  },
+  {
+    "id": "ludmila_economy_1",
+    "npc": "ludmila",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Orders slow down and they call it flexibility. I call it Friday off without pay."
+  },
+  {
+    "id": "ludmila_goal_1",
+    "npc": "ludmila",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I took a petition around. Even the night shift signed."
+  },
+  {
+    "id": "ludmila_money_yes_1",
+    "npc": "ludmila",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Here. Pay me on payday, not after."
+  },
+  {
+    "id": "ludmila_money_no_1",
+    "npc": "ludmila",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No. I have a mortgage with an appetite."
+  },
+  {
+    "id": "ludmila_caught_you_1",
+    "npc": "ludmila",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "My locker. My business. Shut it."
+  },
+  {
+    "id": "ludmila_threatened_1",
+    "npc": "ludmila",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. Nothing on this floor is worth a hurt."
+  },
+  {
+    "id": "ludmila_memory_1",
+    "npc": "ludmila",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from me in {month}. I lock the locker twice now."
+  },
+  {
+    "id": "ludmila_memory_2",
+    "npc": "ludmila",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} told me about you. I moved my bag to where I can see it."
+  },
+  {
+    "id": "cyprian_greet_1",
+    "npc": "cyprian",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Horn once, then talk."
+  },
+  {
+    "id": "cyprian_greet_warm_1",
+    "npc": "cyprian",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "There is my student of life. Coffee's in the green flask."
+  },
+  {
+    "id": "cyprian_greet_cold_1",
+    "npc": "cyprian",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Not on the floor."
+  },
+  {
+    "id": "cyprian_chat_1",
+    "npc": "cyprian",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A pigeon rode my forklift for a whole lap. I gave it the certificate."
+  },
+  {
+    "id": "cyprian_chat_2",
+    "npc": "cyprian",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Night shift eats better. It is a known secret."
+  },
+  {
+    "id": "cyprian_economy_1",
+    "npc": "cyprian",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Temps come and go with the orders. I learn their names anyway."
+  },
+  {
+    "id": "cyprian_goal_1",
+    "npc": "cyprian",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The book is this thick and mostly about ladders."
+  },
+  {
+    "id": "cyprian_money_yes_1",
+    "npc": "cyprian",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Got you. Small flask of trust."
+  },
+  {
+    "id": "cyprian_money_no_1",
+    "npc": "cyprian",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Can't do it, not this week."
+  },
+  {
+    "id": "cyprian_caught_you_1",
+    "npc": "cyprian",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I can see you in the dome mirror, friend."
+  },
+  {
+    "id": "cyprian_threatened_1",
+    "npc": "cyprian",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. I teach people to step back, so I'm stepping back."
+  },
+  {
+    "id": "cyprian_memory_1",
+    "npc": "cyprian",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took money off me in {month}. You're not riding my forklift."
+  },
+  {
+    "id": "cyprian_memory_2",
+    "npc": "cyprian",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} says hold onto my wallet near you. I'm holding it."
+  },
+  {
+    "id": "stellan_greet_1",
+    "npc": "stellan",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Down for lunch. Talk fast, or do not."
+  },
+  {
+    "id": "stellan_greet_warm_1",
+    "npc": "stellan",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Good. Sit. The thermos is for two today."
+  },
+  {
+    "id": "stellan_greet_cold_1",
+    "npc": "stellan",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Not now."
+  },
+  {
+    "id": "stellan_chat_1",
+    "npc": "stellan",
+    "intent": "chat",
+    "conditions": [],
+    "text": "From up there the city looks like it has its life together."
+  },
+  {
+    "id": "stellan_chat_2",
+    "npc": "stellan",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I named a gull. He does not know."
+  },
+  {
+    "id": "stellan_economy_1",
+    "npc": "stellan",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Fewer ships. You learn the economy by the gaps on the water."
+  },
+  {
+    "id": "stellan_goal_1",
+    "npc": "stellan",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Ribs are in. The boat's, not mine."
+  },
+  {
+    "id": "stellan_money_yes_1",
+    "npc": "stellan",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Take it. It is only money and you are not a stranger."
+  },
+  {
+    "id": "stellan_money_no_1",
+    "npc": "stellan",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No. Lumber."
+  },
+  {
+    "id": "stellan_caught_you_1",
+    "npc": "stellan",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "I watch containers from forty meters. You are two."
+  },
+  {
+    "id": "stellan_threatened_1",
+    "npc": "stellan",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. I will not fight over a wallet."
+  },
+  {
+    "id": "stellan_memory_1",
+    "npc": "stellan",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from me in {month}. I saw you long before you saw me, after that."
+  },
+  {
+    "id": "stellan_memory_2",
+    "npc": "stellan",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} told me you are light-handed. That is a pity."
+  },
+  {
+    "id": "amaru_greet_1",
+    "npc": "amaru",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi, one sec, a container has gone missing. There it is."
+  },
+  {
+    "id": "amaru_greet_warm_1",
+    "npc": "amaru",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "You! I need a person who is not a manifest."
+  },
+  {
+    "id": "amaru_greet_cold_1",
+    "npc": "amaru",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Visitors sign in at the gate."
+  },
+  {
+    "id": "amaru_chat_1",
+    "npc": "amaru",
+    "intent": "chat",
+    "conditions": [],
+    "text": "We had a crate listed as forty thousand left shoes. It was."
+  },
+  {
+    "id": "amaru_chat_2",
+    "npc": "amaru",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My spreadsheet has tabs that frighten management."
+  },
+  {
+    "id": "amaru_economy_1",
+    "npc": "amaru",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Shipments of small goods are down. People are buying less."
+  },
+  {
+    "id": "amaru_goal_1",
+    "npc": "amaru",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The planning interview is next week. I have a binder."
+  },
+  {
+    "id": "amaru_money_yes_1",
+    "npc": "amaru",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Sure. I made a column for it."
+  },
+  {
+    "id": "amaru_money_no_1",
+    "npc": "amaru",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No, sorry, I am budgeting to the cent."
+  },
+  {
+    "id": "amaru_caught_you_1",
+    "npc": "amaru",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "My desk drawer squeaks. It just squeaked."
+  },
+  {
+    "id": "amaru_threatened_1",
+    "npc": "amaru",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Fine. Take it. It is not worth my afternoon or my teeth."
+  },
+  {
+    "id": "amaru_memory_1",
+    "npc": "amaru",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "You took from my drawer in {month}. I log who comes near it now."
+  },
+  {
+    "id": "amaru_memory_2",
+    "npc": "amaru",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} sent me a warning about you. I filed it."
+  }
+]

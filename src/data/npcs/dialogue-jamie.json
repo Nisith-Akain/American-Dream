@@ -1,0 +1,124 @@
+[
+  {
+    "id": "jamie_greet_1",
+    "npc": "jamie",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Look who it is. You still owe me a tenth grade."
+  },
+  {
+    "id": "jamie_greet_2",
+    "npc": "jamie",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey, you. I wrote a chorus. Don't leave."
+  },
+  {
+    "id": "jamie_greet_3",
+    "npc": "jamie",
+    "intent": "greet",
+    "conditions": [],
+    "text": "{player}! Perfect. Tell me if this shirt is a mistake."
+  },
+  {
+    "id": "jamie_greet_warm_1",
+    "npc": "jamie",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My person. Get in here. I've got two forks and one container of noodles."
+  },
+  {
+    "id": "jamie_greet_warm_2",
+    "npc": "jamie",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I was just about to text you something deeply stupid."
+  },
+  {
+    "id": "jamie_greet_cold_1",
+    "npc": "jamie",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Oh. Hey. I've got to tune."
+  },
+  {
+    "id": "jamie_greet_cold_2",
+    "npc": "jamie",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Yeah, I'm around. Ish."
+  },
+  {
+    "id": "jamie_chat_1",
+    "npc": "jamie",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Played to six people and a bartender. The bartender was moved."
+  },
+  {
+    "id": "jamie_chat_2",
+    "npc": "jamie",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My landlord calls the mold a 'patina'."
+  },
+  {
+    "id": "jamie_chat_3",
+    "npc": "jamie",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I've had this couch since before it was structural."
+  },
+  {
+    "id": "jamie_chat_4",
+    "npc": "jamie",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Remember the talent show? Good. Never bring it up."
+  },
+  {
+    "id": "jamie_goal_1",
+    "npc": "jamie",
+    "intent": "goal",
+    "conditions": [],
+    "text": "There's a band coming through in spring. I've sent them nine emails. Tasteful ones."
+  },
+  {
+    "id": "jamie_goal_2",
+    "npc": "jamie",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I'm going to open for somebody real. Or at least somebody with a van."
+  },
+  {
+    "id": "jamie_economy_1",
+    "npc": "jamie",
+    "intent": "economy",
+    "conditions": [],
+    "text": "First thing people cut is live music. Second thing is paying for live music."
+  },
+  {
+    "id": "jamie_memory_showed_up_1",
+    "npc": "jamie",
+    "intent": "memory",
+    "memory": "showed_up",
+    "conditions": [],
+    "text": "You came in {month}. I played the whole set at your one face."
+  },
+  {
+    "id": "jamie_memory_stood_up_1",
+    "npc": "jamie",
+    "intent": "memory",
+    "memory": "stood_up",
+    "conditions": [],
+    "text": "Thursday, {month}. I sent the chair photo. I regret nothing and also some things."
+  },
+  {
+    "id": "jamie_memory_gift_1",
+    "npc": "jamie",
+    "intent": "memory",
+    "memory": "gift",
+    "conditions": [],
+    "text": "You got me a thing in {month}. I pretended to be normal about it."
+  }
+]

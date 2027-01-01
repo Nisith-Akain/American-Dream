@@ -1,0 +1,1599 @@
+[
+  {
+    "id": "work_scuffle",
+    "category": "work",
+    "trigger": "random",
+    "weight": 6,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [["employed", "==", true]],
+    "npc": null,
+    "title": "Raised voices at work",
+    "text": "Two people on your shift are nose to nose over whose turn it was. One has shoved a cart.",
+    "choices": [
+      {
+        "label": "Get a supervisor",
+        "hint": "Safest. Takes a moment of nerve.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The supervisor steps in. Nobody is hurt and both go home early.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -2
+              },
+              {
+                "type": "performance",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Step between them and talk",
+        "hint": "Might calm it. Might not.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "You talk about the schedule, very slowly, until they are only tired.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "performance",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "An elbow meant for someone else finds your jaw. Both of them apologize to you.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -6
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Keep working",
+        "hint": "Stay out of it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It ends on its own, with a broken mug and a long silence.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "neighbor_shouting",
+    "category": "housing",
+    "trigger": "random",
+    "weight": 5,
+    "cooldownDays": 240,
+    "once": false,
+    "conditions": [["housing", "in", ["shared_room", "studio", "one_bedroom", "owned"]]],
+    "npc": null,
+    "title": "Through the wall",
+    "text": "Next door, shouting has gone on for a while. Something heavy hits the floor.",
+    "choices": [
+      {
+        "label": "Call for help",
+        "hint": "Let people trained for it go in.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Officers arrive and stay a long while. The next day the neighbor thanks you, quietly.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Knock and ask if everyone is all right",
+        "hint": "Takes courage. Calling is safer.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The door opens a crack. The noise stops, and one of them steps out for air.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The door opens fast and you are shoved into the rail before it slams.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -8
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Turn up your own noise",
+        "hint": "Easiest tonight.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It stops eventually. You lie awake wondering how it stopped.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "break_in",
+    "category": "housing",
+    "trigger": "random",
+    "weight": 3,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [["housing", "in", ["shared_room", "studio", "one_bedroom", "owned"]]],
+    "npc": null,
+    "title": "A noise at the door",
+    "text": "You wake to the sound of your door being worked at. Then footsteps inside.",
+    "choices": [
+      {
+        "label": "Stay shut in and call the police",
+        "hint": "You may lose things. You will not be hurt.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You whisper the address. They leave with some cash before the police arrive.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -40,
+                "reason": "Taken in a break-in"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -15
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -10
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Your voice on the phone is enough. They run and take nothing.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Shout that the police are coming",
+        "hint": "Often sends them running.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 3,
+            "text": "Feet, a door, silence. You stay up until light.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -15
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They do not run.",
+            "effects": [
+              {
+                "type": "fight",
+                "weapon": "knife",
+                "robbery": true,
+                "opener": "Someone is in your room with a knife and does not want to leave empty-handed. You are between them and the door."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Go out and face them",
+        "hint": "A fight. You could be badly hurt.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You step into the dark.",
+            "effects": [
+              {
+                "type": "fight",
+                "weapon": "none",
+                "robbery": false,
+                "opener": "A stranger is going through your drawers. They turn around when the floor creaks."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stopped_carrying",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 12,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [["armed", "==", true]],
+    "npc": null,
+    "title": "An officer stops you",
+    "text": "A patrol car slows beside you. \"Got a minute?\" The weight under your jacket is suddenly all you can feel.",
+    "choices": [
+      {
+        "label": "Keep your hands visible and answer calmly",
+        "hint": "The careful way.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The questions are about someone else. The officer moves on. Your shirt is soaked.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Argue that you have done nothing",
+        "hint": "A tense scene, and time.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It takes an hour, two more officers and every bit of your patience.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -14
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "borrow_gun",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 8,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [
+      ["has.handgun", "==", true],
+      ["npc.jamie.met", "==", true],
+      ["npc.jamie.gone", "==", false]
+    ],
+    "npc": "jamie",
+    "title": "Jamie asks a favor",
+    "text": "\"I need to borrow it,\" says Jamie, not looking at you. \"Somebody has been following me home. Just a few days.\"",
+    "choices": [
+      {
+        "label": "Say no, and walk them home instead",
+        "hint": "2 hours. A safer answer.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Jamie is angry for a block and grateful for the next six. You both report the man.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              },
+              {
+                "type": "relationship",
+                "npc": "jamie",
+                "trust": 6,
+                "affection": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say no",
+        "hint": "Free. They may resent it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Fine,\" says Jamie, in the voice that is not.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -5
+              },
+              {
+                "type": "relationship",
+                "npc": "jamie",
+                "trust": -4,
+                "affection": -6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lend it",
+        "hint": "Very risky. It is in your name.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Jamie puts it in their bag without looking at it. You watch the bag leave.",
+            "effects": [
+              {
+                "type": "item",
+                "item": "handgun",
+                "gain": false
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              },
+              {
+                "type": "relationship",
+                "npc": "jamie",
+                "trust": 4,
+                "affection": 4
+              },
+              {
+                "type": "schedule",
+                "event": "gun_returned",
+                "minDays": 3,
+                "maxDays": 8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gun_returned",
+    "category": "npc",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": "jamie",
+    "title": "About what you lent",
+    "text": "A message from Jamie: \"Come over. It is about your thing.\"",
+    "choices": [
+      {
+        "label": "Go and collect it",
+        "hint": "Whatever has happened, it has happened.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 3,
+            "text": "It comes back in a sock. Jamie never took it out, they say. You want to believe it.",
+            "effects": [
+              {
+                "type": "item",
+                "item": "handgun",
+                "gain": true
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Jamie was stopped with it. It was traced to you, and two officers are waiting at Jamie's door.",
+            "effects": [
+              {
+                "type": "arrest",
+                "crime": "weapon"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              },
+              {
+                "type": "relationship",
+                "npc": "jamie",
+                "trust": -10,
+                "affection": -5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "recognized",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 6,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [["record", "!=", "none"]],
+    "npc": null,
+    "title": "A face that knows yours",
+    "text": "On the street, someone stops mid-step and stares. You know the look before you know why. You hurt them, or someone they love.",
+    "choices": [
+      {
+        "label": "Say you are sorry, from where you stand",
+        "hint": "Hard. They may not want it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They listen to the end. \"I did not need that,\" they say, and then, \"Thank you.\"",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They say you do not get to feel better about it. You do not argue.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Leave without a word",
+        "hint": "They will feel safer.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You turn around and go. You take another street for a while.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              },
+              {
+                "type": "time",
+                "hours": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bus_stop_fight",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 5,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "At the bus stop",
+    "text": "Two strangers are shouting by the stop, and one has started pushing. People are looking at their phones.",
+    "choices": [
+      {
+        "label": "Call it in and keep your distance",
+        "hint": "Safe, and it helps.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A patrol car turns the corner and the pushing stops. An officer takes your name.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              },
+              {
+                "type": "schedule",
+                "event": "witness_statement",
+                "minDays": 7,
+                "maxDays": 20
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Step in and separate them",
+        "hint": "You may get hurt.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You say the dullest thing you can think of until both of them lose interest.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "One of them turns on you.",
+            "effects": [
+              {
+                "type": "fight",
+                "weapon": "none",
+                "robbery": false,
+                "opener": "The one who was pushing lets go of the other and comes for you."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Walk to the next stop",
+        "hint": "Not your fight.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You hear it for half a block. You still hear it on the bus.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              },
+              {
+                "type": "time",
+                "hours": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "witness_statement",
+    "category": "luck",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "They want your statement",
+    "text": "A detective leaves a message about the shoving at the bus stop. One of the two says it never happened.",
+    "choices": [
+      {
+        "label": "Go and tell what you saw",
+        "hint": "3 hours. It may matter to someone.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You say only what you saw. The detective seems relieved to hear it said.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Do not call back",
+        "hint": "No time lost.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The message stays on your phone longer than it should.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "employer_record",
+    "category": "work",
+    "trigger": "random",
+    "weight": 12,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [
+      ["employed", "==", true],
+      ["record", "!=", "none"]
+    ],
+    "npc": null,
+    "title": "The background report",
+    "text": "Your supervisor closes the office door. A background report is on the desk, and your name is on it.",
+    "choices": [
+      {
+        "label": "Tell the whole story yourself",
+        "hint": "Honesty. It may or may not be enough.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "They hear you out. \"Keep doing what you are doing here,\" they say.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "performance",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They thank you for your honesty and move you off the good shifts.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": -10
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say it was a long time ago",
+        "hint": "Short. They may not like it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Not that long,\" says your supervisor, reading.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": -8
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "record_form",
+    "category": "work",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [
+      ["employed", "==", false],
+      ["record", "!=", "none"]
+    ],
+    "npc": null,
+    "title": "Question twelve",
+    "text": "The application is going fine until question twelve asks about convictions.",
+    "choices": [
+      {
+        "label": "Answer it truthfully and explain",
+        "hint": "1 hour. Practice saying it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It takes four drafts. The fifth sounds like a person who has moved on.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Close the form",
+        "hint": "Free. It will sting.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The cursor blinks in the empty box while you close the window.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "legal_clinic",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 8,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [["record", "!=", "none"]],
+    "npc": null,
+    "title": "Free legal hour",
+    "text": "The library is hosting a clinic for people with records. A sign says \"Bring your papers. No judgment.\"",
+    "choices": [
+      {
+        "label": "Go and ask your questions",
+        "hint": "2 hours. Learn where you stand.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A lawyer draws a timeline on a napkin: what follows you, for how long, and whom to ask.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Skip it",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The sign is there again the next time, if there is a next time.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "court_nerves",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 20,
+    "cooldownDays": 20,
+    "once": false,
+    "conditions": [["charged", "==", true]],
+    "npc": null,
+    "title": "Before the court date",
+    "text": "The court date sits on the calendar like a stone. You keep doing the arithmetic of what could happen.",
+    "choices": [
+      {
+        "label": "Write out exactly what happened",
+        "hint": "2 hours. Steadies you.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "On paper it is shorter than in your head. You read it twice and sleep.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Try not to think about it",
+        "hint": "Free. It rarely works.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You think about not thinking about it until three in the morning.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -10
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gym_taster",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 6,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [["fighting", "<", 20]],
+    "npc": null,
+    "title": "Trial class",
+    "text": "The gym is running a self-defense taster. The first thing on the whiteboard: \"1. Leave.\"",
+    "choices": [
+      {
+        "label": "Take the class",
+        "hint": "Costs $12 and 2 hours. You learn to get away.",
+        "conditions": [["money", ">=", 12]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Most of an hour is about noticing exits. The rest is about breaking a grip and using one.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -12,
+                "reason": "Self-defense taster"
+              },
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "fighting",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $12."
+      },
+      {
+        "label": "Not today",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You read rule one through the window and keep walking.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lock_box",
+    "category": "housing",
+    "trigger": "random",
+    "weight": 14,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [
+      ["has.handgun", "==", true],
+      ["housing", "in", ["shared_room", "studio", "one_bedroom", "owned"]]
+    ],
+    "npc": null,
+    "title": "Where it sleeps",
+    "text": "The gun is in a drawer. A leaflet from the shop says what you already suspected about drawers.",
+    "choices": [
+      {
+        "label": "Buy a locking box",
+        "hint": "Costs $40. One less thing to worry about.",
+        "conditions": [["money", ">=", 40]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It closes with a solid click. You sleep better than you expected to.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -40,
+                "reason": "Lock box"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $40."
+      },
+      {
+        "label": "Leave it in the drawer",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You move some socks on top of it, which is not a lock.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "payback",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 4,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [["record", "!=", "none"]],
+    "npc": null,
+    "title": "Somebody remembers",
+    "text": "A friend of someone you hurt has been asking where you spend your days. Today they are across the street.",
+    "choices": [
+      {
+        "label": "Go another way, and keep going",
+        "hint": "Lose time. Almost always works.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You take two buses that lead nowhere you need. Nobody follows.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -12
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Report it",
+        "hint": "2 hours. On paper, at least.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The officer writes it all down. It is not much, but the visits stop.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Cross over and face them",
+        "hint": "A fight, and it may be a bad one.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You cross the street.",
+            "effects": [
+              {
+                "type": "fight",
+                "weapon": "knife",
+                "robbery": false,
+                "opener": "They have been waiting a long time to see you up close. Their hand is already in their pocket."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diner_insult",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 4,
+    "cooldownDays": 240,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "At the counter",
+    "text": "A stranger at the counter has decided your face is the problem with this city and is telling the room.",
+    "choices": [
+      {
+        "label": "Pay and leave",
+        "hint": "You lose your meal, not your week.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You leave the rest of the plate. It was not worth a single stitch.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": -4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Laugh and agree with them",
+        "hint": "Takes the air out. Usually.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 3,
+            "text": "\"You should see it mornings,\" you say. The room laughs, and they run out of material.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They do not find it funny, but the cook does, and shows them the door.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Stand up and answer back",
+        "hint": "This can become a fight.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Chairs scrape.",
+            "effects": [
+              {
+                "type": "fight",
+                "weapon": "none",
+                "robbery": false,
+                "opener": "The stranger gets up too. The room goes quiet and makes space."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spot_taken",
+    "category": "housing",
+    "trigger": "random",
+    "weight": 5,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [["housing", "==", "street"]],
+    "npc": null,
+    "title": "Your spot",
+    "text": "Someone is standing where you sleep, with your blanket under their foot. \"This is mine now.\"",
+    "choices": [
+      {
+        "label": "Take what you can and move",
+        "hint": "A worse night, no injuries.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You find a doorway with a draft. It is a long night and you are whole at the end of it.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -15
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Talk it over",
+        "hint": "Might work. They might not listen.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It turns out there is room for two, at opposite ends.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "There is no talking. You leave the blanket.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -12
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -12
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Make them move",
+        "hint": "A fight.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You drop your bag.",
+            "effects": [
+              {
+                "type": "fight",
+                "weapon": "none",
+                "robbery": false,
+                "opener": "They step off the blanket and toward you."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "followed",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 4,
+    "cooldownDays": 240,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Footsteps",
+    "text": "The same footsteps have been behind you for four blocks, turning when you turn.",
+    "choices": [
+      {
+        "label": "Walk into a lit shop and wait",
+        "hint": "Lose an hour. Safest.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The clerk lets you wait by the register. The footsteps go on past the window.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Turn around with the spray in your hand",
+        "hint": "Loud and clear. One risk.",
+        "conditions": [["has.pepper_spray", "==", true]],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "A voice says \"Whoa, you dropped this,\" and holds up your glove. You both need to sit down.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Whoever it is stops, looks at your hand and crosses the road without a word.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              }
+            ]
+          }
+        ],
+        "blocked": "You have no spray."
+      }
+    ]
+  },
+  {
+    "id": "ray_backup",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 6,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [
+      ["npc.ray.met", "==", true],
+      ["npc.ray.gone", "==", false]
+    ],
+    "npc": "ray",
+    "title": "Ray wants company",
+    "text": "\"Fella owes me three weeks and called me a liar,\" says Ray. \"Come stand behind me while I explain it to him.\"",
+    "choices": [
+      {
+        "label": "Talk Ray into the wage office instead",
+        "hint": "2 hours. Slower, and nobody bleeds.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Ray grumbles through two forms. Weeks of pay are now a matter of record.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              },
+              {
+                "type": "relationship",
+                "npc": "ray",
+                "trust": 5,
+                "affection": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say no",
+        "hint": "Free. He will remember.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Figured,\" says Ray, and goes to find someone taller.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              },
+              {
+                "type": "relationship",
+                "npc": "ray",
+                "trust": -6,
+                "affection": -4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Stand behind him",
+        "hint": "This could go very wrong.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The man pays something, looking only at you. You do not like what you were for.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              },
+              {
+                "type": "relationship",
+                "npc": "ray",
+                "trust": 6,
+                "affection": 2
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It goes wrong fast. Somebody calls it in, and you are standing closest.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -10
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -12
+              },
+              {
+                "type": "arrest",
+                "crime": "assault"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

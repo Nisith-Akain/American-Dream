@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "marcus_interview",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["housing", "in", ["street", "shelter"]],
+      ["npc.marcus.met", "==", true],
+      ["npc.marcus.gone", "==", false],
+      ["npc.marcus.employed", "==", false]
+    ],
+    "npc": "marcus",
+    "title": "Marcus has an interview",
+    "text": "A machine shop called him back. He has the boots and nothing else. \"You got a phone I can give as a number? Or a shirt?\"",
+    "choices": [
+      {
+        "label": "Lend your phone for the week",
+        "hint": "A nervous week for you. He won't forget.",
+        "conditions": [["has.phone", "==", true]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "He answers it \"Marcus Bell, machinist,\" and stands taller.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -5
+              },
+              {
+                "type": "relationship",
+                "npc": "marcus",
+                "trust": 12,
+                "affection": 8
+              },
+              {
+                "type": "remember",
+                "npc": "marcus",
+                "kind": "helped",
+                "weight": 0.7
+              },
+              {
+                "type": "schedule",
+                "event": "marcus_news",
+                "minDays": 10,
+                "maxDays": 25
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have a phone."
+      },
+      {
+        "label": "Buy him a shirt",
+        "hint": "Costs $18.",
+        "conditions": [["money", ">=", 18]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Pale blue. He irons it with a saucepan.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -18,
+                "reason": "Shirt for Marcus"
+              },
+              {
+                "type": "relationship",
+                "npc": "marcus",
+                "trust": 8,
+                "affection": 8
+              },
+              {
+                "type": "remember",
+                "npc": "marcus",
+                "kind": "gave_shirt",
+                "weight": 0.6
+              },
+              {
+                "type": "schedule",
+                "event": "marcus_news",
+                "minDays": 10,
+                "maxDays": 25
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Wish him luck",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"That works too,\" he says.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "marcus",
+                "affection": 2
+              },
+              {
+                "type": "schedule",
+                "event": "marcus_news",
+                "minDays": 10,
+                "maxDays": 25
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marcus_news",
+    "category": "npc",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [["npc.marcus.gone", "==", false]],
+    "npc": "marcus",
+    "title": "About that interview",
+    "text": "Marcus finds you. The interview you talked about has had an answer.",
+    "choices": [
+      {
+        "label": "Ask how it went",
+        "hint": "Takes 1 hour, and you'll want to.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 3,
+            "text": "\"Started Monday.\" He buys two coffees and won't let you near the bill.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "npc_job",
+                "npc": "marcus",
+                "employed": true
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 12
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 12
+              },
+              {
+                "type": "relationship",
+                "npc": "marcus",
+                "trust": 8
+              },
+              {
+                "type": "moment",
+                "text": "Saw Marcus get back on a lathe.",
+                "weight": 40
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "text": "\"Went with a nephew.\" You sit with him. That's all there is to do.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              },
+              {
+                "type": "relationship",
+                "npc": "marcus",
+                "affection": 8
+              },
+              {
+                "type": "remember",
+                "npc": "marcus",
+                "kind": "showed_up",
+                "weight": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "You're too busy today",
+        "hint": "Keep your hour. He'll notice.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Sure. Another time.\"",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "marcus",
+                "affection": -8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mei_fryer",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["npc.mei.met", "==", true],
+      ["npc.mei.gone", "==", false]
+    ],
+    "npc": "mei",
+    "title": "The good fryer dies",
+    "text": "Mei's one good fryer is smoking and the lunch rush is twenty minutes out. \"Do you know anything about these?\"",
+    "choices": [
+      {
+        "label": "Have a go at it",
+        "hint": "2 hours. Skill decides how it ends.",
+        "conditions": [["skill.technical", ">=", 20]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A thermostat wire. You fix it with a butter knife and confidence.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 20
+              },
+              {
+                "type": "relationship",
+                "npc": "mei",
+                "trust": 10,
+                "respect": 10
+              },
+              {
+                "type": "remember",
+                "npc": "mei",
+                "kind": "helped",
+                "weight": 0.6
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't know enough about wiring."
+      },
+      {
+        "label": "Work the floor while she improvises",
+        "hint": "3 hours. Fed and remembered.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Everyone gets soup. You call it a soup event.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "skill",
+                "skill": "service",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 25
+              },
+              {
+                "type": "relationship",
+                "npc": "mei",
+                "trust": 8,
+                "affection": 6
+              },
+              {
+                "type": "remember",
+                "npc": "mei",
+                "kind": "helped",
+                "weight": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Back away from the smoke",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Sensible,\" she says, reaching for the extinguisher.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gus_toolbox",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["npc.gus.met", "==", true],
+      ["npc.gus.gone", "==", false]
+    ],
+    "npc": "gus",
+    "title": "Gus needs a second pair of hands",
+    "text": "Gus is balanced on a radiator with a wrench. \"Thirty dollars if you hold this and don't offer opinions.\"",
+    "choices": [
+      {
+        "label": "Hold it and say nothing",
+        "hint": "3 hours. Cash and a landlord's respect.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The silence is the finest work you've done.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "money",
+                "amount": 30,
+                "reason": "Helping Gus"
+              },
+              {
+                "type": "relationship",
+                "npc": "gus",
+                "trust": 8,
+                "respect": 8
+              },
+              {
+                "type": "remember",
+                "npc": "gus",
+                "kind": "helped",
+                "weight": 0.4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Offer an opinion",
+        "hint": "3 hours. A gamble with a proud man.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You're right. He hates it, then respects it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "money",
+                "amount": 30,
+                "reason": "Helping Gus"
+              },
+              {
+                "type": "relationship",
+                "npc": "gus",
+                "affection": -3,
+                "respect": 12
+              },
+              {
+                "type": "remember",
+                "npc": "gus",
+                "kind": "helped",
+                "weight": 0.4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "You're wrong. The radiator proves it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -15
+              },
+              {
+                "type": "relationship",
+                "npc": "gus",
+                "respect": -8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Keep walking",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Typical,\" he tells the radiator.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tasha_warning",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["npc.tasha.met", "==", true],
+      ["npc.tasha.gone", "==", false]
+    ],
+    "npc": "tasha",
+    "title": "Tasha, off the clock",
+    "text": "Tasha slides onto the next stool. \"If you ever come in for a loan, ask for the total. Not the fee. The total. I didn't tell you that.\"",
+    "choices": [
+      {
+        "label": "Ask her to explain",
+        "hint": "1 hour. You'll read terms better.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "She does the sum on a napkin. It's a horrible napkin.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              },
+              {
+                "type": "relationship",
+                "npc": "tasha",
+                "trust": 10
+              },
+              {
+                "type": "remember",
+                "npc": "tasha",
+                "kind": "kept_secret",
+                "weight": 0.4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Report her to her boss for a tip",
+        "hint": "$40 now. A cruel move.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The boss pays and says nothing. Tasha finds out who.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 40,
+                "reason": "Paid for a tip-off"
+              },
+              {
+                "type": "relationship",
+                "npc": "tasha",
+                "trust": -40,
+                "affection": -30
+              },
+              {
+                "type": "remember",
+                "npc": "tasha",
+                "kind": "informed_on",
+                "weight": -0.9,
+                "floor": 0.7
+              },
+              {
+                "type": "moment",
+                "text": "Sold out the one clerk who warned people about the loans.",
+                "weight": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Nod and keep eating",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Napkin's here if you want it,\" she says.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ana_room",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [
+      ["housing", "in", ["street", "shelter", "couch", "motel", "shared_room"]],
+      ["npc.ana.met", "==", true],
+      ["npc.ana.gone", "==", false]
+    ],
+    "npc": "ana",
+    "title": "A study room",
+    "text": "Ana has found you asleep over a book twice. \"Room two has a door. It's never booked. Officially you're researching.\"",
+    "choices": [
+      {
+        "label": "Use it to study",
+        "hint": "4 hours. Real learning.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A door that closes. You forgot what that does.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 4
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              },
+              {
+                "type": "relationship",
+                "npc": "ana",
+                "trust": 5,
+                "affection": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Use it to sleep",
+        "hint": "Rest now. She may find out.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "She knocks softly and doesn't mention the drool.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 20
+              },
+              {
+                "type": "relationship",
+                "npc": "ana",
+                "affection": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Her manager finds you first, and Ana takes the blame.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 14
+              },
+              {
+                "type": "relationship",
+                "npc": "ana",
+                "trust": -8
+              },
+              {
+                "type": "remember",
+                "npc": "ana",
+                "kind": "let_down",
+                "weight": -0.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say you're fine",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Room two,\" she repeats, and goes back to the cart.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "walt_invoices",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["npc.walt.met", "==", true],
+      ["npc.walt.gone", "==", false]
+    ],
+    "npc": "walt",
+    "title": "Walt's shoebox",
+    "text": "Walt puts a shoebox of receipts on the counter. \"I can fix a toaster from 1971. I can't do this.\"",
+    "choices": [
+      {
+        "label": "Sort the lot",
+        "hint": "6 hours. He teaches you in trade.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You find money he's owed and a sandwich.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 6
+              },
+              {
+                "type": "money",
+                "amount": 50,
+                "reason": "Sorting Walt's books"
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 3
+              },
+              {
+                "type": "relationship",
+                "npc": "walt",
+                "trust": 12,
+                "respect": 8
+              },
+              {
+                "type": "remember",
+                "npc": "walt",
+                "kind": "helped",
+                "weight": 0.6
+              },
+              {
+                "type": "schedule",
+                "event": "walt_offer",
+                "minDays": 20,
+                "maxDays": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Do the top layer",
+        "hint": "2 hours. A small favor.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The top layer was mostly seed catalogues.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "money",
+                "amount": 15,
+                "reason": "Sorting receipts"
+              },
+              {
+                "type": "relationship",
+                "npc": "walt",
+                "trust": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Not today",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The box returns under the counter, to ripen.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "walt_offer",
+    "category": "npc",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [["npc.walt.gone", "==", false]],
+    "npc": "walt",
+    "title": "A corner of the bench",
+    "text": "Since you sorted his shoebox, Walt has cleared a corner of the bench. \"Pull up a stool. I'll show you the insides of things.\"",
+    "choices": [
+      {
+        "label": "Take him up on it",
+        "hint": "8 hours. A lot of skill, a little pay.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "By dusk you've revived a radio. It plays the weather.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 8
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 10
+              },
+              {
+                "type": "money",
+                "amount": 40,
+                "reason": "A day at the bench"
+              },
+              {
+                "type": "relationship",
+                "npc": "walt",
+                "trust": 10,
+                "affection": 10
+              },
+              {
+                "type": "remember",
+                "npc": "walt",
+                "kind": "showed_up",
+                "weight": 0.6
+              },
+              {
+                "type": "moment",
+                "text": "Learned to fix radios at Walt's bench one long afternoon.",
+                "weight": 30
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say you can't commit",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"The corner isn't going anywhere,\" he says, and it sounds like he is.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "walt",
+                "affection": -4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jamie_gig",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [
+      ["npc.jamie.met", "==", true],
+      ["npc.jamie.gone", "==", false]
+    ],
+    "npc": "jamie",
+    "title": "Jamie's show",
+    "text": "Jamie is playing tonight at a bar with a capacity of nine. \"Come. If nobody comes, I'll know it was on purpose.\"",
+    "choices": [
+      {
+        "label": "Go and buy a drink",
+        "hint": "Costs $9. Friendship fed.",
+        "conditions": [["money", ">=", 9]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Seven people. A triumph.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -9,
+                "reason": "Drink at Jamie's show"
+              },
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              },
+              {
+                "type": "relationship",
+                "npc": "jamie",
+                "trust": 4,
+                "affection": 10
+              },
+              {
+                "type": "remember",
+                "npc": "jamie",
+                "kind": "showed_up",
+                "weight": 0.5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Twelve people, which is over capacity. Jamie will mention this for a year.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -9,
+                "reason": "Drink at Jamie's show"
+              },
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 12
+              },
+              {
+                "type": "relationship",
+                "npc": "jamie",
+                "trust": 4,
+                "affection": 12
+              },
+              {
+                "type": "remember",
+                "npc": "jamie",
+                "kind": "showed_up",
+                "weight": 0.5
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Carry gear for them",
+        "hint": "5 hours. No cost, sore arms.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You carry an amp the size of a regret.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 5
+              },
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 2
+              },
+              {
+                "type": "relationship",
+                "npc": "jamie",
+                "trust": 6,
+                "affection": 12
+              },
+              {
+                "type": "remember",
+                "npc": "jamie",
+                "kind": "helped",
+                "weight": 0.6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Sleep instead",
+        "hint": "Rest. Jamie will count the room.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They send a photo of an empty chair.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 8
+              },
+              {
+                "type": "relationship",
+                "npc": "jamie",
+                "affection": -10
+              },
+              {
+                "type": "remember",
+                "npc": "jamie",
+                "kind": "stood_up",
+                "weight": -0.4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "derek_tip",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["employed", "==", true],
+      ["npc.derek.met", "==", true],
+      ["npc.derek.gone", "==", false]
+    ],
+    "npc": "derek",
+    "title": "Derek, being helpful",
+    "text": "Derek leans in. \"Heard the early shift is canceled. Sleep in.\" He has never before been concerned about your sleep.",
+    "choices": [
+      {
+        "label": "Check it yourself",
+        "hint": "1 hour. You'll know the truth.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The shift is very much on. You arrive before him, smiling.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "relationship",
+                "npc": "derek",
+                "respect": 8
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Believe him and sleep",
+        "hint": "Extra rest, if he's honest.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It really was canceled. Derek had one honest day.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 15
+              },
+              {
+                "type": "relationship",
+                "npc": "derek",
+                "trust": 8
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "text": "It was not canceled.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 10
+              },
+              {
+                "type": "performance",
+                "amount": -10
+              },
+              {
+                "type": "relationship",
+                "npc": "derek",
+                "trust": -12
+              },
+              {
+                "type": "remember",
+                "npc": "derek",
+                "kind": "fell_for_it",
+                "weight": -0.2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "priya_overload",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["housing", "in", ["street", "shelter", "couch", "motel", "shared_room"]],
+      ["npc.priya.met", "==", true],
+      ["npc.priya.gone", "==", false]
+    ],
+    "npc": "priya",
+    "title": "Ninety-two cases",
+    "text": "Priya is eating crackers over a stack. \"Your file needs three documents I can't chase until May.\"",
+    "choices": [
+      {
+        "label": "Chase them yourself",
+        "hint": "6 hours. It moves your case.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Three windows, two numbers, one stamp. You did it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 6
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              },
+              {
+                "type": "relationship",
+                "npc": "priya",
+                "trust": 10,
+                "respect": 10
+              },
+              {
+                "type": "remember",
+                "npc": "priya",
+                "kind": "helped",
+                "weight": 0.5
+              },
+              {
+                "type": "money",
+                "amount": 45,
+                "reason": "Back benefit released"
+              },
+              {
+                "type": "flag",
+                "flag": "file_complete",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Bring her an actual lunch",
+        "hint": "Costs $11. A tired person remembers.",
+        "conditions": [["money", ">=", 11]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "She looks at the sandwich for a long moment before eating it.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -11,
+                "reason": "Lunch for Priya"
+              },
+              {
+                "type": "relationship",
+                "npc": "priya",
+                "trust": 4,
+                "affection": 10
+              },
+              {
+                "type": "remember",
+                "npc": "priya",
+                "kind": "gave_lunch",
+                "weight": 0.5
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Wait until May",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "May is a popular month here.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dolores_volunteer",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 50,
+    "once": false,
+    "conditions": [
+      ["npc.dolores.met", "==", true],
+      ["npc.dolores.gone", "==", false]
+    ],
+    "npc": "dolores",
+    "title": "Dolores is short-staffed",
+    "text": "Two volunteers canceled. Dolores has forty dinners and one ladle hand. She doesn't ask. She looks.",
+    "choices": [
+      {
+        "label": "Take the ladle",
+        "hint": "3 hours. Fed, and she remembers.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You learn who takes no onions. All of them matter.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 20
+              },
+              {
+                "type": "skill",
+                "skill": "service",
+                "amount": 3
+              },
+              {
+                "type": "relationship",
+                "npc": "dolores",
+                "trust": 8,
+                "affection": 6
+              },
+              {
+                "type": "remember",
+                "npc": "dolores",
+                "kind": "helped",
+                "weight": 0.5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "A tray tips. Forty people applaud. You bow.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 15
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "relationship",
+                "npc": "dolores",
+                "affection": 6
+              },
+              {
+                "type": "remember",
+                "npc": "dolores",
+                "kind": "helped",
+                "weight": 0.4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Look elsewhere",
+        "hint": "Keep your evening.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "She picks up the ladle without comment.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "dolores",
+                "affection": -2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

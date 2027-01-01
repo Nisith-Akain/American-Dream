@@ -1,0 +1,304 @@
+[
+  {
+    "id": "theo_greet_1",
+    "npc": "theo",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey! I'd offer coffee but it's load-bearing."
+  },
+  {
+    "id": "theo_greet_2",
+    "npc": "theo",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Still vertical! Medically, I'm delighted."
+  },
+  {
+    "id": "theo_greet_3",
+    "npc": "theo",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Morning. Or whatever this is. I've been on since yesterday."
+  },
+  {
+    "id": "theo_greet_warm_1",
+    "npc": "theo",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My favorite non-patient! I've got a pun and you've got nowhere to run."
+  },
+  {
+    "id": "theo_greet_warm_2",
+    "npc": "theo",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I saved you the good tongue depressor. Kidding. It's a granola bar."
+  },
+  {
+    "id": "theo_greet_cold_1",
+    "npc": "theo",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Sign-in sheet's by the door."
+  },
+  {
+    "id": "theo_greet_cold_2",
+    "npc": "theo",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I'm on the clock."
+  },
+  {
+    "id": "theo_chat_1",
+    "npc": "theo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I used to be addicted to soap, but I'm clean now. That one's for the kids' wing."
+  },
+  {
+    "id": "theo_chat_2",
+    "npc": "theo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man came in for a splinter and left with a blood pressure plan. I'm relentless."
+  },
+  {
+    "id": "theo_chat_3",
+    "npc": "theo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Our sliding scale slides. Mostly toward paperwork."
+  },
+  {
+    "id": "theo_chat_4",
+    "npc": "theo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Drink water. I'm contractually a person who says that."
+  },
+  {
+    "id": "theo_goal_1",
+    "npc": "theo",
+    "intent": "goal",
+    "conditions": [],
+    "text": "A house with a garden. Small. One tomato would count."
+  },
+  {
+    "id": "theo_goal_2",
+    "npc": "theo",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Saw a listing with a lemon tree. I've named the lemon."
+  },
+  {
+    "id": "theo_economy_1",
+    "npc": "theo",
+    "intent": "economy",
+    "conditions": [],
+    "text": "People skip medicine before they skip rent. That's when my week gets long."
+  },
+  {
+    "id": "theo_flirt_yes_1",
+    "npc": "theo",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "Careful, my heart rate. I have the equipment to prove that."
+  },
+  {
+    "id": "theo_flirt_yes_2",
+    "npc": "theo",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "Was that a line? I rate it: stable condition. Promising."
+  },
+  {
+    "id": "theo_flirt_yes_3",
+    "npc": "theo",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "I'd make a pun but I've gone blank, which has never happened."
+  },
+  {
+    "id": "theo_flirt_yes_4",
+    "npc": "theo",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "Keep that up and I'll need to sit down."
+  },
+  {
+    "id": "theo_flirt_no_1",
+    "npc": "theo",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "Ha. Flattered. Also on hour fourteen."
+  },
+  {
+    "id": "theo_flirt_no_2",
+    "npc": "theo",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "You're lovely. I'm going to leave it at lovely."
+  },
+  {
+    "id": "theo_flirt_no_3",
+    "npc": "theo",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "I don't think I'm your guy for that."
+  },
+  {
+    "id": "theo_flirt_no_4",
+    "npc": "theo",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "Let's not. I'd hate to lose my favorite person to complain to."
+  },
+  {
+    "id": "theo_date_good_1",
+    "npc": "theo",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "I laughed so much I have to chart it."
+  },
+  {
+    "id": "theo_date_good_2",
+    "npc": "theo",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "You listened to the tomato plans. All of them. Phase three included."
+  },
+  {
+    "id": "theo_date_good_3",
+    "npc": "theo",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "I didn't think about work once. Twice. Twice, briefly."
+  },
+  {
+    "id": "theo_date_good_4",
+    "npc": "theo",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "Same time again? I'll bring worse jokes."
+  },
+  {
+    "id": "theo_date_flat_1",
+    "npc": "theo",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "Sorry, I was running on fumes and crackers."
+  },
+  {
+    "id": "theo_date_flat_2",
+    "npc": "theo",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "That was fine. Clinically fine."
+  },
+  {
+    "id": "theo_date_flat_3",
+    "npc": "theo",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "We talked about rent for an hour, huh."
+  },
+  {
+    "id": "theo_date_flat_4",
+    "npc": "theo",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "Next one's on a day when I've slept."
+  },
+  {
+    "id": "theo_commit_yes_1",
+    "npc": "theo",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "Yes. Obviously yes. I've been practising a calm face."
+  },
+  {
+    "id": "theo_commit_yes_2",
+    "npc": "theo",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "Yes. You can have half the coffee. That's the biggest offer I own."
+  },
+  {
+    "id": "theo_commit_yes_3",
+    "npc": "theo",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "I'm in. Garden, someday, and you're in it."
+  },
+  {
+    "id": "theo_commit_yes_4",
+    "npc": "theo",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "Yes, and I'll only make one pun about it. Later."
+  },
+  {
+    "id": "theo_commit_no_1",
+    "npc": "theo",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "I'm not there yet. I want to be honest rather than quick."
+  },
+  {
+    "id": "theo_commit_no_2",
+    "npc": "theo",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "Can we not name it for a while?"
+  },
+  {
+    "id": "theo_commit_no_3",
+    "npc": "theo",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "With my shifts, I'd be promising you a ghost."
+  },
+  {
+    "id": "theo_commit_no_4",
+    "npc": "theo",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "Not now. Ask me when we've both had a month off."
+  },
+  {
+    "id": "theo_break_up_1",
+    "npc": "theo",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "I don't have a joke for this one. It's over."
+  },
+  {
+    "id": "theo_break_up_2",
+    "npc": "theo",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "We've been missing each other for weeks, even in the same room."
+  },
+  {
+    "id": "theo_break_up_3",
+    "npc": "theo",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "I need something that's still there when I get off shift."
+  },
+  {
+    "id": "theo_break_up_4",
+    "npc": "theo",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "Take care of yourself. I mean the whole list: sleep, water, people."
+  },
+  {
+    "id": "theo_memory_showed_up_1",
+    "npc": "theo",
+    "intent": "memory",
+    "memory": "showed_up",
+    "conditions": [],
+    "text": "You let me look you over in {month}. Most people run."
+  }
+]

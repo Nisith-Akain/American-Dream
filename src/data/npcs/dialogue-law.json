@@ -1,0 +1,511 @@
+[
+  {
+    "id": "lorraine_greet_1",
+    "npc": "lorraine",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Afternoon. Reporting something, or waiting on somebody?"
+  },
+  {
+    "id": "lorraine_greet_2",
+    "npc": "lorraine",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Window is open. Speak up, the glass is thick."
+  },
+  {
+    "id": "lorraine_greet_3",
+    "npc": "lorraine",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Yes. One moment. I am finishing a sentence a man will regret."
+  },
+  {
+    "id": "lorraine_greet_warm_1",
+    "npc": "lorraine",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "You. Good. Somebody who is not here about a parking ticket."
+  },
+  {
+    "id": "lorraine_greet_warm_2",
+    "npc": "lorraine",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Sit on the bench a minute. I have coffee that is nearly from today."
+  },
+  {
+    "id": "lorraine_greet_cold_1",
+    "npc": "lorraine",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "State your business."
+  },
+  {
+    "id": "lorraine_chat_1",
+    "npc": "lorraine",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man reported his own car stolen from where he left it."
+  },
+  {
+    "id": "lorraine_chat_2",
+    "npc": "lorraine",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Most of my day is lost dogs and neighbors about hedges. I like those days."
+  },
+  {
+    "id": "lorraine_chat_3",
+    "npc": "lorraine",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I tell the new ones: talk for five more minutes. Five minutes fixes a lot."
+  },
+  {
+    "id": "lorraine_economy_1",
+    "npc": "lorraine",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Hard months, the desk fills up. People do not turn into other people, they just get cornered."
+  },
+  {
+    "id": "lorraine_goal_1",
+    "npc": "lorraine",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I put the night desk in the budget again. Third year. Bold type."
+  },
+  {
+    "id": "lorraine_goal_2",
+    "npc": "lorraine",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The captain read my memo. All of it. I watched."
+  },
+  {
+    "id": "anselm_greet_1",
+    "npc": "anselm",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. If it is about a form, it is the blue one. It is always the blue one."
+  },
+  {
+    "id": "anselm_greet_2",
+    "npc": "anselm",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello. Take a number. I am kidding, we ran out."
+  },
+  {
+    "id": "anselm_greet_3",
+    "npc": "anselm",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey. I can talk while the printer thinks."
+  },
+  {
+    "id": "anselm_greet_warm_1",
+    "npc": "anselm",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Oh, good, you. I found a staple remover and I need to tell someone."
+  },
+  {
+    "id": "anselm_greet_warm_2",
+    "npc": "anselm",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Come around the side. The chair there does not wobble."
+  },
+  {
+    "id": "anselm_greet_cold_1",
+    "npc": "anselm",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Records requests go in the tray."
+  },
+  {
+    "id": "anselm_chat_1",
+    "npc": "anselm",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Someone requested a report on a goose. There is one. It is four pages."
+  },
+  {
+    "id": "anselm_chat_2",
+    "npc": "anselm",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I file things alphabetically and people thank me like I pulled them from a river."
+  },
+  {
+    "id": "anselm_chat_3",
+    "npc": "anselm",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A woman came in every week for a month about one stamp. We got the stamp."
+  },
+  {
+    "id": "anselm_economy_1",
+    "npc": "anselm",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Budget cuts mean the same files and fewer of us to lose them."
+  },
+  {
+    "id": "anselm_goal_1",
+    "npc": "anselm",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Contracts module done. I now read the back of parking stubs."
+  },
+  {
+    "id": "anselm_goal_2",
+    "npc": "anselm",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Exam in the spring. I have flash cards on the microwave."
+  },
+  {
+    "id": "anselm_flirt_yes_1",
+    "npc": "anselm",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "Are you flirting with me in a police station? Brave. Carry on."
+  },
+  {
+    "id": "anselm_flirt_no_1",
+    "npc": "anselm",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "That is kind. I am going to go and alphabetize about it."
+  },
+  {
+    "id": "anselm_date_good_1",
+    "npc": "anselm",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "I did not mention a single form. That is a personal best."
+  },
+  {
+    "id": "anselm_date_flat_1",
+    "npc": "anselm",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "I think we both talked to fill the gaps. There were many gaps."
+  },
+  {
+    "id": "anselm_commit_yes_1",
+    "npc": "anselm",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "Yes. I will not even ask you to sign anything."
+  },
+  {
+    "id": "anselm_commit_no_1",
+    "npc": "anselm",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "Not yet. I read things twice before I agree to them."
+  },
+  {
+    "id": "anselm_break_up_1",
+    "npc": "anselm",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "I kept making time and it kept going unclaimed. I have to stop."
+  },
+  {
+    "id": "ruben_greet_1",
+    "npc": "ruben",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Morning. Looking, asking or buying? Asking is the best of the three."
+  },
+  {
+    "id": "ruben_greet_2",
+    "npc": "ruben",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello. Hands off the glass, please. I just did it."
+  },
+  {
+    "id": "ruben_greet_3",
+    "npc": "ruben",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Come in. Nobody has to buy anything to stand here."
+  },
+  {
+    "id": "ruben_greet_warm_1",
+    "npc": "ruben",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Good to see you. Coffee is on the shelf behind the targets, the clean cup is mine, take the other."
+  },
+  {
+    "id": "ruben_greet_warm_2",
+    "npc": "ruben",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My friend. Pull up the stool. It has been a slow, fine day."
+  },
+  {
+    "id": "ruben_greet_cold_1",
+    "npc": "ruben",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "ID first. Then we will see about hello."
+  },
+  {
+    "id": "ruben_chat_1",
+    "npc": "ruben",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I tell everybody the same: the best thing I sell is the lock box."
+  },
+  {
+    "id": "ruben_chat_2",
+    "npc": "ruben",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man wanted one in a hurry, angry at somebody. I closed early and we had a sandwich instead."
+  },
+  {
+    "id": "ruben_chat_3",
+    "npc": "ruben",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My granddaughter thinks I sell safes. I let her."
+  },
+  {
+    "id": "ruben_economy_1",
+    "npc": "ruben",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Bad times, sales go up. That is not good news and I do not treat it as such."
+  },
+  {
+    "id": "ruben_goal_1",
+    "npc": "ruben",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Ran the numbers on closing Sundays. They are close. Close is not yet."
+  },
+  {
+    "id": "ruben_goal_2",
+    "npc": "ruben",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I put a sign up: closed the first Sunday. So far the world has managed."
+  },
+  {
+    "id": "dolores_memory_violence_1",
+    "npc": "dolores",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "I saw what happened in {month}. I have seen a lot, and I still did not like seeing you in it."
+  },
+  {
+    "id": "dolores_memory_violence_2",
+    "npc": "dolores",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{from} told me about the fight. Sit down. Are you hurt, and is anyone else?"
+  },
+  {
+    "id": "marcus_memory_violence_1",
+    "npc": "marcus",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{month}. I watched that. A thing like that takes a long time to leave a man, whichever end of it he was on."
+  },
+  {
+    "id": "marcus_memory_violence_2",
+    "npc": "marcus",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{from} says you got into it with somebody. I hope you are walking away from the next one."
+  },
+  {
+    "id": "mei_memory_violence_1",
+    "npc": "mei",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "I saw you in {month}. In my place, we walk outside and we keep walking."
+  },
+  {
+    "id": "mei_memory_violence_2",
+    "npc": "mei",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{from} told me what you did. I fed you anyway. I am thinking about it."
+  },
+  {
+    "id": "ray_memory_violence_1",
+    "npc": "ray",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{month}. You think I have not seen fights? Nobody wins the second week."
+  },
+  {
+    "id": "ray_memory_violence_2",
+    "npc": "ray",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{from} says you threw hands. Keep it off my job."
+  },
+  {
+    "id": "priya_memory_violence_1",
+    "npc": "priya",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "I was there in {month}. If you want to talk to someone about it, I know someone good, and I mean that kindly."
+  },
+  {
+    "id": "priya_memory_violence_2",
+    "npc": "priya",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{from} mentioned a fight. I am not asking for your side. I am asking if you are all right."
+  },
+  {
+    "id": "ana_memory_violence_1",
+    "npc": "ana",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "I keep seeing that day in {month}. I am not frightened of you. I am trying not to be."
+  },
+  {
+    "id": "ana_memory_violence_2",
+    "npc": "ana",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{from} told me something happened. Is it true? You can tell me slowly."
+  },
+  {
+    "id": "theo_memory_violence_1",
+    "npc": "theo",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{month}. I patch people up after things like that. It looks different from where you stood."
+  },
+  {
+    "id": "theo_memory_violence_2",
+    "npc": "theo",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{from} said you were in a fight. Show me your hands. And then tell me about the other person."
+  },
+  {
+    "id": "jamie_memory_violence_1",
+    "npc": "jamie",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "I saw it in {month}. I have known you forever and I did not know that face."
+  },
+  {
+    "id": "jamie_memory_violence_2",
+    "npc": "jamie",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{from} told me. Are you okay? Do not say \"fine.\""
+  },
+  {
+    "id": "walt_memory_violence_1",
+    "npc": "walt",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{month}. When something is broke that bad you do not fix it in an afternoon."
+  },
+  {
+    "id": "walt_memory_violence_2",
+    "npc": "walt",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{from} says there was trouble. I am too old to lecture. Come sit at the bench."
+  },
+  {
+    "id": "junie_memory_violence_1",
+    "npc": "junie",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "I dropped a cup when it happened, back in {month}. I still think about the sound."
+  },
+  {
+    "id": "junie_memory_violence_2",
+    "npc": "junie",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{from} told me about it. I am not drawing that one."
+  },
+  {
+    "id": "hattie_memory_violence_1",
+    "npc": "hattie",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "I saw, in {month}. I am old, not blind. Do not make me see it twice."
+  },
+  {
+    "id": "hattie_memory_violence_2",
+    "npc": "hattie",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{from} tells me you were brawling. Is that how you were raised?"
+  },
+  {
+    "id": "any_memory_violence_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "I saw what happened in {month}. It has stayed with me."
+  },
+  {
+    "id": "any_memory_violence_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "I was there in {month}. I did not know what to do, and I still do not."
+  },
+  {
+    "id": "any_memory_violence_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{from} told me there was violence. I hope nobody is badly hurt."
+  },
+  {
+    "id": "any_memory_violence_4",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "violence",
+    "conditions": [],
+    "text": "{from} mentioned what happened. I am not sure what to say to you."
+  }
+]

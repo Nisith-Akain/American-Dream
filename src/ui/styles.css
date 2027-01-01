@@ -1,0 +1,2436 @@
+/* Colours come from src/game/palette.ts, set as variables at start-up. */
+:root {
+  --face: 'Helvetica Neue', Arial, sans-serif;
+  --face-strong: 'Franklin Gothic Medium', 'Libre Franklin', 'Helvetica Neue', Arial, sans-serif;
+  --panel-width: 21.5rem;
+  /* How tall the panel is when it sits under the map. */
+  --panel-height: 40dvh;
+  color-scheme: light;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--ink);
+  font-family: var(--face);
+  line-height: 1.4;
+  -webkit-text-size-adjust: 100%;
+  font-synthesis-weight: none;
+}
+h1,
+h2,
+h3,
+strong,
+th {
+  font-family: var(--face-strong);
+  font-weight: 600;
+}
+h1,
+h2,
+h3,
+p,
+ul,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+ul {
+  list-style: none;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+canvas {
+  image-rendering: pixelated;
+}
+:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px var(--sheet);
+}
+[tabindex='-1']:focus {
+  outline: none;
+  box-shadow: none;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.load-error {
+  margin: 0;
+  padding: 2rem;
+  color: var(--sheet);
+  white-space: pre-wrap;
+}
+
+/* ------------------------------------------------------------------- game */
+.game {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template:
+    'hud panel' auto 'stage panel' minmax(0, 1fr) / minmax(0, 1fr)
+    var(--panel-width);
+}
+.stage {
+  grid-area: stage;
+  position: relative;
+  overflow: hidden;
+  min-height: 0;
+}
+.stage canvas {
+  display: block;
+  touch-action: none;
+}
+.stage-tools {
+  grid-area: stage;
+  align-self: start;
+  justify-self: stretch;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.6rem;
+  /* The street behind the gaps can still be tapped. */
+  pointer-events: none;
+}
+.stage-tools > * {
+  pointer-events: auto;
+}
+.find:focus-within {
+  z-index: 4;
+}
+.stage-tools:focus-within {
+  z-index: 4;
+}
+.stage-tools button {
+  min-height: 2.75rem;
+  border: 2px solid var(--ink);
+}
+.fold {
+  padding: 0 0.75rem;
+  background: var(--paper);
+  font-size: 0.9rem;
+}
+.work {
+  display: grid;
+  max-width: 17rem;
+  padding: 0.35rem 1rem;
+  background: var(--canary);
+  text-align: left;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+.work[aria-disabled='true'] {
+  background: var(--paper);
+  cursor: default;
+}
+.work-label {
+  font-family: var(--face-strong);
+  font-size: 1.15rem;
+}
+.work-note {
+  font-size: 0.8rem;
+}
+
+/* Only while the police are after the player. */
+.chase {
+  grid-area: stage;
+  align-self: start;
+  justify-self: center;
+  z-index: 2;
+  margin: 4.25rem 0.6rem 0;
+  padding: 0.5rem 1rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--face-strong);
+  font-size: 1.15rem;
+}
+.chase {
+  display: grid;
+  justify-items: center;
+  gap: 0.2rem;
+  border: 2px solid var(--paper);
+  text-align: center;
+}
+.chase[hidden] {
+  display: none;
+}
+.chase-stars {
+  color: var(--canary);
+  font-size: 1.5rem;
+  line-height: 1;
+  letter-spacing: 0.15em;
+}
+.chase-track {
+  width: 11rem;
+  height: 0.5rem;
+  background: var(--carbon);
+}
+.chase-fill {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: #7be0a4;
+  transition: width 0.15s linear;
+}
+.chase.car-low {
+  outline: 3px dashed #ff9a5c;
+}
+
+/* What a thing in the room can do: a small window at the foot of the screen, room in view. */
+.sheet.bubble {
+  width: min(25rem, calc(100vw - 1rem));
+  max-height: min(24rem, 55dvh);
+  margin: auto auto 1rem;
+}
+.sheet.bubble .event-ask {
+  display: none;
+}
+.sheet.bubble::backdrop {
+  background: transparent;
+}
+.sheet.arcade-window {
+  width: min(42rem, calc(100vw - 1rem));
+}
+.arcade {
+  display: block;
+  width: 100%;
+  image-rendering: pixelated;
+  touch-action: none;
+  cursor: crosshair;
+}
+.spot-game {
+  display: grid;
+  gap: 0.6rem;
+}
+.keeper {
+  margin: 0;
+  font-style: italic;
+}
+
+/* The side panel folded away: the city takes the whole width. */
+.game.folded {
+  grid-template: 'hud' auto 'stage' minmax(0, 1fr) / minmax(0, 1fr);
+  --panel-width: 0rem;
+}
+.folded .panel {
+  display: none;
+}
+.hud {
+  grid-area: hud;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  background: var(--ink);
+  color: var(--paper);
+}
+.hud-top {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 0.5rem 1rem;
+}
+.hud-time {
+  display: grid;
+  line-height: 1.2;
+}
+.hud-date {
+  font-size: 0.85rem;
+}
+.hud-clock {
+  font-family: var(--face-strong);
+  font-size: 1.25rem;
+  font-variant-numeric: tabular-nums;
+  min-width: 5.4rem;
+}
+.hud-amount {
+  font-family: var(--face-strong);
+  font-size: 1.75rem;
+  color: var(--canary);
+  font-variant-numeric: tabular-nums;
+}
+.hud-needs {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.5rem 1rem;
+}
+.need {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  font-size: 0.85rem;
+  line-height: 1.3;
+}
+.need-value {
+  font-variant-numeric: tabular-nums;
+}
+.need-track,
+.meter-track,
+.progress {
+  display: block;
+  height: 0.5rem;
+  background: var(--slate);
+}
+.need-track {
+  grid-column: 1 / -1;
+}
+.meter-fill {
+  display: block;
+  height: 100%;
+  background: var(--mint);
+}
+.need[data-level='low'] .meter-fill {
+  background: var(--gold);
+}
+.need[data-level='danger'] .meter-fill {
+  background: var(--rose);
+}
+.need[data-level='danger'] .need-value {
+  color: var(--pink);
+  font-family: var(--face-strong);
+}
+.hud-next {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background: var(--carbon);
+  color: var(--sheet);
+}
+.hud-goal {
+  padding: 0.35rem 1rem;
+  border: 0;
+  background: none;
+  text-align: left;
+  font-family: var(--face-strong);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.hud-deadline {
+  padding: 0.35rem 1rem;
+  text-align: right;
+  font-size: 0.9rem;
+}
+
+/* The canary copy: what you can do. */
+.panel {
+  grid-area: panel;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--canary);
+  border-left: 3px solid var(--ink);
+}
+.panel-title {
+  padding: 0.75rem 1rem 0.5rem;
+  font-size: 1.4rem;
+  line-height: 1.15;
+  border-bottom: 2px solid var(--carbon);
+  margin: 0 0 0.25rem;
+}
+.panel-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.5rem 1rem 1rem;
+  scrollbar-color: var(--carbon) transparent;
+}
+.panel-body > * + *,
+.screen > * + * {
+  margin-top: 0.85rem;
+}
+.panel-note {
+  font-size: 0.95rem;
+}
+.progress {
+  height: 0.9rem;
+  background: var(--sheet);
+  border: 2px solid var(--carbon);
+}
+.progress .meter-fill {
+  background: var(--carbon);
+}
+
+.action-group {
+  display: grid;
+  gap: 0.4rem;
+}
+.action-group h3,
+.screen h3 {
+  font-size: 1rem;
+  color: var(--carbon);
+}
+.action,
+.person,
+.place {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0 0.6rem;
+  width: 100%;
+  min-height: 2.75rem;
+  align-items: center;
+  padding: 0.4rem 0.7rem;
+  background: var(--sheet);
+  border: 1px solid var(--carbon);
+  border-bottom-width: 3px;
+  text-align: left;
+}
+.action:has(kbd) {
+  grid-template-columns: 1.4rem 1fr auto;
+}
+.action kbd {
+  grid-row: 1 / span 2;
+  align-self: center;
+  font-family: var(--face-strong);
+  color: var(--carbon);
+}
+.action:not(:has(kbd)) .action-label {
+  grid-column: 1;
+}
+.action-label {
+  font-family: var(--face-strong);
+  line-height: 1.2;
+}
+.action-cost {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.action-note {
+  grid-column: 1 / -1;
+  font-size: 0.875rem;
+  line-height: 1.3;
+}
+.action:has(kbd) .action-note {
+  grid-column: 2 / -1;
+}
+.action:not([aria-disabled]):hover,
+.person:hover,
+.place:hover {
+  background: var(--sky);
+}
+.action:not([aria-disabled]):active,
+.person:active,
+.place:active {
+  border-bottom-width: 1px;
+  padding-bottom: calc(0.4rem + 2px);
+}
+.action[aria-disabled] {
+  background: transparent;
+  border-style: dashed;
+  border-bottom-width: 1px;
+  cursor: default;
+}
+.blocked::before {
+  content: 'Blocked: ';
+  font-family: var(--face-strong);
+}
+.people-here {
+  display: grid;
+  gap: 0.4rem;
+}
+.person {
+  grid-template-columns: auto 1fr;
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+.person:hover {
+  background: var(--carbon);
+}
+.go summary {
+  padding: 0.5rem 0;
+  cursor: pointer;
+  font-family: var(--face-strong);
+  color: var(--carbon);
+}
+.places {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+}
+.place {
+  grid-template-columns: 1fr;
+  line-height: 1.2;
+}
+.price-line {
+  display: block;
+  width: 100%;
+  height: 3.5rem;
+  margin: 0.3rem 0 0.5rem;
+}
+.price-line polyline {
+  fill: none;
+  stroke: var(--carbon);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+.areas h4 {
+  margin: 0.9rem 0 0.35rem;
+  font-size: 0.9rem;
+  color: var(--carbon);
+}
+.listing {
+  background: var(--sheet);
+  border: 1px solid var(--carbon);
+  padding: 0.55rem 0.7rem;
+}
+.listing summary {
+  cursor: pointer;
+  min-height: 1.75rem;
+  line-height: 1.35;
+}
+.listing[open] summary {
+  margin-bottom: 0.4rem;
+}
+.listing > .action + .action {
+  margin-top: 0.4rem;
+}
+.place-goal {
+  font-size: 0.8rem;
+}
+
+.controls {
+  grid-area: stage;
+  align-self: end;
+  justify-self: start;
+  z-index: 5;
+  display: grid;
+  justify-items: start;
+  gap: 0.4rem;
+  margin: 0 0 0.6rem 0.6rem;
+}
+.face {
+  position: relative;
+  width: 4rem;
+  height: 4rem;
+  padding: 0;
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  background: var(--canary);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+.face-picture {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 50%;
+}
+/* Head and shoulders, not the whole figure. */
+.face-picture .portrait {
+  position: absolute;
+  left: -11px;
+  top: -1px;
+}
+.face-tag {
+  position: absolute;
+  left: 50%;
+  bottom: -0.45rem;
+  transform: translateX(-50%);
+  padding: 0 0.35rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.7rem;
+}
+.face-list {
+  display: grid;
+  min-width: 8rem;
+  background: var(--ink);
+  border: 2px solid var(--ink);
+}
+.face-list[hidden] {
+  display: none;
+}
+.face-list button {
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 0;
+  background: none;
+  color: var(--paper);
+  text-align: left;
+}
+.face-list button:hover {
+  background: var(--slate);
+}
+.speeds {
+  grid-area: stage;
+  align-self: end;
+  justify-self: end;
+  z-index: 1;
+  display: flex;
+  /* Not quite solid: browsers can skip painting the map beneath a solid panel, and leave a gap. */
+  background: color-mix(in srgb, var(--ink) 94%, transparent);
+  white-space: nowrap;
+}
+.speeds button {
+  min-height: 2.75rem;
+  padding: 0 0.8rem;
+  border: 0;
+  background: none;
+  color: var(--paper);
+  font-size: 0.9rem;
+}
+.speeds button:hover {
+  background: var(--slate);
+}
+.speeds [aria-pressed='true'] {
+  color: var(--canary);
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.35em;
+}
+
+.toasts {
+  position: absolute;
+  left: 1rem;
+  bottom: 5.5rem;
+  width: min(26rem, calc(100% - var(--panel-width) - 16rem));
+  display: grid;
+  gap: 0.4rem;
+  pointer-events: none;
+}
+.toast {
+  padding: 0.6rem 0.8rem;
+  background: color-mix(in srgb, var(--sheet) 96%, transparent);
+  border: 1px solid var(--carbon);
+  border-left-width: 6px;
+}
+.toast.bad {
+  background: color-mix(in srgb, var(--pink) 96%, transparent);
+}
+
+/* ---------------------------------------------------------------- windows */
+.sheet {
+  width: min(34rem, calc(100vw - 2rem));
+  max-height: min(44rem, calc(100dvh - 2rem));
+  padding: 0;
+  border: 2px solid var(--ink);
+  background: var(--sheet);
+  color: var(--ink);
+  flex-direction: column;
+  overflow: hidden;
+}
+.sheet[open] {
+  display: flex;
+}
+.sheet::backdrop {
+  background: var(--night);
+  opacity: 0.72;
+}
+.sheet.wide {
+  width: min(46rem, calc(100vw - 2rem));
+}
+.sheet-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1.25rem 0.7rem;
+  border-bottom: 2px solid var(--carbon);
+}
+.sheet-head h2 {
+  font-size: 1.5rem;
+  line-height: 1.15;
+}
+.close {
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  background: none;
+  border: 0;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.sheet-body {
+  padding: 1rem 1.25rem 1.25rem;
+  overflow-y: auto;
+}
+.pinkslip {
+  background: var(--pink);
+}
+/* An event is a three-part form: white on top, the canary and pink copies showing beneath. */
+.triplicate {
+  border-width: 2px;
+  box-shadow:
+    7px 7px 0 -1px var(--canary),
+    7px 7px 0 1px var(--ink),
+    14px 14px 0 -1px var(--pink),
+    14px 14px 0 1px var(--ink);
+}
+.event,
+.talk {
+  display: grid;
+  gap: 1rem;
+}
+.event-ask,
+.talk-who {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+.portrait {
+  flex: none;
+  background: var(--mist);
+}
+.person .portrait {
+  background: none;
+}
+.event-text,
+.speech {
+  font-size: 1.125rem;
+  line-height: 1.45;
+  max-width: 60ch;
+}
+.speech {
+  padding: 0.8rem 1rem;
+  background: var(--canary);
+}
+.primary,
+.secondary {
+  min-height: 2.75rem;
+  padding: 0.5rem 1.25rem;
+  font-family: var(--face-strong);
+  border: 2px solid var(--ink);
+  border-bottom-width: 4px;
+}
+.primary {
+  background: var(--carbon);
+  color: var(--sheet);
+}
+.secondary {
+  background: var(--sheet);
+}
+.plain {
+  min-height: 2.75rem;
+  background: none;
+  border: 0;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.primary:hover,
+.secondary:hover {
+  background: var(--sky);
+  color: var(--ink);
+}
+
+.rows {
+  display: grid;
+}
+.row {
+  display: grid;
+  grid-template-columns: minmax(8rem, 12rem) 1fr;
+  gap: 0.75rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--mist);
+}
+.row dd {
+  font-variant-numeric: tabular-nums;
+}
+.row small,
+.log small {
+  color: var(--steel);
+}
+.row small {
+  display: block;
+  font-size: 0.875rem;
+}
+.two {
+  grid-template-columns: repeat(auto-fit, minmax(min(14rem, 100%), 1fr));
+}
+.debts li,
+.log li {
+  padding: 0.35rem 0;
+}
+.table-wrap {
+  max-height: 18rem;
+  overflow: auto;
+}
+.ledger {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.ledger th,
+.ledger td {
+  padding: 0.3rem 0.5rem 0.3rem 0;
+  text-align: left;
+  border-bottom: 1px solid var(--mist);
+}
+.ledger :is(th, td):nth-child(n + 3) {
+  text-align: right;
+  white-space: nowrap;
+}
+.ledger thead {
+  position: sticky;
+  top: 0;
+  background: var(--sheet);
+}
+.ledger .in {
+  color: var(--moss);
+}
+.meter {
+  display: grid;
+  grid-template-columns: 7rem 1fr 2.2rem;
+  gap: 0.6rem;
+  align-items: center;
+}
+.meter + .meter {
+  margin-top: 0.3rem;
+}
+.meter-track {
+  background: var(--mist);
+}
+.meter-track .meter-fill {
+  background: var(--carbon);
+}
+.meter-value {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.known {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
+  gap: 1.25rem;
+}
+.known li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: start;
+}
+.meters,
+.known li > div {
+  container-type: inline-size;
+}
+/* Large text on a phone: the bar gets its own line instead of being squeezed. */
+@container (max-width: 14rem) {
+  .meter {
+    grid-template-columns: 1fr auto;
+    row-gap: 0.2rem;
+  }
+  .meter-track {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+}
+.remembers {
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+}
+.field {
+  display: grid;
+  gap: 0.2rem;
+}
+.field select,
+.field input[type='text'] {
+  min-height: 2.75rem;
+  width: 100%;
+  padding: 0.3rem 0.6rem;
+  background: var(--sheet);
+  border: 1px solid var(--carbon);
+  border-radius: 0;
+}
+.field.check {
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  min-height: 2.75rem;
+  gap: 0.6rem;
+}
+.field input[type='checkbox'] {
+  width: 1.4rem;
+  height: 1.4rem;
+}
+
+.explanation {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  max-width: min(22rem, calc(100vw - 1rem));
+  padding: 0.7rem 0.9rem;
+  background: var(--sheet);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  font-size: 0.95rem;
+  pointer-events: none;
+}
+.explanation > * + * {
+  margin-top: 0.4rem;
+}
+
+.sources-group,
+.debug-npc {
+  margin-top: 1.25rem;
+}
+.figure {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0 1rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--mist);
+}
+.figure-value {
+  font-variant-numeric: tabular-nums;
+}
+.figure-source {
+  grid-column: 1 / -1;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+.sources a {
+  color: var(--carbon);
+}
+
+/* ------------------------------------------------------------------ title */
+.result {
+  min-height: 100dvh;
+  color: var(--paper);
+}
+fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+legend {
+  padding: 0 0 0.4rem;
+  font-family: var(--face-strong);
+}
+.result .primary {
+  background: var(--canary);
+  color: var(--ink);
+  border-color: var(--gold);
+}
+.result .secondary {
+  color: var(--ink);
+}
+
+/* ----------------------------------------------------------------- result */
+.result {
+  width: min(60rem, 100%);
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+}
+.result h1 {
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  line-height: 1.05;
+}
+.result-text {
+  max-width: 60ch;
+  font-size: 1.2rem;
+}
+.card {
+  width: 100%;
+  height: auto;
+  image-rendering: auto;
+  border: 3px solid var(--slate);
+}
+.result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.causes {
+  display: grid;
+  gap: 0.4rem;
+}
+.result textarea {
+  width: 100%;
+  color: var(--ink);
+}
+
+/* ------------------------------------------------------------------ phone */
+@media (max-width: 860px) {
+  /* Running away needs the whole screen. */
+  .game.chasing {
+    grid-template: 'hud' auto 'stage' minmax(0, 1fr) / minmax(0, 1fr);
+  }
+  .chasing .panel {
+    display: none;
+  }
+  .game {
+    grid-template: 'hud' auto 'stage' minmax(0, 1fr) 'panel' var(--panel-height) / minmax(0, 1fr);
+  }
+  .hud {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hud-top {
+    justify-content: space-between;
+    padding: 0.35rem 0.75rem;
+  }
+  .hud-time {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+  }
+  .hud-clock {
+    font-size: 1.1rem;
+  }
+  .hud-amount {
+    font-size: 1.4rem;
+  }
+  .hud-needs {
+    /* Large text wraps the needs onto a second row instead of running off the screen. */
+    grid-template-columns: repeat(auto-fit, minmax(3.9rem, 1fr));
+    gap: 0.25rem 0.5rem;
+    padding: 0 0.75rem 0.45rem;
+  }
+  .need {
+    font-size: 0.8rem;
+  }
+  .hud-next {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+  .hud-goal {
+    min-height: 2.5rem;
+    padding: 0.3rem 0.75rem 0;
+  }
+  .hud-deadline {
+    padding: 0 0.75rem 0.35rem;
+    text-align: left;
+  }
+  .panel {
+    border-left: 0;
+    border-top: 3px solid var(--ink);
+  }
+  .panel-title {
+    font-size: 1.2rem;
+    padding: 0.5rem 0.75rem 0.35rem;
+  }
+  .panel-body {
+    padding: 0.5rem 0.75rem 0.75rem;
+  }
+  .speeds button {
+    font-size: 0.85rem;
+  }
+  .toasts {
+    left: 0.5rem;
+    right: 0.5rem;
+    bottom: calc(var(--panel-height) + 5.5rem);
+    width: auto;
+  }
+  .folded .toasts {
+    bottom: 5.5rem;
+  }
+  .stage-tools {
+    padding: 0.35rem;
+  }
+  /* The work button is on the right here. */
+  .game .zoom {
+    justify-self: start;
+    margin: 0 0 0 0.5rem;
+  }
+  .game .banners {
+    margin-top: 7.5rem;
+    max-width: calc(100% - 1rem);
+  }
+  .work {
+    max-width: 12rem;
+  }
+  .toast {
+    padding: 0.35rem 0.6rem;
+    font-size: 0.9rem;
+    line-height: 1.25;
+  }
+  .toast:not(:last-child) {
+    display: none;
+  }
+  .row {
+    grid-template-columns: 1fr 1fr;
+  }
+  .triplicate {
+    box-shadow:
+      4px 4px 0 -1px var(--canary),
+      4px 4px 0 1px var(--ink),
+      8px 8px 0 -1px var(--pink),
+      8px 8px 0 1px var(--ink);
+  }
+}
+
+[hidden].work {
+  display: none;
+}
+
+.still *,
+.still *::before {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+
+/* The shelves of a shop */
+.aisles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.aisles .place {
+  width: auto;
+}
+.aisles .place[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: 0.4rem;
+}
+
+/* Paid, or a shift lost: large, over the street. */
+.banners {
+  grid-area: stage;
+  align-self: start;
+  justify-self: center;
+  z-index: 2;
+  margin-top: 5.5rem;
+  max-width: calc(100% - 7rem);
+  pointer-events: none;
+}
+.banner {
+  display: grid;
+  justify-items: center;
+  gap: 0.15rem;
+  padding: 1rem 1.75rem 1.1rem;
+  text-align: center;
+  background: var(--sheet);
+  border: 3px solid var(--ink);
+  box-shadow: 0 0 0 4px var(--gold);
+  animation: land 0.35s cubic-bezier(0.2, 1.5, 0.5, 1);
+}
+.banner.bad {
+  background: var(--pink);
+  box-shadow: 0 0 0 4px var(--red);
+}
+.banner-sum,
+.recap-sum {
+  font-size: clamp(2.4rem, 7vw, 3.6rem);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.banner-title {
+  font-size: 1.15rem;
+}
+.hud-amount.rising {
+  color: var(--gold);
+}
+@keyframes land {
+  from {
+    transform: scale(0.7);
+    opacity: 0;
+  }
+}
+.still .banner {
+  animation: none;
+}
+
+/* How the day went */
+.recap {
+  display: grid;
+  gap: 0.9rem;
+}
+.recap-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 0.75rem;
+}
+.recap-list {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.3rem;
+}
+.recap-list.money li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px dotted var(--carbon);
+}
+
+/* What a job asks for */
+.job-needs {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+.job-need {
+  padding: 0.05rem 0.45rem;
+  border: 1px solid var(--carbon);
+  font-size: 0.85rem;
+}
+.job-need.met::before {
+  content: '✓ ';
+}
+.job-need.missing {
+  background: var(--pink);
+}
+.job-need.missing::before {
+  content: '✗ ';
+}
+.job-odds {
+  grid-column: 1 / -1;
+  font-family: var(--face-strong);
+}
+
+/* Closer to the street, or farther away */
+.zoom {
+  grid-area: stage;
+  align-self: center;
+  justify-self: end;
+  z-index: 1;
+  display: grid;
+  gap: 0.4rem;
+  margin-right: 0.6rem;
+}
+.zoom button {
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 2px solid var(--ink);
+  background: var(--paper);
+  font-size: 1.3rem;
+}
+.chasing .zoom {
+  display: none;
+}
+
+/* Where to? */
+.find {
+  position: relative;
+  flex: 1 1 13rem;
+  max-width: 20rem;
+}
+.find-input {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+}
+.find-drop {
+  position: absolute;
+  z-index: 5;
+  top: 100%;
+  left: 0;
+  right: 0;
+  min-width: 17rem;
+  max-height: min(24rem, 55dvh);
+  overflow-y: auto;
+  background: var(--sheet);
+  border: 2px solid var(--ink);
+  border-top: 0;
+}
+.find-hit {
+  display: grid;
+  min-height: 2.75rem;
+  padding: 0.35rem 0.75rem;
+  line-height: 1.25;
+  cursor: pointer;
+}
+.find-hit + .find-hit {
+  border-top: 1px solid var(--mist);
+}
+.find-hit[aria-selected='true'],
+.find-hit:hover {
+  background: var(--canary);
+}
+.find-name {
+  font-family: var(--face-strong);
+}
+.find-note {
+  font-size: 0.85rem;
+}
+.find-none:not(:empty) {
+  padding: 0.6rem 0.75rem;
+}
+
+/* The city on one sheet */
+.sheet.map {
+  width: min(80rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+}
+.map-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+.map-go {
+  flex: 1 1 18rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.map-go .primary {
+  flex: none;
+  min-height: 2.75rem;
+}
+.map-kinds {
+  display: flex;
+  gap: 0.4rem;
+  overflow-x: auto;
+}
+.map-kinds .place {
+  flex: none;
+  width: auto;
+}
+.map-kind {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.map-kinds .map-kind[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--paper);
+}
+.map-dot {
+  width: 0.8rem;
+  height: 0.8rem;
+  background: var(--dot);
+  border: 1px solid var(--ink);
+}
+.map-frame {
+  position: relative;
+  border: 2px solid var(--ink);
+}
+.city-map {
+  display: block;
+  width: 100%;
+  height: max(15rem, calc(100dvh - 16.5rem));
+  cursor: grab;
+  touch-action: none;
+}
+.city-map:active {
+  cursor: grabbing;
+}
+.map-zoom {
+  position: absolute;
+  right: 0.6rem;
+  bottom: 0.6rem;
+  display: grid;
+  gap: 0.4rem;
+}
+.map-zoom .place {
+  width: 2.75rem;
+  min-height: 2.75rem;
+  justify-content: center;
+  font-size: 1.3rem;
+}
+
+/* Cars for sale */
+.car-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr));
+  gap: 0.75rem;
+}
+.car-card {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto auto;
+  gap: 0.35rem;
+  padding: 0.75rem;
+  border: 1px solid var(--carbon);
+}
+.car-card .portrait {
+  justify-self: center;
+}
+.car-speed {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  align-items: center;
+  font-size: 0.85rem;
+}
+.new-car {
+  justify-items: center;
+  text-align: center;
+}
+
+@media (max-width: 46rem) {
+  .city-map {
+    height: max(14rem, calc(100dvh - 20.5rem));
+  }
+}
+@media (hover: none) and (pointer: coarse) {
+  .key-hint {
+    display: none;
+  }
+}
+
+/* Five years, always in sight. */
+.hud-years {
+  display: grid;
+  grid-column: 1 / -1;
+  gap: 0.15rem;
+  font-size: 0.75rem;
+}
+.hud-years .need-track {
+  height: 0.25rem;
+}
+@media (max-width: 860px) {
+  .hud-years {
+    min-width: 4.5rem;
+  }
+}
+
+.first-day {
+  padding: 0.5rem 0.75rem;
+  background: var(--sheet);
+  border: 2px solid var(--carbon);
+  font-size: 0.9rem;
+}
+.first-day-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.first-day ul {
+  margin: 0.25rem 0;
+  padding: 0;
+  list-style: none;
+}
+.first-day .done {
+  text-decoration: line-through;
+}
+
+/* A tall, wide-enough window: more room for the choices, set two to a row. */
+@media (min-width: 600px) and (max-width: 860px) and (min-height: 700px) {
+  :root {
+    --panel-height: 48dvh;
+  }
+  .panel-body .action-group:not(.two) {
+    grid-template-columns: 1fr 1fr;
+  }
+  .panel-body .action-group h3 {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Wide enough for the goal and the deadline to share one thin line. */
+@media (min-width: 600px) and (max-width: 860px) {
+  .hud-next {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .hud-goal {
+    min-height: 2rem;
+    padding: 0.2rem 0.75rem;
+  }
+  .hud-deadline {
+    padding: 0.2rem 0.75rem;
+  }
+}
+
+.saving ul {
+  margin: 0.4rem 0;
+  padding: 0;
+  list-style: none;
+}
+.saving li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.15rem 0.75rem;
+  margin-top: 0.5rem;
+}
+.saving .need-track {
+  grid-column: 1 / -1;
+}
+.stage-tools .fold[hidden] {
+  display: none;
+}
+
+/* Stores, and the city they stand in. */
+.city-economy {
+  padding: 0.75rem;
+  border: 1px solid var(--carbon);
+  background: var(--canary);
+}
+.city-economy .rows {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin: 0.2rem 0 0.5rem;
+}
+.city-economy .row {
+  display: block;
+  border: 0;
+  padding: 0;
+}
+.city-economy .row dd {
+  text-align: left;
+  font-size: 1.15rem;
+}
+.city-economy small {
+  color: var(--ink);
+}
+.stores .listing > * + * {
+  margin-top: 0.5rem;
+}
+.store-choice {
+  display: grid;
+  grid-template-columns: 4rem repeat(3, 1fr);
+  gap: 0.4rem;
+  align-items: center;
+}
+.store-choice .place {
+  min-height: 2.75rem;
+  text-align: center;
+}
+.store-choice .place[aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: 0.75rem;
+}
+.project {
+  display: grid;
+  gap: 0.35rem;
+  align-content: start;
+}
+.project.running .action {
+  background: var(--canary);
+}
+.fine-cars .car-card {
+  background: var(--ink);
+  color: var(--paper);
+}
+.fine-cars .portrait {
+  background: var(--steel);
+}
+.fine-cars .car-card .action {
+  color: var(--ink);
+}
+.go-on {
+  margin-bottom: 1rem;
+}
+
+/* A pay note covers the whole window, so that a press anywhere closes it and does nothing else. */
+.game .banners.holding {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  align-self: stretch;
+  justify-self: stretch;
+  display: grid;
+  place-content: center;
+  margin: 0;
+  max-width: none;
+  padding: 1rem;
+  background: color-mix(in srgb, var(--ink) 45%, transparent);
+  pointer-events: auto;
+  cursor: pointer;
+}
+.banner-close {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  text-decoration: underline;
+}
+
+/* The police have arrived: the edges flash and the player has a few seconds. */
+.alarm {
+  grid-area: stage;
+  align-self: start;
+  justify-self: center;
+  z-index: 3;
+  margin: 4.25rem 0.6rem 0;
+  padding: 0.6rem 1rem;
+  background: var(--ink);
+  color: var(--paper);
+  border: 2px solid var(--paper);
+  text-align: center;
+}
+.alarm[hidden] {
+  display: none;
+}
+.alarm-count {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  font-weight: 800;
+}
+.alarm-choices button:not(.primary) {
+  background: var(--paper);
+  color: var(--ink);
+}
+.alarm-choices {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+.game.alarmed::after,
+.game.chasing::after {
+  content: '';
+  grid-area: stage;
+  z-index: 1;
+  pointer-events: none;
+  box-shadow: inset 0 0 90px 24px rgb(220 30 50 / 75%);
+  animation: police-lights 0.9s steps(1) infinite;
+}
+@keyframes police-lights {
+  50% {
+    box-shadow: inset 0 0 90px 24px rgb(30 80 230 / 75%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .game.alarmed::after,
+  .game.chasing::after {
+    animation: none;
+  }
+}
+.punch {
+  grid-area: stage;
+  align-self: end;
+  justify-self: end;
+  z-index: 2;
+  margin: 0 0.6rem 4.5rem 0;
+  min-width: 4.5rem;
+  min-height: 4.5rem;
+  border-radius: 50%;
+}
+
+/* The long view: net worth, the next step, and the way up. */
+.worth {
+  margin: 0;
+}
+.worth-chart {
+  display: block;
+  width: 100%;
+  touch-action: pan-y;
+}
+.worth-chart text {
+  font: 12px var(--face);
+  fill: var(--ink);
+}
+.worth-chart .strong {
+  font-weight: 700;
+}
+.worth-chart .grid,
+.worth-chart .cross {
+  stroke: var(--ink);
+  stroke-width: 1;
+  opacity: 0.18;
+}
+.worth-chart .cross {
+  opacity: 0.5;
+}
+.worth-chart polyline {
+  fill: none;
+  stroke: var(--carbon);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.worth-chart .ahead {
+  stroke-dasharray: 5 5;
+}
+.worth-chart .dot {
+  fill: var(--carbon);
+  stroke: var(--sheet);
+  stroke-width: 2;
+}
+.next-move {
+  padding: 0.75rem;
+  border-left: 5px solid var(--carbon);
+  background: var(--canary);
+}
+.next-move h3,
+.next-move p {
+  margin: 0 0 0.35rem;
+}
+.ladder ol {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ladder li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0 0.75rem;
+  padding: 0.4rem 0.6rem;
+  border-left: 5px solid var(--mist);
+}
+.ladder li small {
+  grid-column: 1 / -1;
+}
+.ladder .done {
+  border-color: #2f8f5b;
+}
+.ladder .now {
+  border-color: var(--carbon);
+  background: var(--canary);
+}
+.recap-payoff {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.recap-next {
+  margin: 0;
+  padding: 0.5rem 0.75rem;
+  background: var(--canary);
+}
+/* With the police behind, nothing else matters. */
+.game.chasing .stage-tools > :not(.arm) {
+  display: none;
+}
+.game.chasing .zoom,
+.game.chasing .speeds,
+.game.chasing .toasts {
+  visibility: hidden;
+}
+/* A light sheet on the dark first and last pages. */
+.endings {
+  color: var(--ink);
+}
+@media (max-width: 860px) {
+  /* Beside the round button, not under it. */
+  .game .toasts {
+    right: 6rem;
+  }
+  /* The weapon goes down to the thumb, out from behind the stars. */
+  .game.chasing .stage-tools {
+    align-self: end;
+    justify-content: flex-end;
+    margin-bottom: 9.75rem;
+  }
+}
+.deal {
+  justify-self: start;
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  background: var(--canary);
+  color: var(--ink);
+  text-align: left;
+}
+/* With the list folded away and nothing running, only what is needed to walk around is shown.
+   The wheel, a pinch and the [ and ] keys still zoom. */
+.folded.idle .speeds,
+.folded .zoom {
+  visibility: hidden;
+}
+
+/* ------------------------------------------------------ playing with friends */
+.lobby {
+  display: grid;
+  gap: 1rem;
+}
+.lobby-status:empty {
+  display: none;
+}
+.lobby-status {
+  padding: 0.6rem 0.8rem;
+  background: var(--canary);
+}
+.lobby[hidden],
+.lobby [hidden] {
+  display: none;
+}
+.lobby summary,
+.chat summary {
+  min-height: 2rem;
+  cursor: pointer;
+}
+.lobby-address,
+.chat-form {
+  display: flex;
+  gap: 0.5rem;
+}
+.lobby-address input,
+.chat-form input {
+  flex: 1;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0 0.6rem;
+  border: 2px solid var(--carbon);
+  background: var(--sheet);
+}
+.chat {
+  grid-area: stage;
+  align-self: start;
+  justify-self: start;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: min(21rem, calc(100% - 1rem));
+  max-height: min(27rem, calc(100% - 9.5rem));
+  margin: 4.2rem 0 0 0.6rem;
+  padding: 0.6rem 0.75rem 0.75rem;
+  border: 2px solid var(--ink);
+  background: var(--sheet);
+}
+.chat[hidden],
+.waiting-for[hidden] {
+  display: none;
+}
+/* What the game says stays readable next to what friends say. */
+@media (min-width: 861px) {
+  .game:has(.chat:not([hidden])) .toasts {
+    left: 23rem;
+    width: min(22rem, calc(100% - 24rem));
+  }
+}
+.chat-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.chat-head h2 {
+  overflow-wrap: anywhere;
+  font-size: 1.1rem;
+  line-height: 1.2;
+}
+.chat details {
+  flex: 0 1 auto;
+  max-height: 11rem;
+  overflow-y: auto;
+  border-bottom: 1px solid var(--carbon);
+}
+.chat-people li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.2rem 0;
+}
+.chat-people .portrait {
+  flex: none;
+}
+.chat-people button {
+  min-height: 2rem;
+  font-size: 0.85rem;
+}
+.chat-who {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: 0.85rem;
+  line-height: 1.25;
+}
+.chat-lines {
+  flex: 1 1 6rem;
+  min-height: 5rem;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+  list-style: none;
+}
+.chat-lines li {
+  padding: 0.15rem 0;
+}
+.chat-news {
+  font-style: italic;
+}
+.chat-own strong {
+  color: var(--blue);
+}
+.waiting-for {
+  grid-area: stage;
+  align-self: end;
+  justify-self: center;
+  z-index: 2;
+  max-width: calc(100% - 13rem);
+  margin-bottom: 3.6rem;
+  padding: 0.6rem 1rem;
+  border: 2px solid var(--ink);
+  background: var(--canary);
+  text-align: center;
+}
+
+/* ------------------------------------------- nothing but the city, and what floats on it */
+.game .hud {
+  grid-area: stage;
+  z-index: 1;
+  display: grid;
+  grid-template: 'top' auto 'next' auto '.' 1fr 'needs' auto / minmax(0, 1fr);
+  justify-items: start;
+  background: none;
+  pointer-events: none;
+}
+.hud > * > * {
+  pointer-events: auto;
+}
+/* Readable over any street, by day or night. */
+.game .hud-top,
+.game .hud-next,
+.need-name {
+  text-shadow:
+    -1px -1px 0 var(--ink),
+    1px -1px 0 var(--ink),
+    -1px 1px 0 var(--ink),
+    1px 1px 0 var(--ink),
+    0 0 6px var(--ink);
+}
+.game .hud-top {
+  grid-area: top;
+  justify-content: flex-start;
+  align-items: flex-end;
+  gap: 1rem;
+  padding: 0.6rem 0.9rem 0;
+}
+.game .hud-time {
+  display: grid;
+}
+.game .hud-next {
+  grid-area: next;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  max-width: 19rem;
+  background: none;
+  color: var(--paper);
+}
+.game .hud-goal,
+.game .hud-deadline {
+  min-height: 0;
+  padding: 0.15rem 0.9rem;
+  color: inherit;
+  text-align: left;
+  text-shadow: inherit;
+}
+.game .hud-deadline {
+  font-size: 0.8rem;
+}
+/* Next to the face, each one a circle that empties. */
+.game .hud-needs {
+  grid-area: needs;
+  display: flex;
+  gap: 0.35rem;
+  padding: 0 0 0.35rem 5.4rem;
+}
+.game .need {
+  --level: var(--mint);
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  line-height: 1.1;
+  color: var(--paper);
+}
+.game .need[data-level='low'] {
+  --level: var(--gold);
+}
+.game .need[data-level='danger'] {
+  --level: var(--rose);
+}
+.need-ring {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background:
+    radial-gradient(closest-side, var(--ink) 74%, transparent 76%),
+    conic-gradient(var(--level) var(--full, 0%), var(--steel) 0);
+}
+.need-ring .need-value {
+  font-size: 0.8rem;
+}
+.need-name {
+  font-size: 0.7rem;
+}
+
+.corner {
+  grid-area: stage;
+  align-self: end;
+  justify-self: end;
+  z-index: 2;
+  display: grid;
+  justify-items: end;
+  gap: 0.4rem;
+  max-width: 15rem;
+  margin: 0 0.6rem 3.6rem 0;
+  pointer-events: none;
+}
+.folded.idle .corner {
+  margin-bottom: 0.6rem;
+}
+.corner button {
+  pointer-events: auto;
+  border: 2px solid var(--ink);
+}
+.quick {
+  display: grid;
+  justify-items: end;
+  gap: 0.4rem;
+}
+.quick:empty {
+  display: none;
+}
+.quick-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.5rem;
+  padding: 0.25rem 0.75rem;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  font-size: 0.9rem;
+  line-height: 1.2;
+  text-align: left;
+}
+.quick-option:hover {
+  background: var(--sheet);
+}
+.corner .work {
+  max-width: 100%;
+  min-height: 2.75rem;
+}
+.chasing .corner,
+.alarmed .corner {
+  display: none;
+}
+/* The round button for a thumb is in the corner itself. */
+.game:has(.punch) .corner {
+  margin-bottom: 9.5rem;
+}
+
+@media (min-width: 861px) {
+  /* The clock and the goal have the left of the first line to themselves. */
+  .stage-tools {
+    padding-left: 20rem;
+  }
+  .game .chat {
+    margin-top: 6.6rem;
+    max-height: min(27rem, calc(100% - 12rem));
+  }
+}
+@media (max-width: 860px) {
+  .stage-tools {
+    padding-top: 7rem;
+  }
+  /* Between the search and the player: the corners below are taken. */
+  .game.folded .toasts {
+    top: 10.4rem;
+    bottom: auto;
+  }
+  .folded .banners {
+    margin-top: 11rem;
+  }
+  .game .hud-needs {
+    gap: 0.15rem;
+  }
+  .game .speeds {
+    margin-bottom: 4.4rem;
+  }
+  .game .corner {
+    margin-bottom: 8rem;
+  }
+  .game.folded.idle .corner {
+    margin-bottom: 4.6rem;
+  }
+  .game:has(.punch) .corner,
+  .game.folded.idle:has(.punch) .corner {
+    margin-bottom: 9.5rem;
+  }
+  /* With the list open there is little street left, and the list has all of this. */
+  .game:not(.folded) .hud-next,
+  .game:not(.folded) .quick,
+  .game:not(.folded, .chasing, .alarmed) .punch {
+    display: none;
+  }
+  .game:not(.folded) .stage-tools {
+    padding-top: 3.6rem;
+  }
+  .game:not(.folded) .zoom {
+    align-self: end;
+    margin-bottom: 6.2rem;
+  }
+  .game:not(.folded) .corner {
+    margin-bottom: 6.2rem;
+  }
+  .game .chat {
+    margin-top: 10.4rem;
+    max-height: calc(100% - 16rem);
+  }
+}
+
+/* Somebody is after the player, and this is what there is to answer with. */
+.fight-bar {
+  grid-area: stage;
+  align-self: start;
+  justify-self: center;
+  z-index: 2;
+  display: grid;
+  justify-items: center;
+  gap: 0.4rem;
+  margin: 4.25rem 0.6rem 0;
+  padding: 0.5rem 1rem;
+  background: var(--red);
+  border: 2px solid var(--ink);
+  color: var(--sheet);
+}
+.fight-bar[hidden] {
+  display: none;
+}
+.pockets {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem;
+}
+.pockets .place {
+  width: auto;
+  color: var(--ink);
+}
+.pockets .place[aria-pressed='true'] {
+  background: var(--canary);
+}
+@media (max-width: 860px) {
+  .fight-bar {
+    margin-top: 10.4rem;
+  }
+}
+.world-sizes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.world-sizes label {
+  display: grid;
+  justify-items: center;
+  padding: 0.5rem 0.25rem;
+  border: 2px solid var(--carbon);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.world-sizes label:has(:checked) {
+  background: var(--canary);
+}
+.open-file {
+  display: block;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+}
+.open-file input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.open-file:focus-within {
+  outline: 3px solid var(--carbon);
+}
+@media (max-width: 599px) {
+  .world-sizes {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+/* Messages go below the way out of a fight, which has the weapons on it too. */
+@media (max-width: 860px) {
+  .game.folded:has(.fight-bar:not([hidden])) .toasts {
+    top: 18rem;
+  }
+  .game:has(.fight-bar:not([hidden])) .arm {
+    display: none;
+  }
+}
+
+/* ---------------------------------------------------------------- the banking app */
+.bank {
+  display: grid;
+  gap: 0.75rem;
+}
+.bank-top {
+  display: grid;
+  gap: 0.1rem;
+  padding: 1rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+.bank-top strong {
+  font-family: var(--face-strong);
+  font-size: 2.1rem;
+  line-height: 1.1;
+}
+.bank-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 2px solid var(--ink);
+}
+.bank-tabs button {
+  min-height: 2.75rem;
+  padding: 0 0.25rem;
+  border: 0;
+  background: none;
+  color: inherit;
+}
+.bank-tabs button[aria-pressed='true'] {
+  background: var(--canary);
+  color: var(--ink);
+  font-weight: bold;
+}
+.bank-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 0.4rem 1rem;
+  padding: 0.75rem;
+  background: var(--sheet);
+  border: 1px solid var(--carbon);
+}
+.bank-card > :not(h3, .bank-sum) {
+  grid-column: 1 / -1;
+}
+.bank-card h3,
+.bank-card p {
+  margin: 0;
+}
+.bank-sum {
+  font-size: 1.25rem;
+}
+.bank-move {
+  display: grid;
+  grid-template-columns: 1fr auto minmax(6.5rem, auto);
+  gap: 0.4rem;
+}
+.bank-move input {
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0 0.6rem;
+  border: 2px solid var(--carbon);
+  background: var(--sheet);
+  color: var(--ink);
+  font: inherit;
+}
+.bank-move p {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+.bank-bad,
+.bank-down {
+  color: #a32c2c;
+}
+.bank-good,
+.bank-up {
+  color: #1f6b3f;
+}
+.bank-stock summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.75rem;
+}
+.bank-stock summary strong {
+  flex: 1 1 9rem;
+}
+.bank-own {
+  flex-basis: 100%;
+}
+.bank-stock .bank-move + .bank-move {
+  margin-top: 0.4rem;
+}
+.bank-moves {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.bank-moves li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--carbon);
+}
+.bank-moves small {
+  display: block;
+}
+.web-link {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0.5rem 0;
+}
+.web-link[hidden] {
+  display: none;
+}
+.web-link span {
+  grid-column: 1 / -1;
+}
+.web-link strong {
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+/* With large text on a small screen there are more options than room for them. */
+.face-list {
+  max-height: calc(100dvh - 7rem);
+  overflow-y: auto;
+}
+@media (max-width: 860px) {
+  .game:not(.folded) .face-list {
+    max-height: calc(100dvh - var(--panel-height) - 6.5rem);
+  }
+}
+
+/* ---------------------------------------------------------------- the tutorial */
+.tutorial {
+  position: absolute;
+  top: 4.75rem;
+  left: calc((100% - var(--panel-width)) / 2);
+  z-index: 3;
+  width: min(24rem, calc(100% - var(--panel-width) - 1rem));
+  transform: translateX(-50%);
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.75rem 1rem;
+  background: var(--canary);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+.tutorial p {
+  margin: 0;
+}
+.tutorial.in-window {
+  position: fixed;
+  top: auto;
+  bottom: 1rem;
+  left: 50%;
+  width: min(24rem, calc(100vw - 1rem));
+}
+.tutorial-count {
+  font-size: 0.85rem;
+}
+.tutorial-text {
+  font-size: 1.1rem;
+}
+.tutorial-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+.pointed-at {
+  outline: 4px solid var(--canary);
+  outline-offset: 3px;
+  animation: pointed 1s steps(2) infinite;
+}
+@keyframes pointed {
+  50% {
+    outline-color: var(--ink);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pointed-at {
+    animation: none;
+  }
+}
+@media (max-width: 860px) {
+  .tutorial {
+    top: 10.4rem;
+    left: 50%;
+    width: calc(100% - 1rem);
+  }
+  .game:has(> .tutorial) .toasts {
+    display: none;
+  }
+}
+
+/* ---------------------------------------------------------------- leaving a job or a home */
+.leave {
+  justify-self: end;
+}
+.leave[aria-disabled] {
+  color: var(--steel);
+  text-decoration: none;
+}
+.leave-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.leave-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--mist);
+}
+.leave-list small {
+  display: block;
+  color: var(--steel);
+}
+.leave-list .leave {
+  flex: none;
+}
+.leave-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+/* A key worth knowing right now, quiet enough to look past. */
+.whisper {
+  margin: 0;
+  font-size: 0.7rem;
+  line-height: 1.2;
+  color: var(--paper);
+  opacity: 0.7;
+  text-shadow:
+    0 0 2px var(--ink),
+    0 1px 2px var(--ink);
+  pointer-events: none;
+}
+.stop-hint {
+  grid-area: stage;
+  align-self: end;
+  justify-self: center;
+  z-index: 1;
+  margin-bottom: 0.9rem;
+}
+.chasing .stop-hint {
+  display: none;
+}
+
+/* ---------------------------------------------------------------- who to be, and what with */
+.start-with {
+  display: grid;
+  grid-template-columns: minmax(7rem, 12rem) auto;
+  gap: 0.25rem 1rem;
+  align-items: end;
+  justify-content: start;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.start-with .panel-note {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+.start-with [aria-invalid='true'] {
+  outline: 3px solid var(--pink);
+}

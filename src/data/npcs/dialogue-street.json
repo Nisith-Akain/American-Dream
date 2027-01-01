@@ -1,0 +1,103 @@
+[
+  {
+    "id": "any_money_yes_1",
+    "npc": "any",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Here. Do not thank me, it makes it worse for both of us."
+  },
+  {
+    "id": "any_money_yes_2",
+    "npc": "any",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "It is what I have on me. Get something hot."
+  },
+  {
+    "id": "any_money_yes_3",
+    "npc": "any",
+    "intent": "money_yes",
+    "conditions": [],
+    "text": "Take it. And eat before you do anything else with it."
+  },
+  {
+    "id": "any_money_no_1",
+    "npc": "any",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "I can't. I am counting the same coins you are."
+  },
+  {
+    "id": "any_money_no_2",
+    "npc": "any",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "Not today. Ask me something else."
+  },
+  {
+    "id": "any_money_no_3",
+    "npc": "any",
+    "intent": "money_no",
+    "conditions": [],
+    "text": "No. I would rather say it than look at my shoes."
+  },
+  {
+    "id": "any_caught_you_1",
+    "npc": "any",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "That is my coat. That is my hand on your wrist. Think about the next part."
+  },
+  {
+    "id": "any_caught_you_2",
+    "npc": "any",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "You could have asked. That is the part I will remember."
+  },
+  {
+    "id": "any_caught_you_3",
+    "npc": "any",
+    "intent": "caught_you",
+    "conditions": [],
+    "text": "Put it back. Then go."
+  },
+  {
+    "id": "any_threatened_1",
+    "npc": "any",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "Take it. I know your name, {player}. I want you to think about that tonight."
+  },
+  {
+    "id": "any_threatened_2",
+    "npc": "any",
+    "intent": "threatened",
+    "conditions": [],
+    "text": "All right. All right. It is yours. Just go."
+  },
+  {
+    "id": "any_memory_stole_1",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "I keep my coat on when you are around now. Since {month}."
+  },
+  {
+    "id": "any_memory_stole_2",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{detail}. That is what I was worth to you."
+  },
+  {
+    "id": "any_memory_stole_3",
+    "npc": "any",
+    "intent": "memory",
+    "memory": "stole_from",
+    "conditions": [],
+    "text": "{from} says to watch my pockets with you."
+  }
+]

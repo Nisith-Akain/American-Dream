@@ -1,0 +1,116 @@
+[
+  {
+    "id": "gus_greet_1",
+    "npc": "gus",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Wipe your feet. Rule one."
+  },
+  {
+    "id": "gus_greet_2",
+    "npc": "gus",
+    "intent": "greet",
+    "conditions": [],
+    "text": "You. If this is about the heat, the heat is on. Legally."
+  },
+  {
+    "id": "gus_greet_3",
+    "npc": "gus",
+    "intent": "greet",
+    "conditions": [],
+    "text": "I've got four minutes and a toilet to see about."
+  },
+  {
+    "id": "gus_greet_warm_1",
+    "npc": "gus",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Ah, a person who reads the lease. Come in."
+  },
+  {
+    "id": "gus_greet_warm_2",
+    "npc": "gus",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "{player}. I fixed the hall light. Tell people."
+  },
+  {
+    "id": "gus_greet_cold_1",
+    "npc": "gus",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Office hours are posted. These aren't them."
+  },
+  {
+    "id": "gus_greet_cold_2",
+    "npc": "gus",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Put it in writing."
+  },
+  {
+    "id": "gus_chat_1",
+    "npc": "gus",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Rule fourteen is no wind chimes. There was an incident."
+  },
+  {
+    "id": "gus_chat_2",
+    "npc": "gus",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Two buildings, one toolbox. You'd be surprised how often it's the other building."
+  },
+  {
+    "id": "gus_chat_3",
+    "npc": "gus",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man wants to keep a goose. I don't have a rule for a goose. I do now."
+  },
+  {
+    "id": "gus_chat_4",
+    "npc": "gus",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Insurance went up again. They sent a calendar with it, like that helps."
+  },
+  {
+    "id": "gus_goal_1",
+    "npc": "gus",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Sell up, buy something small near water, and never hear the word 'radiator' again."
+  },
+  {
+    "id": "gus_goal_2",
+    "npc": "gus",
+    "intent": "goal",
+    "conditions": [],
+    "text": "A buyer's coming to look. Nobody flush anything."
+  },
+  {
+    "id": "gus_economy_1",
+    "npc": "gus",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Taxes, roof, boiler. You think I enjoy raising rent? Don't answer."
+  },
+  {
+    "id": "gus_memory_helped_1",
+    "npc": "gus",
+    "intent": "memory",
+    "memory": "helped",
+    "conditions": [],
+    "text": "You held the wrench in {month}. Didn't talk much. Beautiful."
+  },
+  {
+    "id": "gus_memory_good_tenant_1",
+    "npc": "gus",
+    "intent": "memory",
+    "memory": "good_tenant",
+    "conditions": [],
+    "text": "Inspection in {month}. Behind the door was clean. I still can't get over it."
+  }
+]

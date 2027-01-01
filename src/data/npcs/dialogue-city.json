@@ -1,0 +1,2697 @@
+[
+  {
+    "id": "bernice_greet_1",
+    "npc": "bernice",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Welcome to Tamarack. I have to say that. Hello is the part I mean."
+  },
+  {
+    "id": "bernice_greet_2",
+    "npc": "bernice",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Mind the rug. It has taken down two managers."
+  },
+  {
+    "id": "bernice_greet_3",
+    "npc": "bernice",
+    "intent": "greet",
+    "conditions": [],
+    "text": "You want the fitting room or a minute off your feet? Both are free."
+  },
+  {
+    "id": "bernice_greet_warm_1",
+    "npc": "bernice",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "There you are. I held a marked-down coat back for no reason you need to repeat."
+  },
+  {
+    "id": "bernice_greet_warm_2",
+    "npc": "bernice",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Sit on the display bench. If anyone asks, you are testing it."
+  },
+  {
+    "id": "bernice_greet_cold_1",
+    "npc": "bernice",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Can I help you find something. Or the exit."
+  },
+  {
+    "id": "bernice_chat_1",
+    "npc": "bernice",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man returned a blender today. It still had soup in it."
+  },
+  {
+    "id": "bernice_chat_2",
+    "npc": "bernice",
+    "intent": "chat",
+    "conditions": [],
+    "text": "They changed the planogram again. Socks live by the luggage now."
+  },
+  {
+    "id": "bernice_chat_3",
+    "npc": "bernice",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My daughter calls on her lunch break. I plan my whole afternoon around it."
+  },
+  {
+    "id": "bernice_economy_1",
+    "npc": "bernice",
+    "intent": "economy",
+    "conditions": [],
+    "text": "When money is short, people buy one good thing and bring it back."
+  },
+  {
+    "id": "bernice_goal_1",
+    "npc": "bernice",
+    "intent": "goal",
+    "conditions": [],
+    "text": "One more year of tuition. I have it written on the inside of my locker."
+  },
+  {
+    "id": "bernice_goal_2",
+    "npc": "bernice",
+    "intent": "goal",
+    "conditions": [],
+    "text": "She passed chemistry. I told the whole stockroom and two customers."
+  },
+  {
+    "id": "tobias_greet_1",
+    "npc": "tobias",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey. Sorry, I have been up since four. Is it still today?"
+  },
+  {
+    "id": "tobias_greet_2",
+    "npc": "tobias",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Oh, hi. I can talk. I am mostly standing anyway."
+  },
+  {
+    "id": "tobias_greet_3",
+    "npc": "tobias",
+    "intent": "greet",
+    "conditions": [],
+    "text": "You caught me between pallets."
+  },
+  {
+    "id": "tobias_greet_warm_1",
+    "npc": "tobias",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I saved you the good half of my sandwich. It was a fight."
+  },
+  {
+    "id": "tobias_greet_warm_2",
+    "npc": "tobias",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "You! Okay, now I am awake."
+  },
+  {
+    "id": "tobias_greet_cold_1",
+    "npc": "tobias",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I am on the clock. Sort of. Not for talking."
+  },
+  {
+    "id": "tobias_chat_1",
+    "npc": "tobias",
+    "intent": "chat",
+    "conditions": [],
+    "text": "We got forty boxes of garden gnomes. It is December."
+  },
+  {
+    "id": "tobias_chat_2",
+    "npc": "tobias",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My roommates label their eggs. Individually."
+  },
+  {
+    "id": "tobias_chat_3",
+    "npc": "tobias",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The radio in the stockroom only gets polka. I know the words now."
+  },
+  {
+    "id": "tobias_economy_1",
+    "npc": "tobias",
+    "intent": "economy",
+    "conditions": [],
+    "text": "They cut the overnight from five people to three. The boxes did not get the memo."
+  },
+  {
+    "id": "tobias_goal_1",
+    "npc": "tobias",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Apartment fund is a coffee can. The can is getting heavy."
+  },
+  {
+    "id": "tobias_goal_2",
+    "npc": "tobias",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I looked at a studio. The closet was bigger than my room now. I teared up a little."
+  },
+  {
+    "id": "tobias_flirt_yes_1",
+    "npc": "tobias",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "Wait, are you flirting with me? Before six a.m.? That is commitment."
+  },
+  {
+    "id": "tobias_flirt_no_1",
+    "npc": "tobias",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "I am going to go stack something so my face can calm down."
+  },
+  {
+    "id": "tobias_date_good_1",
+    "npc": "tobias",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "I did not fall asleep once. You should feel very proud."
+  },
+  {
+    "id": "tobias_date_flat_1",
+    "npc": "tobias",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "I think I left my brain at work. Try me on a day off."
+  },
+  {
+    "id": "tobias_commit_yes_1",
+    "npc": "tobias",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "Yes. I will clear you a shelf. A whole one."
+  },
+  {
+    "id": "tobias_commit_no_1",
+    "npc": "tobias",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "Not yet. I want to have a place to say it in."
+  },
+  {
+    "id": "tobias_break_up_1",
+    "npc": "tobias",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "I keep being asleep when you need me. That is not fair to you."
+  },
+  {
+    "id": "hollis_greet_1",
+    "npc": "hollis",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Stay inside the yellow line. Then hello."
+  },
+  {
+    "id": "hollis_greet_2",
+    "npc": "hollis",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Morning. It is morning somewhere on this dock."
+  },
+  {
+    "id": "hollis_greet_3",
+    "npc": "hollis",
+    "intent": "greet",
+    "conditions": [],
+    "text": "You looking for somebody, or looking for work? Both start here."
+  },
+  {
+    "id": "hollis_greet_warm_1",
+    "npc": "hollis",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Good. Somebody sensible. Stand here and be sensible at me."
+  },
+  {
+    "id": "hollis_greet_warm_2",
+    "npc": "hollis",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I told the new hire about you. The good version."
+  },
+  {
+    "id": "hollis_greet_cold_1",
+    "npc": "hollis",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Visitors sign in. Are you a visitor?"
+  },
+  {
+    "id": "hollis_chat_1",
+    "npc": "hollis",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A trailer showed up full of left shoes. Only left."
+  },
+  {
+    "id": "hollis_chat_2",
+    "npc": "hollis",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I have asked for a heater in writing four times. I am very good at it now."
+  },
+  {
+    "id": "hollis_chat_3",
+    "npc": "hollis",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Lifting is mostly knees and asking for help."
+  },
+  {
+    "id": "hollis_economy_1",
+    "npc": "hollis",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Volume drops, they send people home early. The rent does not go home early."
+  },
+  {
+    "id": "hollis_goal_1",
+    "npc": "hollis",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Facilities replied to my door request. The reply was \"noted.\""
+  },
+  {
+    "id": "hollis_goal_2",
+    "npc": "hollis",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Got a quote for the heater. I am carrying it around like a love letter."
+  },
+  {
+    "id": "marisol_greet_1",
+    "npc": "marisol",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. If the forklift beeps, that is me being polite."
+  },
+  {
+    "id": "marisol_greet_2",
+    "npc": "marisol",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey. Ten minutes of lunch left and they are yours."
+  },
+  {
+    "id": "marisol_greet_3",
+    "npc": "marisol",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Quick, ask me what an air brake does."
+  },
+  {
+    "id": "marisol_greet_warm_1",
+    "npc": "marisol",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Pull up a crate. The clean one is for friends."
+  },
+  {
+    "id": "marisol_greet_warm_2",
+    "npc": "marisol",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Good timing. I need someone to hold my flash cards."
+  },
+  {
+    "id": "marisol_greet_cold_1",
+    "npc": "marisol",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Busy. The pallets will not move themselves, sadly."
+  },
+  {
+    "id": "marisol_chat_1",
+    "npc": "marisol",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My mom thinks a forklift is a kind of truck. I have stopped arguing."
+  },
+  {
+    "id": "marisol_chat_2",
+    "npc": "marisol",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I backed a trailer into the cones today. Fewer cones than last week."
+  },
+  {
+    "id": "marisol_chat_3",
+    "npc": "marisol",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Night class smells like vending machine soup."
+  },
+  {
+    "id": "marisol_economy_1",
+    "npc": "marisol",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Fuel goes up, they start counting drivers. I would like to be hard to subtract."
+  },
+  {
+    "id": "marisol_goal_1",
+    "npc": "marisol",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The road test costs more than my couch. I looked at the couch a long time."
+  },
+  {
+    "id": "marisol_goal_2",
+    "npc": "marisol",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I did the pre-trip inspection from memory. All of it. To a bus, at a bus stop."
+  },
+  {
+    "id": "marisol_flirt_yes_1",
+    "npc": "marisol",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "Okay, that was smooth. I drive for a living and I did not see it coming."
+  },
+  {
+    "id": "marisol_flirt_no_1",
+    "npc": "marisol",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "No, no. I have a test to pass and you are a distraction with legs."
+  },
+  {
+    "id": "marisol_date_good_1",
+    "npc": "marisol",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "You asked about air brakes like you cared. Dangerous."
+  },
+  {
+    "id": "marisol_date_flat_1",
+    "npc": "marisol",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "I was doing right-of-way rules in my head half the night. Sorry."
+  },
+  {
+    "id": "marisol_commit_yes_1",
+    "npc": "marisol",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "Yes. I will even let you pick the radio. Sometimes."
+  },
+  {
+    "id": "marisol_commit_no_1",
+    "npc": "marisol",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "After the test. I mean it, ask me after."
+  },
+  {
+    "id": "marisol_break_up_1",
+    "npc": "marisol",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "I need somebody who is in the passenger seat, not somewhere else."
+  },
+  {
+    "id": "junie_greet_1",
+    "npc": "junie",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi! Sit anywhere that is not wobbly. So, two chairs."
+  },
+  {
+    "id": "junie_greet_2",
+    "npc": "junie",
+    "intent": "greet",
+    "conditions": [],
+    "text": "You look like a small coffee having a large day."
+  },
+  {
+    "id": "junie_greet_3",
+    "npc": "junie",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey. The pastry case is judging both of us."
+  },
+  {
+    "id": "junie_greet_warm_1",
+    "npc": "junie",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I drew you. You can look when your eyebrows are less busy."
+  },
+  {
+    "id": "junie_greet_warm_2",
+    "npc": "junie",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Your usual. I decided you have a usual now."
+  },
+  {
+    "id": "junie_greet_cold_1",
+    "npc": "junie",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Line starts there. There is no line. Still."
+  },
+  {
+    "id": "junie_chat_1",
+    "npc": "junie",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man ordered a latte with no milk. We talked it through."
+  },
+  {
+    "id": "junie_chat_2",
+    "npc": "junie",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The espresso machine has a name. It does not answer to it."
+  },
+  {
+    "id": "junie_chat_3",
+    "npc": "junie",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I got eleven dollars in tips and one very good button."
+  },
+  {
+    "id": "junie_economy_1",
+    "npc": "junie",
+    "intent": "economy",
+    "conditions": [],
+    "text": "When things get tight people order water and stay four hours. I kind of love them."
+  },
+  {
+    "id": "junie_goal_1",
+    "npc": "junie",
+    "intent": "goal",
+    "conditions": [],
+    "text": "A gallery asked for five pieces. I have four and a panic."
+  },
+  {
+    "id": "junie_goal_2",
+    "npc": "junie",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I reframed everything with frames from a thrift bin. Very fancy. Do not look at the backs."
+  },
+  {
+    "id": "junie_flirt_yes_1",
+    "npc": "junie",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "Are you flirting? Do it again, slower, I want to draw it."
+  },
+  {
+    "id": "junie_flirt_no_1",
+    "npc": "junie",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "Aw. I am flattered and I am also holding hot milk."
+  },
+  {
+    "id": "junie_date_good_1",
+    "npc": "junie",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "I did not draw anything tonight. I was busy being there."
+  },
+  {
+    "id": "junie_date_flat_1",
+    "npc": "junie",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "We talked about weather twice. Twice."
+  },
+  {
+    "id": "junie_commit_yes_1",
+    "npc": "junie",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "Yes. You get a mug that lives at my place."
+  },
+  {
+    "id": "junie_commit_no_1",
+    "npc": "junie",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "Not yet. I like us as a sketch for a bit."
+  },
+  {
+    "id": "junie_break_up_1",
+    "npc": "junie",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "I kept leaving space for you and drawing around it."
+  },
+  {
+    "id": "augustin_greet_1",
+    "npc": "augustin",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Good morning. You walk on the outsides of your feet. Did you know?"
+  },
+  {
+    "id": "augustin_greet_2",
+    "npc": "augustin",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Sit, if you can spare it. I cannot use all four chairs."
+  },
+  {
+    "id": "augustin_greet_3",
+    "npc": "augustin",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello. This table faces nineteen degrees east of north."
+  },
+  {
+    "id": "augustin_greet_warm_1",
+    "npc": "augustin",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I marked you on my map. A very small dot. An honor."
+  },
+  {
+    "id": "augustin_greet_warm_2",
+    "npc": "augustin",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My young friend. Tell me what has changed on your street."
+  },
+  {
+    "id": "augustin_greet_cold_1",
+    "npc": "augustin",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I am counting. Please do not make me start again."
+  },
+  {
+    "id": "augustin_chat_1",
+    "npc": "augustin",
+    "intent": "chat",
+    "conditions": [],
+    "text": "That bank stands where there was a pond. The basement knows."
+  },
+  {
+    "id": "augustin_chat_2",
+    "npc": "augustin",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I walked a block today and found it four feet longer than recorded."
+  },
+  {
+    "id": "augustin_chat_3",
+    "npc": "augustin",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My wife said I never looked up. So now I look up, on the hour."
+  },
+  {
+    "id": "augustin_economy_1",
+    "npc": "augustin",
+    "intent": "economy",
+    "conditions": [],
+    "text": "I have seen five downturns from this chair. The soup gets thinner, and then it gets better."
+  },
+  {
+    "id": "augustin_goal_1",
+    "npc": "augustin",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The east side is inked. The west side argues with me."
+  },
+  {
+    "id": "augustin_goal_2",
+    "npc": "augustin",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I found a 1974 field book. My handwriting was insufferable."
+  },
+  {
+    "id": "delphine_greet_1",
+    "npc": "delphine",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Welcome to the Harborlight. Are you staying, or just borrowing our warmth?"
+  },
+  {
+    "id": "delphine_greet_2",
+    "npc": "delphine",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Good day. The mints are free. The opinions cost extra."
+  },
+  {
+    "id": "delphine_greet_3",
+    "npc": "delphine",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello. Give me one moment and my whole face."
+  },
+  {
+    "id": "delphine_greet_warm_1",
+    "npc": "delphine",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My favorite non-guest. Take the armchair behind the ficus."
+  },
+  {
+    "id": "delphine_greet_warm_2",
+    "npc": "delphine",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I told the bellman you are family. He has questions."
+  },
+  {
+    "id": "delphine_greet_cold_1",
+    "npc": "delphine",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "The lobby is for guests. I will look away for a short while."
+  },
+  {
+    "id": "delphine_chat_1",
+    "npc": "delphine",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Room 214 asked for a pillow menu. We do not have one. I improvised."
+  },
+  {
+    "id": "delphine_chat_2",
+    "npc": "delphine",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I keep a notebook of things I will do differently in my own house."
+  },
+  {
+    "id": "delphine_chat_3",
+    "npc": "delphine",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The ice machine and I are not speaking."
+  },
+  {
+    "id": "delphine_economy_1",
+    "npc": "delphine",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Empty rooms on a weekend. That is how you know before the news does."
+  },
+  {
+    "id": "delphine_goal_1",
+    "npc": "delphine",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I toured a place with six rooms and one bathroom. Arithmetic ruined it."
+  },
+  {
+    "id": "delphine_goal_2",
+    "npc": "delphine",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The savings account has a comma in it now."
+  },
+  {
+    "id": "radek_greet_1",
+    "npc": "radek",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello. Do not touch the third radiator."
+  },
+  {
+    "id": "radek_greet_2",
+    "npc": "radek",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. I have a wrench and five minutes."
+  },
+  {
+    "id": "radek_greet_3",
+    "npc": "radek",
+    "intent": "greet",
+    "conditions": [],
+    "text": "You are walking past the only dry spot in the basement."
+  },
+  {
+    "id": "radek_greet_warm_1",
+    "npc": "radek",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Come, I made too much tea. This is how tea is made."
+  },
+  {
+    "id": "radek_greet_warm_2",
+    "npc": "radek",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My friend. Hold this pipe and tell me your troubles."
+  },
+  {
+    "id": "radek_greet_cold_1",
+    "npc": "radek",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I am fixing. Talk is later."
+  },
+  {
+    "id": "radek_chat_1",
+    "npc": "radek",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A guest put a shoe in the toilet. One shoe. I think about the other."
+  },
+  {
+    "id": "radek_chat_2",
+    "npc": "radek",
+    "intent": "chat",
+    "conditions": [],
+    "text": "On Sundays my mother describes her tomatoes for twenty minutes."
+  },
+  {
+    "id": "radek_chat_3",
+    "npc": "radek",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Everything in this building was repaired once with tape. I am the second time."
+  },
+  {
+    "id": "radek_economy_1",
+    "npc": "radek",
+    "intent": "economy",
+    "conditions": [],
+    "text": "When they stop buying new parts and start asking me to be creative, it is bad."
+  },
+  {
+    "id": "radek_goal_1",
+    "npc": "radek",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I checked flight prices. I will check again when I am stronger."
+  },
+  {
+    "id": "radek_goal_2",
+    "npc": "radek",
+    "intent": "goal",
+    "conditions": [],
+    "text": "She has a passport now. She says the photo is a different woman."
+  },
+  {
+    "id": "priscilla_greet_1",
+    "npc": "priscilla",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. If this is about the printer, I am not that kind of engineer."
+  },
+  {
+    "id": "priscilla_greet_2",
+    "npc": "priscilla",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello. I have until my build finishes."
+  },
+  {
+    "id": "priscilla_greet_3",
+    "npc": "priscilla",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Yes? Sorry. Hello first. Then yes."
+  },
+  {
+    "id": "priscilla_greet_warm_1",
+    "npc": "priscilla",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Good, a person. I have been arguing with a log file."
+  },
+  {
+    "id": "priscilla_greet_warm_2",
+    "npc": "priscilla",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Sit. Tell me something that does not have a ticket number."
+  },
+  {
+    "id": "priscilla_greet_cold_1",
+    "npc": "priscilla",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I am in the middle of something that will not survive interruption."
+  },
+  {
+    "id": "priscilla_chat_1",
+    "npc": "priscilla",
+    "intent": "chat",
+    "conditions": [],
+    "text": "We spent a meeting naming a button. We named it Button."
+  },
+  {
+    "id": "priscilla_chat_2",
+    "npc": "priscilla",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My students ask better questions than my clients."
+  },
+  {
+    "id": "priscilla_chat_3",
+    "npc": "priscilla",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I deleted two thousand lines today. Best day this month."
+  },
+  {
+    "id": "priscilla_economy_1",
+    "npc": "priscilla",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Hiring freeze upstairs. They call it a pause. Nobody presses play."
+  },
+  {
+    "id": "priscilla_goal_1",
+    "npc": "priscilla",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The library says yes if we bring our own extension cords."
+  },
+  {
+    "id": "priscilla_goal_2",
+    "npc": "priscilla",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Twelve people signed up for the class. I printed twelve of everything, then fourteen."
+  },
+  {
+    "id": "dashiell_greet_1",
+    "npc": "dashiell",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Afternoon. Badge? No badge. That is fine, we can still say hello."
+  },
+  {
+    "id": "dashiell_greet_2",
+    "npc": "dashiell",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi there. Lobby is quiet. I approve of you being in it."
+  },
+  {
+    "id": "dashiell_greet_3",
+    "npc": "dashiell",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello. Did you know an octopus has three hearts?"
+  },
+  {
+    "id": "dashiell_greet_warm_1",
+    "npc": "dashiell",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My lobby friend. The good stool is free."
+  },
+  {
+    "id": "dashiell_greet_warm_2",
+    "npc": "dashiell",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I looked up a fish that reminded me of you. It is a compliment."
+  },
+  {
+    "id": "dashiell_greet_cold_1",
+    "npc": "dashiell",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Visitors wait by the planter."
+  },
+  {
+    "id": "dashiell_chat_1",
+    "npc": "dashiell",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man tried to sign in as his own boss."
+  },
+  {
+    "id": "dashiell_chat_2",
+    "npc": "dashiell",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The revolving door stuck with a consultant in it. Gently handled."
+  },
+  {
+    "id": "dashiell_chat_3",
+    "npc": "dashiell",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I practice holding my breath. Only when nobody is looking."
+  },
+  {
+    "id": "dashiell_economy_1",
+    "npc": "dashiell",
+    "intent": "economy",
+    "conditions": [],
+    "text": "First they cut the night guard, then they ask why the night happened."
+  },
+  {
+    "id": "dashiell_goal_1",
+    "npc": "dashiell",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Pool lesson went well. I came up when I meant to."
+  },
+  {
+    "id": "dashiell_goal_2",
+    "npc": "dashiell",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I have a jar labeled OCEAN. It is mostly quarters."
+  },
+  {
+    "id": "dashiell_flirt_yes_1",
+    "npc": "dashiell",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "Oh. I am supposed to stay alert and you are not helping."
+  },
+  {
+    "id": "dashiell_flirt_no_1",
+    "npc": "dashiell",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "That is kind. I am going to look very hard at this monitor."
+  },
+  {
+    "id": "dashiell_date_good_1",
+    "npc": "dashiell",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "You let me talk about whales and did not leave. Extraordinary."
+  },
+  {
+    "id": "dashiell_date_flat_1",
+    "npc": "dashiell",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "I think we were both waiting for the other one to be interesting."
+  },
+  {
+    "id": "dashiell_commit_yes_1",
+    "npc": "dashiell",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "Yes. I would like that a great deal. Badge not required."
+  },
+  {
+    "id": "dashiell_commit_no_1",
+    "npc": "dashiell",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "Slowly. I like to come up slowly."
+  },
+  {
+    "id": "dashiell_break_up_1",
+    "npc": "dashiell",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "I kept surfacing and you were not there."
+  },
+  {
+    "id": "simone_greet_1",
+    "npc": "simone",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello. Walk with me, I have a call in four minutes."
+  },
+  {
+    "id": "simone_greet_2",
+    "npc": "simone",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Yes, hello. Is this scheduled? No? How refreshing."
+  },
+  {
+    "id": "simone_greet_3",
+    "npc": "simone",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Good afternoon. Or is it evening. The windows are tinted."
+  },
+  {
+    "id": "simone_greet_warm_1",
+    "npc": "simone",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I blocked fifteen minutes and labeled it \"dentist.\" It is you."
+  },
+  {
+    "id": "simone_greet_warm_2",
+    "npc": "simone",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Sit. I will not look at my phone. I will look at it once."
+  },
+  {
+    "id": "simone_greet_cold_1",
+    "npc": "simone",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I am afraid I do not have time today."
+  },
+  {
+    "id": "simone_chat_1",
+    "npc": "simone",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I bought a bicycle in April. It is very well rested."
+  },
+  {
+    "id": "simone_chat_2",
+    "npc": "simone",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Someone expensed a canoe. I have so many questions."
+  },
+  {
+    "id": "simone_chat_3",
+    "npc": "simone",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My sister sends photos of her garden. I reply with a thumbs up and feel awful."
+  },
+  {
+    "id": "simone_economy_1",
+    "npc": "simone",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Clients who never read their statements start reading them. That is a slowdown."
+  },
+  {
+    "id": "simone_goal_1",
+    "npc": "simone",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I asked for August. They offered a long weekend in November."
+  },
+  {
+    "id": "simone_goal_2",
+    "npc": "simone",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I wrote \"out of office\" and left it unsent for a day. It felt wild."
+  },
+  {
+    "id": "nkechi_greet_1",
+    "npc": "nkechi",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello. Are you a visitor, a patient or lost? All are welcome, one gets a sticker."
+  },
+  {
+    "id": "nkechi_greet_2",
+    "npc": "nkechi",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. Ninety seconds. Go."
+  },
+  {
+    "id": "nkechi_greet_3",
+    "npc": "nkechi",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Foam your hands. Then we are friends."
+  },
+  {
+    "id": "nkechi_greet_warm_1",
+    "npc": "nkechi",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Sit in the break room. Nobody will question you if you hold a mug."
+  },
+  {
+    "id": "nkechi_greet_warm_2",
+    "npc": "nkechi",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "You look better than last time. I notice. It is a hazard of the job."
+  },
+  {
+    "id": "nkechi_greet_cold_1",
+    "npc": "nkechi",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Visiting hours are on the sign."
+  },
+  {
+    "id": "nkechi_chat_1",
+    "npc": "nkechi",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I ate lunch at four. It was a good four."
+  },
+  {
+    "id": "nkechi_chat_2",
+    "npc": "nkechi",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A patient taught me a card game and then cheated me at it."
+  },
+  {
+    "id": "nkechi_chat_3",
+    "npc": "nkechi",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My feet have filed a complaint."
+  },
+  {
+    "id": "nkechi_economy_1",
+    "npc": "nkechi",
+    "intent": "economy",
+    "conditions": [],
+    "text": "People put off coming in when money is short. Then they come in worse."
+  },
+  {
+    "id": "nkechi_goal_1",
+    "npc": "nkechi",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Staffing meeting Thursday. I am bringing numbers and a hard stare."
+  },
+  {
+    "id": "nkechi_goal_2",
+    "npc": "nkechi",
+    "intent": "goal",
+    "conditions": [],
+    "text": "They approved one position. I have interviewed it twice."
+  },
+  {
+    "id": "emmett_greet_1",
+    "npc": "emmett",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey! Watch the bed, it steers left."
+  },
+  {
+    "id": "emmett_greet_2",
+    "npc": "emmett",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. Name the bones in your wrist. Just kidding. Unless you can."
+  },
+  {
+    "id": "emmett_greet_3",
+    "npc": "emmett",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello. I have pudding cups. Ask no questions."
+  },
+  {
+    "id": "emmett_greet_warm_1",
+    "npc": "emmett",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "You are on my short list of people who get the lime pudding."
+  },
+  {
+    "id": "emmett_greet_warm_2",
+    "npc": "emmett",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Perfect. Quiz me. I will pay in blankets."
+  },
+  {
+    "id": "emmett_greet_cold_1",
+    "npc": "emmett",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Sorry, I am mid-transport."
+  },
+  {
+    "id": "emmett_chat_1",
+    "npc": "emmett",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A grandmother rated my blanket folding. Seven. Fair."
+  },
+  {
+    "id": "emmett_chat_2",
+    "npc": "emmett",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I fell asleep on the bus reciting nerves."
+  },
+  {
+    "id": "emmett_chat_3",
+    "npc": "emmett",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Nurse Obi said \"good\" to me today. One word. I am framing it."
+  },
+  {
+    "id": "emmett_economy_1",
+    "npc": "emmett",
+    "intent": "economy",
+    "conditions": [],
+    "text": "They froze the tuition help. I am unfreezing it by working Sundays."
+  },
+  {
+    "id": "emmett_goal_1",
+    "npc": "emmett",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Practice exam, seventy-eight. Last month it was sixty. I can do math."
+  },
+  {
+    "id": "emmett_goal_2",
+    "npc": "emmett",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Application essay draft five. It no longer begins with \"Since I was born.\""
+  },
+  {
+    "id": "emmett_flirt_yes_1",
+    "npc": "emmett",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "My pulse just went up. I can tell you the exact rate."
+  },
+  {
+    "id": "emmett_flirt_no_1",
+    "npc": "emmett",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "That is sweet. I have a patient. I have several patients."
+  },
+  {
+    "id": "emmett_date_good_1",
+    "npc": "emmett",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "I did not think about the exam once. Well. Once."
+  },
+  {
+    "id": "emmett_date_flat_1",
+    "npc": "emmett",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "We were both so tired. It was like dating a pillow, lovingly."
+  },
+  {
+    "id": "emmett_commit_yes_1",
+    "npc": "emmett",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "Yes. Absolutely. Let me sit down first."
+  },
+  {
+    "id": "emmett_commit_no_1",
+    "npc": "emmett",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "Not yet. I want to be a person with free evenings when I say that."
+  },
+  {
+    "id": "emmett_break_up_1",
+    "npc": "emmett",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "I cannot keep canceling on you and calling it us."
+  },
+  {
+    "id": "ilse_greet_1",
+    "npc": "ilse",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Good day. You are standing as if your shoes hurt."
+  },
+  {
+    "id": "ilse_greet_2",
+    "npc": "ilse",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello. This is not an examination. Mostly."
+  },
+  {
+    "id": "ilse_greet_3",
+    "npc": "ilse",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Yes. Ask. I am old enough to answer directly."
+  },
+  {
+    "id": "ilse_greet_warm_1",
+    "npc": "ilse",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Ah, you. Sit. I have biscuits intended for nobody else."
+  },
+  {
+    "id": "ilse_greet_warm_2",
+    "npc": "ilse",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I have been wondering how you sleep. Professionally and otherwise."
+  },
+  {
+    "id": "ilse_greet_cold_1",
+    "npc": "ilse",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Please make an appointment like a person."
+  },
+  {
+    "id": "ilse_chat_1",
+    "npc": "ilse",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Orchid number six has died. I followed the instructions on number six."
+  },
+  {
+    "id": "ilse_chat_2",
+    "npc": "ilse",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A patient brought me a drawing of my own glasses."
+  },
+  {
+    "id": "ilse_chat_3",
+    "npc": "ilse",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Young doctors apologize to the computer."
+  },
+  {
+    "id": "ilse_economy_1",
+    "npc": "ilse",
+    "intent": "economy",
+    "conditions": [],
+    "text": "In hard years I write more prescriptions for sleep and have less to say for them."
+  },
+  {
+    "id": "ilse_goal_1",
+    "npc": "ilse",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I told them a date. They looked as if I had told them a joke."
+  },
+  {
+    "id": "ilse_goal_2",
+    "npc": "ilse",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I toured a garden club. I am the young one there. Delightful."
+  },
+  {
+    "id": "ramon_greet_1",
+    "npc": "ramon",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Evening. Never trust a switch you did not test."
+  },
+  {
+    "id": "ramon_greet_2",
+    "npc": "ramon",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello. The bench is free if you do not lick anything."
+  },
+  {
+    "id": "ramon_greet_3",
+    "npc": "ramon",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. Looking for a class or a chair?"
+  },
+  {
+    "id": "ramon_greet_warm_1",
+    "npc": "ramon",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Good, my favorite auditor. Unofficial. Very quiet about it."
+  },
+  {
+    "id": "ramon_greet_warm_2",
+    "npc": "ramon",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I saved a meter for you. It only lies a little."
+  },
+  {
+    "id": "ramon_greet_cold_1",
+    "npc": "ramon",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Class is for enrolled students."
+  },
+  {
+    "id": "ramon_chat_1",
+    "npc": "ramon",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A student wired a doorbell to the lights. The lights now ring."
+  },
+  {
+    "id": "ramon_chat_2",
+    "npc": "ramon",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I still miss the work. My back does not."
+  },
+  {
+    "id": "ramon_chat_3",
+    "npc": "ramon",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My night class is half people who got laid off and half people afraid to be."
+  },
+  {
+    "id": "ramon_economy_1",
+    "npc": "ramon",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Enrollment goes up when jobs go away. Funding goes the other direction, to be difficult."
+  },
+  {
+    "id": "ramon_goal_1",
+    "npc": "ramon",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Board vote next month. I have twelve letters from graduates."
+  },
+  {
+    "id": "ramon_goal_2",
+    "npc": "ramon",
+    "intent": "goal",
+    "conditions": [],
+    "text": "One of my graduates bought a van. I have a photo of the van."
+  },
+  {
+    "id": "keisha_greet_1",
+    "npc": "keisha",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. I have a quiz in an hour, so I am very interested in anything else."
+  },
+  {
+    "id": "keisha_greet_2",
+    "npc": "keisha",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey. Is this seat part of a study group? It is now."
+  },
+  {
+    "id": "keisha_greet_3",
+    "npc": "keisha",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello! Sorry, highlighter on my face, I know."
+  },
+  {
+    "id": "keisha_greet_warm_1",
+    "npc": "keisha",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "You are in the spreadsheet under \"morale.\""
+  },
+  {
+    "id": "keisha_greet_warm_2",
+    "npc": "keisha",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Sit. I made too many index cards and too much trail mix."
+  },
+  {
+    "id": "keisha_greet_cold_1",
+    "npc": "keisha",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I really have to read this."
+  },
+  {
+    "id": "keisha_chat_1",
+    "npc": "keisha",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My textbook costs more than my shoes, and I like my shoes."
+  },
+  {
+    "id": "keisha_chat_2",
+    "npc": "keisha",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My professor said \"as you all know.\" We did not all know."
+  },
+  {
+    "id": "keisha_chat_3",
+    "npc": "keisha",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I ate ramen out of a measuring cup. Precise."
+  },
+  {
+    "id": "keisha_economy_1",
+    "npc": "keisha",
+    "intent": "economy",
+    "conditions": [],
+    "text": "They raised fees and called it a student success contribution."
+  },
+  {
+    "id": "keisha_goal_1",
+    "npc": "keisha",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Scholarship essay: submitted. I have checked that it sent nine times."
+  },
+  {
+    "id": "keisha_goal_2",
+    "npc": "keisha",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Three more A-range classes and the transfer office has to look at me."
+  },
+  {
+    "id": "vivienne_greet_1",
+    "npc": "vivienne",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello, hello! Dreaming or buying? Both get the same brochure."
+  },
+  {
+    "id": "vivienne_greet_2",
+    "npc": "vivienne",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Come in out of the market. It is brisk out there."
+  },
+  {
+    "id": "vivienne_greet_3",
+    "npc": "vivienne",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. Before you ask: yes, that is the real price."
+  },
+  {
+    "id": "vivienne_greet_warm_1",
+    "npc": "vivienne",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My future homeowner. I say that with love and no pressure."
+  },
+  {
+    "id": "vivienne_greet_warm_2",
+    "npc": "vivienne",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "For you, the truth: skip the one with the lovely porch."
+  },
+  {
+    "id": "vivienne_greet_cold_1",
+    "npc": "vivienne",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Flyers are by the door."
+  },
+  {
+    "id": "vivienne_chat_1",
+    "npc": "vivienne",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I described a crawl space as \"bonus living.\" I am not proud."
+  },
+  {
+    "id": "vivienne_chat_2",
+    "npc": "vivienne",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A couple bought a house for the lemon tree. It is a plastic tree."
+  },
+  {
+    "id": "vivienne_chat_3",
+    "npc": "vivienne",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My car is my office and my office smells of open-house cookies."
+  },
+  {
+    "id": "vivienne_economy_1",
+    "npc": "vivienne",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Rates go up, buyers vanish, and sellers keep believing in last spring."
+  },
+  {
+    "id": "vivienne_goal_1",
+    "npc": "vivienne",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Second showing for the sideways-stairs house. They laughed. Good laughing."
+  },
+  {
+    "id": "vivienne_goal_2",
+    "npc": "vivienne",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I have relisted it with new photos, taken from a flattering angle. The only one."
+  },
+  {
+    "id": "percy_greet_1",
+    "npc": "percy",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Quietly, please. There is a matinee napping. Hello."
+  },
+  {
+    "id": "percy_greet_2",
+    "npc": "percy",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Good evening. The house opens in a bit. The stool is open now."
+  },
+  {
+    "id": "percy_greet_3",
+    "npc": "percy",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello, dear. Mind the bucket."
+  },
+  {
+    "id": "percy_greet_warm_1",
+    "npc": "percy",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "There is soup in the green room and you were never here."
+  },
+  {
+    "id": "percy_greet_warm_2",
+    "npc": "percy",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My good friend. I saved you a program with no coffee on it."
+  },
+  {
+    "id": "percy_greet_cold_1",
+    "npc": "percy",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Box office is out front."
+  },
+  {
+    "id": "percy_chat_1",
+    "npc": "percy",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Our Juliet has a cold and our Romeo has her cough drops."
+  },
+  {
+    "id": "percy_chat_2",
+    "npc": "percy",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A prop ham went missing. I am not accusing anyone. Yet."
+  },
+  {
+    "id": "percy_chat_3",
+    "npc": "percy",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I have been retiring after this season for eight seasons."
+  },
+  {
+    "id": "percy_economy_1",
+    "npc": "percy",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Tickets are the first thing people stop buying. Then, oddly, they come back for comedies."
+  },
+  {
+    "id": "percy_goal_1",
+    "npc": "percy",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Roof fund: the raffle brought in ninety dollars and a lamp."
+  },
+  {
+    "id": "percy_goal_2",
+    "npc": "percy",
+    "intent": "goal",
+    "conditions": [],
+    "text": "A roofer came. He looked up for a long time and said \"huh.\""
+  },
+  {
+    "id": "noemi_greet_1",
+    "npc": "noemi",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Popcorn? No? Then hello, which is free."
+  },
+  {
+    "id": "noemi_greet_2",
+    "npc": "noemi",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi! I am rehearsing grief. Ignore my face."
+  },
+  {
+    "id": "noemi_greet_3",
+    "npc": "noemi",
+    "intent": "greet",
+    "conditions": [],
+    "text": "You! Stand there, be an audience for ten seconds."
+  },
+  {
+    "id": "noemi_greet_warm_1",
+    "npc": "noemi",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My entire fan club has arrived."
+  },
+  {
+    "id": "noemi_greet_warm_2",
+    "npc": "noemi",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I did the speech for you once already in my head. You wept."
+  },
+  {
+    "id": "noemi_greet_cold_1",
+    "npc": "noemi",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Concession line, please."
+  },
+  {
+    "id": "noemi_chat_1",
+    "npc": "noemi",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I played \"Woman With Parcel.\" I gave that parcel a history."
+  },
+  {
+    "id": "noemi_chat_2",
+    "npc": "noemi",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A director told me to be more like a window. I am working on it."
+  },
+  {
+    "id": "noemi_chat_3",
+    "npc": "noemi",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My landlord came to a show and asked about the rent at intermission."
+  },
+  {
+    "id": "noemi_economy_1",
+    "npc": "noemi",
+    "intent": "economy",
+    "conditions": [],
+    "text": "When money is short, theaters do two-person plays. I am rarely one of the two."
+  },
+  {
+    "id": "noemi_goal_1",
+    "npc": "noemi",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Callback on Friday. I have eaten nothing but nerves."
+  },
+  {
+    "id": "noemi_goal_2",
+    "npc": "noemi",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Headshots done. I look like a confident stranger. Perfect."
+  },
+  {
+    "id": "noemi_flirt_yes_1",
+    "npc": "noemi",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "Was that a line? It was good. I would cast you."
+  },
+  {
+    "id": "noemi_flirt_no_1",
+    "npc": "noemi",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "Lovely delivery. Wrong play, for me."
+  },
+  {
+    "id": "noemi_date_good_1",
+    "npc": "noemi",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "I forgot to perform. Do you know how rare that is?"
+  },
+  {
+    "id": "noemi_date_flat_1",
+    "npc": "noemi",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "I was acting interested in my own story. Sorry."
+  },
+  {
+    "id": "noemi_commit_yes_1",
+    "npc": "noemi",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "Yes. No notes. Not one."
+  },
+  {
+    "id": "noemi_commit_no_1",
+    "npc": "noemi",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "Not yet. I rehearse big things."
+  },
+  {
+    "id": "noemi_break_up_1",
+    "npc": "noemi",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "We have been doing this scene with one person in it."
+  },
+  {
+    "id": "enzo_greet_1",
+    "npc": "enzo",
+    "intent": "greet",
+    "conditions": [],
+    "text": "You ate today? Do not lie to a cook."
+  },
+  {
+    "id": "enzo_greet_2",
+    "npc": "enzo",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello! Not through the kitchen. Fine, through the kitchen."
+  },
+  {
+    "id": "enzo_greet_3",
+    "npc": "enzo",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Good, a mouth. Taste this and say nothing polite."
+  },
+  {
+    "id": "enzo_greet_warm_1",
+    "npc": "enzo",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Family table. In the back, by the onions, the place of honor."
+  },
+  {
+    "id": "enzo_greet_warm_2",
+    "npc": "enzo",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I made the dumplings you like, before you knew you liked them."
+  },
+  {
+    "id": "enzo_greet_cold_1",
+    "npc": "enzo",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "We open at five. It is not five."
+  },
+  {
+    "id": "enzo_chat_1",
+    "npc": "enzo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man sent back soup for being hot."
+  },
+  {
+    "id": "enzo_chat_2",
+    "npc": "enzo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I fired the dishwasher machine. It had it coming. It is a machine."
+  },
+  {
+    "id": "enzo_chat_3",
+    "npc": "enzo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My mother would say this sauce needs an hour. She is right. She was always right, it is unbearable."
+  },
+  {
+    "id": "enzo_economy_1",
+    "npc": "enzo",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Butter goes up and the menu cannot. I rewrite it at night with a pencil."
+  },
+  {
+    "id": "enzo_goal_1",
+    "npc": "enzo",
+    "intent": "goal",
+    "conditions": [],
+    "text": "A man with a small notebook ate here. I gave him the good chair."
+  },
+  {
+    "id": "enzo_goal_2",
+    "npc": "enzo",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I have changed the dessert nine times in case the paper comes."
+  },
+  {
+    "id": "yolanda_greet_1",
+    "npc": "yolanda",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Table for one, or are you just saying hi? Hi."
+  },
+  {
+    "id": "yolanda_greet_2",
+    "npc": "yolanda",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey. My feet say keep it short. My mouth disagrees."
+  },
+  {
+    "id": "yolanda_greet_3",
+    "npc": "yolanda",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Sit at the end of the bar. Nobody counts that seat."
+  },
+  {
+    "id": "yolanda_greet_warm_1",
+    "npc": "yolanda",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I wrapped you some bread. Do not make it a moment."
+  },
+  {
+    "id": "yolanda_greet_warm_2",
+    "npc": "yolanda",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Look who it is. I needed a grown-up who tips in conversation."
+  },
+  {
+    "id": "yolanda_greet_cold_1",
+    "npc": "yolanda",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I have six tables. Sorry."
+  },
+  {
+    "id": "yolanda_chat_1",
+    "npc": "yolanda",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My youngest asked if \"double\" means two of me."
+  },
+  {
+    "id": "yolanda_chat_2",
+    "npc": "yolanda",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A table of twelve tipped in coupons."
+  },
+  {
+    "id": "yolanda_chat_3",
+    "npc": "yolanda",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I can tell a first date from across the room. It is all in the bread."
+  },
+  {
+    "id": "yolanda_economy_1",
+    "npc": "yolanda",
+    "intent": "economy",
+    "conditions": [],
+    "text": "People still eat out. They just stop ordering the thing with my tip on it."
+  },
+  {
+    "id": "yolanda_goal_1",
+    "npc": "yolanda",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Asked about the day shift. Enzo said \"maybe\" without shouting. Huge."
+  },
+  {
+    "id": "yolanda_goal_2",
+    "npc": "yolanda",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I did bedtime on the phone from the alley again. Not for long, I hope."
+  },
+  {
+    "id": "corey_greet_1",
+    "npc": "corey",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey! You showed up. That is the hardest set."
+  },
+  {
+    "id": "corey_greet_2",
+    "npc": "corey",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Morning! Shoulders back. Good. That was free."
+  },
+  {
+    "id": "corey_greet_3",
+    "npc": "corey",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi there. Water? Have water."
+  },
+  {
+    "id": "corey_greet_warm_1",
+    "npc": "corey",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My person! I made you a routine you can do on a park bench."
+  },
+  {
+    "id": "corey_greet_warm_2",
+    "npc": "corey",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Come on, sit on the mats. No counting today."
+  },
+  {
+    "id": "corey_greet_cold_1",
+    "npc": "corey",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Members only past the desk."
+  },
+  {
+    "id": "corey_chat_1",
+    "npc": "corey",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man did curls in the squat rack. We talked it out."
+  },
+  {
+    "id": "corey_chat_2",
+    "npc": "corey",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I teach a seventy-eight-year-old who can out-plank me."
+  },
+  {
+    "id": "corey_chat_3",
+    "npc": "corey",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I eat a lot of eggs for someone who does not love eggs."
+  },
+  {
+    "id": "corey_economy_1",
+    "npc": "corey",
+    "intent": "economy",
+    "conditions": [],
+    "text": "January fills up. By March, when money is tight, the freeze requests roll in."
+  },
+  {
+    "id": "corey_goal_1",
+    "npc": "corey",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Permit form is filled out. The form wanted a form."
+  },
+  {
+    "id": "corey_goal_2",
+    "npc": "corey",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Found mats at a yard sale. They smell of basement. They will do."
+  },
+  {
+    "id": "corey_flirt_yes_1",
+    "npc": "corey",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "Is that a compliment about my arms or my personality? Either way, proud of you."
+  },
+  {
+    "id": "corey_flirt_no_1",
+    "npc": "corey",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "Ha. I am flattered and I am also your spotter today. Focus."
+  },
+  {
+    "id": "corey_date_good_1",
+    "npc": "corey",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "I did not mention protein once. You noticed. I know you noticed."
+  },
+  {
+    "id": "corey_date_flat_1",
+    "npc": "corey",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "We mostly talked about your posture. That is on me."
+  },
+  {
+    "id": "corey_commit_yes_1",
+    "npc": "corey",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "Yes! Big yes. No burpees involved."
+  },
+  {
+    "id": "corey_commit_no_1",
+    "npc": "corey",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "Let us build up to it. Good form first."
+  },
+  {
+    "id": "corey_break_up_1",
+    "npc": "corey",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "I keep cheering and you keep not being there."
+  },
+  {
+    "id": "sunniva_greet_1",
+    "npc": "sunniva",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello. You are not on the manifest."
+  },
+  {
+    "id": "sunniva_greet_2",
+    "npc": "sunniva",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Morning. Speak up, there is a jet being rude."
+  },
+  {
+    "id": "sunniva_greet_3",
+    "npc": "sunniva",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. If you are looking for departures, that is upstairs."
+  },
+  {
+    "id": "sunniva_greet_warm_1",
+    "npc": "sunniva",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Come watch the eight-fifteen go. I have a spare ear protector."
+  },
+  {
+    "id": "sunniva_greet_warm_2",
+    "npc": "sunniva",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "You are early. Good. I like people who are early."
+  },
+  {
+    "id": "sunniva_greet_cold_1",
+    "npc": "sunniva",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "This side is for staff."
+  },
+  {
+    "id": "sunniva_chat_1",
+    "npc": "sunniva",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A crate of bees came through. Very orderly passengers."
+  },
+  {
+    "id": "sunniva_chat_2",
+    "npc": "sunniva",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Someone shipped one enormous cheese. I signed for it. It was an honor."
+  },
+  {
+    "id": "sunniva_chat_3",
+    "npc": "sunniva",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My brother sends postcards. I keep them in date order."
+  },
+  {
+    "id": "sunniva_economy_1",
+    "npc": "sunniva",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Cargo drops before anything else does. I have seen a quiet ramp. I did not like it."
+  },
+  {
+    "id": "sunniva_goal_1",
+    "npc": "sunniva",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I have the leave form. I have had it for a month. Today I wrote my name."
+  },
+  {
+    "id": "sunniva_goal_2",
+    "npc": "sunniva",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Fare alert went off at three a.m. I stared at it until it expired."
+  },
+  {
+    "id": "arturo_greet_1",
+    "npc": "arturo",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Get in, get out, tell me where you are going. Even if it is nowhere."
+  },
+  {
+    "id": "arturo_greet_2",
+    "npc": "arturo",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello, hello. Terminal B as in \"be patient.\""
+  },
+  {
+    "id": "arturo_greet_3",
+    "npc": "arturo",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Good to see a face with no suitcase."
+  },
+  {
+    "id": "arturo_greet_warm_1",
+    "npc": "arturo",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Front seat. The front seat is for people I like."
+  },
+  {
+    "id": "arturo_greet_warm_2",
+    "npc": "arturo",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My wife made empanadas. She packed two extra. She has heard about you."
+  },
+  {
+    "id": "arturo_greet_cold_1",
+    "npc": "arturo",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Staff shuttle. Next one is yours."
+  },
+  {
+    "id": "arturo_chat_1",
+    "npc": "arturo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A bride got on with a wet dress and no explanation."
+  },
+  {
+    "id": "arturo_chat_2",
+    "npc": "arturo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Forty years of driving and I still wave at dogs."
+  },
+  {
+    "id": "arturo_chat_3",
+    "npc": "arturo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man left a tuba. How."
+  },
+  {
+    "id": "arturo_economy_1",
+    "npc": "arturo",
+    "intent": "economy",
+    "conditions": [],
+    "text": "When people stop flying, I drive an empty loop and think about my payments."
+  },
+  {
+    "id": "arturo_goal_1",
+    "npc": "arturo",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Thirty-one payments left. My granddaughter made a paper chain."
+  },
+  {
+    "id": "arturo_goal_2",
+    "npc": "arturo",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I sent extra to the bank this month. The bank seemed surprised."
+  },
+  {
+    "id": "hattie_greet_1",
+    "npc": "hattie",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Sit down before you fall down."
+  },
+  {
+    "id": "hattie_greet_2",
+    "npc": "hattie",
+    "intent": "greet",
+    "conditions": [],
+    "text": "You are four minutes later than yesterday. I am only mentioning it."
+  },
+  {
+    "id": "hattie_greet_3",
+    "npc": "hattie",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Well, hello. The pigeons and I were just finishing."
+  },
+  {
+    "id": "hattie_greet_warm_1",
+    "npc": "hattie",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I kept your end of the bench. I hit a man with a newspaper for it."
+  },
+  {
+    "id": "hattie_greet_warm_2",
+    "npc": "hattie",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "There is my stray. Have a peppermint."
+  },
+  {
+    "id": "hattie_greet_cold_1",
+    "npc": "hattie",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I do not know you well enough for this bench."
+  },
+  {
+    "id": "hattie_chat_1",
+    "npc": "hattie",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The number nine has not been on time since a mayor I did not care for."
+  },
+  {
+    "id": "hattie_chat_2",
+    "npc": "hattie",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I can tell the weather by my knee and the news by the pigeons."
+  },
+  {
+    "id": "hattie_chat_3",
+    "npc": "hattie",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My late husband proposed at a bus stop. He had missed the bus."
+  },
+  {
+    "id": "hattie_economy_1",
+    "npc": "hattie",
+    "intent": "economy",
+    "conditions": [],
+    "text": "First they thin the routes. Then they ask why nobody can get to work."
+  },
+  {
+    "id": "hattie_goal_1",
+    "npc": "hattie",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Sent my fourteenth letter about the bench. Very polite. Nearly."
+  },
+  {
+    "id": "hattie_goal_2",
+    "npc": "hattie",
+    "intent": "goal",
+    "conditions": [],
+    "text": "A woman from the city came and measured something. I watched her the whole time."
+  },
+  {
+    "id": "milo_greet_1",
+    "npc": "milo",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hey, hey. Stopped for one light."
+  },
+  {
+    "id": "milo_greet_2",
+    "npc": "milo",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Yo. If it smells like curry, that is the bag."
+  },
+  {
+    "id": "milo_greet_3",
+    "npc": "milo",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. Do you know a shortcut? I know all of them. Testing you."
+  },
+  {
+    "id": "milo_greet_warm_1",
+    "npc": "milo",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "You get the good news first: I did the Alder hill without walking."
+  },
+  {
+    "id": "milo_greet_warm_2",
+    "npc": "milo",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "There you are. Hold my bike, you have earned it."
+  },
+  {
+    "id": "milo_greet_cold_1",
+    "npc": "milo",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Running late. Always."
+  },
+  {
+    "id": "milo_chat_1",
+    "npc": "milo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A customer tipped in a single very nice pear."
+  },
+  {
+    "id": "milo_chat_2",
+    "npc": "milo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A dog on Ninth has opinions about me specifically."
+  },
+  {
+    "id": "milo_chat_3",
+    "npc": "milo",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My helmet has a sticker for every near miss. I am running out of helmet."
+  },
+  {
+    "id": "milo_economy_1",
+    "npc": "milo",
+    "intent": "economy",
+    "conditions": [],
+    "text": "The app cut the rate and added a confetti animation. Great. Thanks."
+  },
+  {
+    "id": "milo_goal_1",
+    "npc": "milo",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Found a cargo frame for cheap. Cheap means it has no wheels."
+  },
+  {
+    "id": "milo_goal_2",
+    "npc": "milo",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I did the math on a napkin. Then it rained on the math."
+  },
+  {
+    "id": "farah_greet_1",
+    "npc": "farah",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Morning. The peaches are honest today. The tomatoes are not."
+  },
+  {
+    "id": "farah_greet_2",
+    "npc": "farah",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello! Taste before you pay. Taste even if you will not pay."
+  },
+  {
+    "id": "farah_greet_3",
+    "npc": "farah",
+    "intent": "greet",
+    "conditions": [],
+    "text": "You again, or your twin. Either way, a plum."
+  },
+  {
+    "id": "farah_greet_warm_1",
+    "npc": "farah",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I set aside the ugly good ones for you."
+  },
+  {
+    "id": "farah_greet_warm_2",
+    "npc": "farah",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Sit on the crate. Tell me if you are sleeping."
+  },
+  {
+    "id": "farah_greet_cold_1",
+    "npc": "farah",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "Please do not squeeze."
+  },
+  {
+    "id": "farah_chat_1",
+    "npc": "farah",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A chef argued with me about parsley for eleven minutes."
+  },
+  {
+    "id": "farah_chat_2",
+    "npc": "farah",
+    "intent": "chat",
+    "conditions": [],
+    "text": "My son wants to sell slime at the stall. We are negotiating."
+  },
+  {
+    "id": "farah_chat_3",
+    "npc": "farah",
+    "intent": "chat",
+    "conditions": [],
+    "text": "At four a.m. the wholesale market is the friendliest place on earth and the rudest."
+  },
+  {
+    "id": "farah_economy_1",
+    "npc": "farah",
+    "intent": "economy",
+    "conditions": [],
+    "text": "When people start buying one onion instead of a bag, I order less."
+  },
+  {
+    "id": "farah_goal_1",
+    "npc": "farah",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Looked at a storefront. It has a drain in the floor and great light."
+  },
+  {
+    "id": "farah_goal_2",
+    "npc": "farah",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The bank wants two years of receipts. I have two years of receipts in a sock drawer."
+  },
+  {
+    "id": "gordon_greet_1",
+    "npc": "gordon",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Good morning. The pens are chained down. It is not personal."
+  },
+  {
+    "id": "gordon_greet_2",
+    "npc": "gordon",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hello. Take a number, though you are the only one."
+  },
+  {
+    "id": "gordon_greet_3",
+    "npc": "gordon",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. Questions are free. It is one of very few things."
+  },
+  {
+    "id": "gordon_greet_warm_1",
+    "npc": "gordon",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "My favorite conversation of the week, and it is not about collateral."
+  },
+  {
+    "id": "gordon_greet_warm_2",
+    "npc": "gordon",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Sit down. I will draw you a chart you did not ask for."
+  },
+  {
+    "id": "gordon_greet_cold_1",
+    "npc": "gordon",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "The queue is by the rope."
+  },
+  {
+    "id": "gordon_chat_1",
+    "npc": "gordon",
+    "intent": "chat",
+    "conditions": [],
+    "text": "A man offered a jet ski as security. In a landlocked county."
+  },
+  {
+    "id": "gordon_chat_2",
+    "npc": "gordon",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I wear the same tie on hard days. You are looking at the tie."
+  },
+  {
+    "id": "gordon_chat_3",
+    "npc": "gordon",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I balance my own checkbook on paper. My colleagues fear me."
+  },
+  {
+    "id": "gordon_economy_1",
+    "npc": "gordon",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Head office tightens the rules in a downturn, which is when people most need the money."
+  },
+  {
+    "id": "gordon_goal_1",
+    "npc": "gordon",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Pilot program: eleven loans out, eleven being repaid. I check daily."
+  },
+  {
+    "id": "gordon_goal_2",
+    "npc": "gordon",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I rewrote the proposal with smaller words so a director can read it."
+  }
+]

@@ -1,0 +1,937 @@
+[
+  {
+    "id": "hot_tip",
+    "category": "work",
+    "trigger": "random",
+    "weight": 8,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [
+      ["employed", "==", true],
+      ["money", ">=", 100]
+    ],
+    "npc": null,
+    "title": "A sure thing",
+    "text": "A coworker leans in. \"My cousin's friend knows. This little company doubles by spring.\"",
+    "choices": [
+      {
+        "label": "Put in $100",
+        "hint": "Could pay. Tips like this usually do not.",
+        "conditions": [["money", ">=", 100]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You send the money and feel clever for almost a whole afternoon.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -100,
+                "reason": "Stock tip"
+              },
+              {
+                "type": "schedule",
+                "event": "tip_result",
+                "minDays": 20,
+                "maxDays": 60
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $100."
+      },
+      {
+        "label": "Ask what the company does",
+        "hint": "Free. Instructive.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "There is a long pause. \"Technology,\" says your coworker.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "No thanks",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Your loss,\" they say, and tell the next person the same thing.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tip_result",
+    "category": "economy",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "About that sure thing",
+    "text": "The news about your coworker's little company has arrived.",
+    "choices": [
+      {
+        "label": "Look",
+        "hint": "You already own it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 3,
+            "text": "It fell and kept falling. You get back a very small amount and a lesson.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 15,
+                "reason": "Sold the stock tip"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "text": "It went nowhere for weeks. You sell for slightly less than you paid.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 90,
+                "reason": "Sold the stock tip"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -2
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Against every sign, it rose. You take the money and do not mention the next tip to anyone.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 180,
+                "reason": "Sold the stock tip"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "all_in_friend",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 7,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [
+      ["npc.derek.met", "==", true],
+      ["npc.derek.gone", "==", false]
+    ],
+    "npc": "derek",
+    "title": "Everything on one name",
+    "text": "Derek is very quiet. He put all of it, rent too, into one company, and the company has had a morning.",
+    "choices": [
+      {
+        "label": "Sit with him and go through the numbers",
+        "hint": "2 hours. No money, real help.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Under the panic there is a plan: the landlord, a payment schedule and no more checking the price.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              },
+              {
+                "type": "relationship",
+                "npc": "derek",
+                "trust": 8,
+                "affection": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lend him $60 for groceries",
+        "hint": "Costs $60. A gift, in practice.",
+        "conditions": [["money", ">=", 60]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "He takes it without a joke, which is how you know.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -60,
+                "reason": "Helped Derek"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              },
+              {
+                "type": "relationship",
+                "npc": "derek",
+                "trust": 6,
+                "affection": 10
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $60."
+      },
+      {
+        "label": "Say you are sorry to hear it",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Yeah,\" says Derek, and refreshes the page.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "derek",
+                "trust": -2,
+                "affection": -4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boss_shares",
+    "category": "work",
+    "trigger": "random",
+    "weight": 8,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [
+      ["employed", "==", true],
+      ["days_on_job", ">=", 60]
+    ],
+    "npc": null,
+    "title": "Paid in paper",
+    "text": "The boss announces a bonus: $150 now, or company shares \"worth $250\" that you can cash in a few months.",
+    "choices": [
+      {
+        "label": "Take the cash",
+        "hint": "$150, certain.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The boss looks faintly hurt. The money spends normally.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 150,
+                "reason": "Cash bonus"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Take the shares",
+        "hint": "Could be more, or much less. You wait.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You receive a certificate with an eagle on it.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": 4
+              },
+              {
+                "type": "schedule",
+                "event": "shares_vest",
+                "minDays": 90,
+                "maxDays": 150
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shares_vest",
+    "category": "economy",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "The shares come due",
+    "text": "The company shares from your bonus can finally be cashed.",
+    "choices": [
+      {
+        "label": "Cash them",
+        "hint": "Whatever they are worth now.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "They held up. The eagle was right.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 260,
+                "reason": "Cashed bonus shares"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "text": "Business was slow and so was the price.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 110,
+                "reason": "Cashed bonus shares"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The company was \"restructured.\" Your shares were in the part that was not kept.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 10,
+                "reason": "Cashed bonus shares"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily_three",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 7,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [["money", ">=", 100]],
+    "npc": null,
+    "title": "Three percent a day",
+    "text": "A friendly message with many rocket pictures: \"Deposit $100. Earn 3% EVERY DAY. Withdraw any time!\"",
+    "choices": [
+      {
+        "label": "Deposit $100",
+        "hint": "It sounds too good for a reason.",
+        "conditions": [["money", ">=", 100]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Your balance on their screen grows beautifully.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -100,
+                "reason": "Sent to an investment site"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              },
+              {
+                "type": "schedule",
+                "event": "daily_three_end",
+                "minDays": 10,
+                "maxDays": 30
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $100."
+      },
+      {
+        "label": "Work out what 3% a day makes in a year",
+        "hint": "1 hour. Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You get a number larger than the town budget. You delete the message and feel tall.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Delete it",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The rockets are gone.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily_three_end",
+    "category": "economy",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "The site is gone",
+    "text": "The page that was paying 3% a day now says nothing at all. Your balance went with it.",
+    "choices": [
+      {
+        "label": "Report it",
+        "hint": "2 hours. Do not expect the money.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The form has a box for \"amount lost.\" You are in large company.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              },
+              {
+                "type": "flag",
+                "flag": "scammed",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Tell no one",
+        "hint": "Free. It festers.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You close the tab that is no longer there.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -16
+              },
+              {
+                "type": "flag",
+                "flag": "scammed",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "recovery_call",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 25,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [
+      ["flag.scammed", ">=", 1],
+      ["money", ">=", 1]
+    ],
+    "npc": null,
+    "title": "We can get it back",
+    "text": "A smooth voice says they recover money lost to investment sites. There is just a small fee first.",
+    "choices": [
+      {
+        "label": "Pay the $50 fee",
+        "hint": "Costs $50. Ask yourself who has your number.",
+        "conditions": [["money", ">=", 50]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The voice thanks you warmly and is never heard again.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -50,
+                "reason": "Recovery fee"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -14
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $50."
+      },
+      {
+        "label": "Hang up",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You were fooled once and you heard it coming this time.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "red_screen",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 18,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [
+      ["stocks", ">=", 500],
+      ["phase", "in", ["slowdown", "recession"]]
+    ],
+    "npc": null,
+    "title": "All the numbers are red",
+    "text": "The market is falling and every screen in the cafe says so in capitals. Some of that is your money.",
+    "choices": [
+      {
+        "label": "Close the app and go for a walk",
+        "hint": "1 hour. Nothing bought, nothing sold.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Trees do not report quarterly. You feel better by the second block.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Watch every tick",
+        "hint": "Free. Costs sleep.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You learn the price to the cent and it does not help the price.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -12
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boom_bragging",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 8,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [
+      ["phase", "==", "boom"],
+      ["npc.derek.met", "==", true],
+      ["npc.derek.gone", "==", false]
+    ],
+    "npc": "derek",
+    "title": "Derek is a genius now",
+    "text": "Derek has made money on paper and wants you to know. \"You just pick winners,\" he says. \"It is a feel.\"",
+    "choices": [
+      {
+        "label": "Ask which ones he lost on",
+        "hint": "Free. A risky question.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A long silence, then three names. You both learn something.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "relationship",
+                "npc": "derek",
+                "trust": 2,
+                "affection": -3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Congratulate him",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "He glows and buys you a coffee out of his paper money.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -2
+              },
+              {
+                "type": "relationship",
+                "npc": "derek",
+                "trust": 2,
+                "affection": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "free_lunch_seminar",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 6,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Free lunch, serious money",
+    "text": "A card offers a free lunch and \"the system the banks hide.\" The room is at a motel off the highway.",
+    "choices": [
+      {
+        "label": "Go for the lunch, sign nothing",
+        "hint": "3 hours. Food, and a sales pitch.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The sandwich is fine. The man says \"passive\" forty times. You keep your hands in your lap.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 30
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Buy the $90 starter course",
+        "hint": "Costs $90. The system, allegedly.",
+        "conditions": [["money", ">=", 90]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The system is a binder that recommends selling the course to others.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -90,
+                "reason": "Investing course"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $90."
+      },
+      {
+        "label": "Recycle the card",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Lunch at home, system free.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "library_money_night",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 7,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Money night at the library",
+    "text": "A volunteer is explaining index funds with a bag of mixed candy and more patience than the subject deserves.",
+    "choices": [
+      {
+        "label": "Stay for it",
+        "hint": "2 hours. Plain advice.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Own a little of everything, pay small fees, wait,\" they say, and hand you a caramel.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Take a candy and go",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You leave with a lemon drop, a sound investment.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "proxy_vote",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 300,
+    "once": false,
+    "conditions": [["stocks", ">=", 100]],
+    "npc": null,
+    "title": "You are an owner",
+    "text": "A thick envelope invites you, part owner of a company, to vote on the pay of people who earn more than your street does.",
+    "choices": [
+      {
+        "label": "Read it and vote",
+        "hint": "1 hour. You learn how it works.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Page forty explains the bonus. You vote no with enormous satisfaction.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Use it as a coaster",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It holds a mug beautifully.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  }
+]

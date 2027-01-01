@@ -1,0 +1,1317 @@
+[
+  {
+    "id": "water",
+    "name": "Bottle of water",
+    "blurb": "Cold, and yours.",
+    "price": 1.5,
+    "aisle": "snacks",
+    "places": [
+      "market",
+      "mall",
+      "cafe",
+      "gym",
+      "airport",
+      "theater",
+      "gas_station",
+      "stadium",
+      "nightclub"
+    ],
+    "use": {
+      "food": 3,
+      "health": 0.3
+    }
+  },
+  {
+    "id": "candy",
+    "name": "Bag of candy",
+    "blurb": "Gone before the corner.",
+    "price": 2.5,
+    "aisle": "snacks",
+    "places": ["market", "mall", "theater", "airport", "gas_station", "pharmacy"],
+    "use": {
+      "food": 5,
+      "calm": 1
+    }
+  },
+  {
+    "id": "chips",
+    "name": "Bag of chips",
+    "blurb": "Mostly air, but good air.",
+    "price": 3,
+    "aisle": "snacks",
+    "places": ["market", "mall", "theater", "airport", "gas_station", "stadium"],
+    "use": {
+      "food": 8,
+      "calm": 0.5
+    }
+  },
+  {
+    "id": "fruit",
+    "name": "Bag of oranges",
+    "blurb": "Eight of them, and one is perfect.",
+    "price": 5,
+    "aisle": "snacks",
+    "places": ["market", "farm"],
+    "use": {
+      "food": 18,
+      "health": 0.8
+    }
+  },
+  {
+    "id": "sandwich",
+    "name": "Wrapped sandwich",
+    "blurb": "Better than the wrapper lets on.",
+    "price": 7,
+    "aisle": "snacks",
+    "places": ["market", "cafe", "airport", "gas_station"],
+    "use": {
+      "food": 28
+    }
+  },
+  {
+    "id": "coffee",
+    "name": "Large coffee",
+    "blurb": "The first sip does most of the work.",
+    "price": 4,
+    "aisle": "snacks",
+    "places": ["cafe", "mall", "airport", "market", "gas_station"],
+    "use": {
+      "sleep": 6,
+      "calm": 2
+    }
+  },
+  {
+    "id": "pastry",
+    "name": "Warm pastry",
+    "blurb": "Leaves evidence on every shirt.",
+    "price": 4.5,
+    "aisle": "snacks",
+    "places": ["cafe", "mall"],
+    "use": {
+      "food": 14,
+      "calm": 2
+    }
+  },
+  {
+    "id": "pretzel",
+    "name": "Soft pretzel",
+    "blurb": "Salt first, regret later.",
+    "price": 6,
+    "aisle": "snacks",
+    "places": ["mall", "theater", "stadium"],
+    "use": {
+      "food": 20,
+      "calm": 1
+    }
+  },
+  {
+    "id": "icecream",
+    "name": "Two scoops of ice cream",
+    "blurb": "The line is long for a reason.",
+    "price": 7,
+    "aisle": "snacks",
+    "places": ["mall"],
+    "use": {
+      "food": 14,
+      "calm": 4
+    }
+  },
+  {
+    "id": "noodles",
+    "name": "Food court noodles",
+    "blurb": "Served by the pound, nearly.",
+    "price": 12,
+    "aisle": "snacks",
+    "places": ["mall"],
+    "use": {
+      "food": 42,
+      "calm": 1
+    }
+  },
+  {
+    "id": "popcorn",
+    "name": "Big popcorn",
+    "blurb": "Sized for three people.",
+    "price": 9,
+    "aisle": "snacks",
+    "places": ["theater", "stadium"],
+    "use": {
+      "food": 20,
+      "calm": 2
+    }
+  },
+  {
+    "id": "cake",
+    "name": "Birthday cake",
+    "blurb": "It does not have to be a birthday.",
+    "price": 28,
+    "aisle": "snacks",
+    "places": ["market"],
+    "use": {
+      "food": 45,
+      "calm": 6
+    }
+  },
+  {
+    "id": "steak",
+    "name": "Steak dinner to go",
+    "blurb": "They put in real cutlery.",
+    "price": 34,
+    "aisle": "snacks",
+    "places": ["restaurant"],
+    "use": {
+      "food": 60,
+      "calm": 5
+    }
+  },
+  {
+    "id": "wine",
+    "name": "Bottle of good wine",
+    "blurb": "For a table with two chairs.",
+    "price": 26,
+    "aisle": "snacks",
+    "places": ["restaurant", "market"],
+    "use": {
+      "calm": 4,
+      "health": -0.5
+    }
+  },
+  {
+    "id": "soap",
+    "name": "Soap and shampoo",
+    "blurb": "Smells like somebody else's holiday.",
+    "price": 8,
+    "aisle": "care",
+    "places": ["market", "mall", "pharmacy", "laundromat"],
+    "use": {
+      "hygiene": 14
+    }
+  },
+  {
+    "id": "razor",
+    "name": "Pack of razors",
+    "blurb": "Five blades, for one face.",
+    "price": 12,
+    "aisle": "care",
+    "places": ["market", "pharmacy", "barber"],
+    "use": {
+      "hygiene": 8
+    }
+  },
+  {
+    "id": "perfume",
+    "name": "Small perfume",
+    "blurb": "One spray. Two at most.",
+    "price": 48,
+    "aisle": "care",
+    "places": ["mall"],
+    "use": {
+      "hygiene": 16,
+      "calm": 3
+    }
+  },
+  {
+    "id": "haircut",
+    "name": "Haircut",
+    "blurb": "They ask what you do, and you tell them.",
+    "price": 32,
+    "aisle": "care",
+    "places": ["mall", "barber"],
+    "use": {
+      "hygiene": 18,
+      "calm": 4
+    }
+  },
+  {
+    "id": "manicure",
+    "name": "Manicure",
+    "blurb": "An hour of not using your hands.",
+    "price": 38,
+    "aisle": "care",
+    "places": ["mall"],
+    "use": {
+      "hygiene": 8,
+      "calm": 7
+    }
+  },
+  {
+    "id": "massage",
+    "name": "Chair massage",
+    "blurb": "Fifteen minutes, and your shoulders come down.",
+    "price": 45,
+    "aisle": "care",
+    "places": ["mall", "airport"],
+    "use": {
+      "calm": 9,
+      "sleep": 4
+    }
+  },
+  {
+    "id": "vitamins",
+    "name": "Vitamins",
+    "blurb": "A month of good intentions.",
+    "price": 16,
+    "aisle": "care",
+    "places": ["market", "gym", "pharmacy"],
+    "use": {
+      "health": 1.5
+    }
+  },
+  {
+    "id": "firstaid",
+    "name": "First aid kit",
+    "blurb": "Plasters, tape, and a very small pair of scissors.",
+    "price": 24,
+    "aisle": "care",
+    "places": ["market", "pharmacy"],
+    "use": {
+      "health": 4
+    }
+  },
+  {
+    "id": "tshirt",
+    "name": "Plain T-shirt",
+    "blurb": "The one that fits.",
+    "price": 14,
+    "aisle": "clothes",
+    "places": ["mall", "market"],
+    "use": {
+      "hygiene": 4,
+      "calm": 1
+    },
+    "comfort": 0.02
+  },
+  {
+    "id": "jeans",
+    "name": "Pair of jeans",
+    "blurb": "Stiff for a week, then perfect.",
+    "price": 45,
+    "aisle": "clothes",
+    "places": ["mall"],
+    "use": {
+      "calm": 3
+    },
+    "comfort": 0.05
+  },
+  {
+    "id": "sneakers",
+    "name": "New sneakers",
+    "blurb": "White, for now.",
+    "price": 85,
+    "aisle": "clothes",
+    "places": ["mall"],
+    "use": {
+      "calm": 5
+    },
+    "comfort": 0.1
+  },
+  {
+    "id": "boots",
+    "name": "Leather boots",
+    "blurb": "They will outlast the lease.",
+    "price": 140,
+    "aisle": "clothes",
+    "places": ["mall"],
+    "use": {
+      "calm": 5
+    },
+    "comfort": 0.1
+  },
+  {
+    "id": "coat",
+    "name": "Winter coat",
+    "blurb": "Two inside pockets.",
+    "price": 160,
+    "aisle": "clothes",
+    "places": ["mall"],
+    "use": {
+      "calm": 5
+    },
+    "comfort": 0.12
+  },
+  {
+    "id": "hat",
+    "name": "Good hat",
+    "blurb": "Not everyone can wear it. You can.",
+    "price": 38,
+    "aisle": "clothes",
+    "places": ["mall"],
+    "use": {
+      "calm": 3
+    },
+    "comfort": 0.05
+  },
+  {
+    "id": "sunglasses",
+    "name": "Sunglasses",
+    "blurb": "Everything looks like a film.",
+    "price": 30,
+    "aisle": "clothes",
+    "places": ["mall", "airport", "gas_station"],
+    "use": {
+      "calm": 2
+    },
+    "comfort": 0.04
+  },
+  {
+    "id": "dress",
+    "name": "Summer dress",
+    "blurb": "It has pockets.",
+    "price": 75,
+    "aisle": "clothes",
+    "places": ["mall"],
+    "use": {
+      "calm": 5
+    },
+    "comfort": 0.08
+  },
+  {
+    "id": "suit",
+    "name": "Tailored suit",
+    "blurb": "Pinned, chalked, and sent back twice.",
+    "price": 420,
+    "aisle": "clothes",
+    "places": ["mall"],
+    "use": {
+      "calm": 8
+    },
+    "comfort": 0.18
+  },
+  {
+    "id": "gown",
+    "name": "Evening gown",
+    "blurb": "Waiting for an invitation.",
+    "price": 520,
+    "aisle": "clothes",
+    "places": ["mall"],
+    "use": {
+      "calm": 9
+    },
+    "comfort": 0.18
+  },
+  {
+    "id": "handbag",
+    "name": "Leather handbag",
+    "blurb": "Holds everything, finds nothing.",
+    "price": 210,
+    "aisle": "clothes",
+    "places": ["mall"],
+    "use": {
+      "calm": 6
+    },
+    "comfort": 0.1
+  },
+  {
+    "id": "watch",
+    "name": "Steel watch",
+    "blurb": "Loses four seconds a year.",
+    "price": 380,
+    "aisle": "jewelry",
+    "places": ["mall"],
+    "use": {
+      "calm": 7
+    },
+    "comfort": 0.15
+  },
+  {
+    "id": "ring",
+    "name": "Silver ring",
+    "blurb": "Plain, and heavier than it looks.",
+    "price": 120,
+    "aisle": "jewelry",
+    "places": ["mall"],
+    "use": {
+      "calm": 5
+    },
+    "comfort": 0.08
+  },
+  {
+    "id": "necklace",
+    "name": "Gold necklace",
+    "blurb": "Comes in a box that snaps shut.",
+    "price": 690,
+    "aisle": "jewelry",
+    "places": ["mall"],
+    "use": {
+      "calm": 9
+    },
+    "comfort": 0.18
+  },
+  {
+    "id": "diamond",
+    "name": "Diamond earrings",
+    "blurb": "Insured from the moment you say yes.",
+    "price": 2900,
+    "aisle": "jewelry",
+    "places": ["mall"],
+    "use": {
+      "calm": 14
+    },
+    "comfort": 0.35
+  },
+  {
+    "id": "goldwatch",
+    "name": "Gold watch",
+    "blurb": "People will ask you the time.",
+    "price": 8600,
+    "aisle": "jewelry",
+    "places": ["mall"],
+    "use": {
+      "calm": 16
+    },
+    "comfort": 0.5
+  },
+  {
+    "id": "headphones",
+    "name": "Headphones",
+    "blurb": "The bus goes quiet.",
+    "price": 130,
+    "aisle": "electronics",
+    "places": ["mall", "airport"],
+    "use": {
+      "calm": 6
+    },
+    "comfort": 0.2
+  },
+  {
+    "id": "speaker",
+    "name": "Little speaker",
+    "blurb": "Louder than its size, and the neighbors agree.",
+    "price": 60,
+    "aisle": "electronics",
+    "places": ["mall"],
+    "use": {
+      "calm": 4
+    },
+    "comfort": 0.1
+  },
+  {
+    "id": "camera",
+    "name": "Camera",
+    "blurb": "Makes you look at things twice.",
+    "price": 640,
+    "aisle": "electronics",
+    "places": ["mall"],
+    "use": {
+      "calm": 9
+    },
+    "comfort": 0.28
+  },
+  {
+    "id": "tablet",
+    "name": "Tablet",
+    "blurb": "For reading, mostly videos.",
+    "price": 330,
+    "aisle": "electronics",
+    "places": ["mall"],
+    "use": {
+      "calm": 6
+    },
+    "comfort": 0.18
+  },
+  {
+    "id": "laptop",
+    "name": "Laptop",
+    "blurb": "Four stickers come free.",
+    "price": 780,
+    "aisle": "electronics",
+    "places": ["mall"],
+    "use": {
+      "calm": 8
+    },
+    "comfort": 0.3
+  },
+  {
+    "id": "console",
+    "name": "Game console",
+    "blurb": "One more level.",
+    "price": 450,
+    "aisle": "electronics",
+    "places": ["mall"],
+    "use": {
+      "calm": 10
+    },
+    "comfort": 0.3
+  },
+  {
+    "id": "tv",
+    "name": "Big television",
+    "blurb": "Bigger than it looked in the shop.",
+    "price": 560,
+    "aisle": "electronics",
+    "places": ["mall"],
+    "use": {
+      "calm": 9
+    },
+    "comfort": 0.35,
+    "needsRoom": true
+  },
+  {
+    "id": "projector",
+    "name": "Home cinema",
+    "blurb": "The wall becomes the point of the room.",
+    "price": 1900,
+    "aisle": "electronics",
+    "places": ["mall"],
+    "use": {
+      "calm": 12
+    },
+    "comfort": 0.5,
+    "needsRoom": true
+  },
+  {
+    "id": "drone",
+    "name": "Camera drone",
+    "blurb": "Your street, from above.",
+    "price": 720,
+    "aisle": "electronics",
+    "places": ["mall"],
+    "use": {
+      "calm": 9
+    },
+    "comfort": 0.2
+  },
+  {
+    "id": "pillow",
+    "name": "Two good pillows",
+    "blurb": "You had forgotten.",
+    "price": 40,
+    "aisle": "home",
+    "places": ["mall", "market"],
+    "use": {
+      "sleep": 4,
+      "calm": 2
+    },
+    "comfort": 0.15,
+    "needsRoom": true
+  },
+  {
+    "id": "blanket",
+    "name": "Heavy blanket",
+    "blurb": "Like being told it is fine.",
+    "price": 55,
+    "aisle": "home",
+    "places": ["mall"],
+    "use": {
+      "calm": 4
+    },
+    "comfort": 0.15,
+    "needsRoom": true
+  },
+  {
+    "id": "lamp",
+    "name": "Reading lamp",
+    "blurb": "Makes one corner a room.",
+    "price": 42,
+    "aisle": "home",
+    "places": ["mall"],
+    "use": {
+      "calm": 2
+    },
+    "comfort": 0.1,
+    "needsRoom": true
+  },
+  {
+    "id": "rug",
+    "name": "Woven rug",
+    "blurb": "It ties the place together.",
+    "price": 180,
+    "aisle": "home",
+    "places": ["mall"],
+    "use": {
+      "calm": 4
+    },
+    "comfort": 0.2,
+    "needsRoom": true
+  },
+  {
+    "id": "sofa",
+    "name": "Sofa",
+    "blurb": "Four people carried it up.",
+    "price": 850,
+    "aisle": "home",
+    "places": ["mall"],
+    "use": {
+      "calm": 9
+    },
+    "comfort": 0.5,
+    "needsRoom": true
+  },
+  {
+    "id": "bed",
+    "name": "Real bed",
+    "blurb": "Off the floor at last.",
+    "price": 720,
+    "aisle": "home",
+    "places": ["mall"],
+    "use": {
+      "sleep": 8,
+      "calm": 8
+    },
+    "comfort": 0.6,
+    "needsRoom": true
+  },
+  {
+    "id": "table",
+    "name": "Kitchen table",
+    "blurb": "Somewhere for the mail to pile up.",
+    "price": 340,
+    "aisle": "home",
+    "places": ["mall"],
+    "use": {
+      "calm": 5
+    },
+    "comfort": 0.25,
+    "needsRoom": true
+  },
+  {
+    "id": "bookcase",
+    "name": "Bookcase",
+    "blurb": "One shelf is already full.",
+    "price": 190,
+    "aisle": "home",
+    "places": ["mall"],
+    "use": {
+      "calm": 3
+    },
+    "comfort": 0.18,
+    "needsRoom": true
+  },
+  {
+    "id": "desk",
+    "name": "Writing desk",
+    "blurb": "With a drawer that locks.",
+    "price": 260,
+    "aisle": "home",
+    "places": ["mall"],
+    "use": {
+      "calm": 4
+    },
+    "comfort": 0.2,
+    "needsRoom": true
+  },
+  {
+    "id": "coffee_maker",
+    "name": "Coffee maker",
+    "blurb": "Mornings change sides.",
+    "price": 95,
+    "aisle": "home",
+    "places": ["mall"],
+    "use": {
+      "calm": 4
+    },
+    "comfort": 0.25,
+    "needsRoom": true
+  },
+  {
+    "id": "cookware",
+    "name": "Set of pans",
+    "blurb": "The big one is for guests.",
+    "price": 130,
+    "aisle": "home",
+    "places": ["mall", "market"],
+    "use": {
+      "calm": 3
+    },
+    "comfort": 0.18,
+    "needsRoom": true
+  },
+  {
+    "id": "vacuum",
+    "name": "Vacuum cleaner",
+    "blurb": "Nobody dreams of one. Everybody needs one.",
+    "price": 160,
+    "aisle": "home",
+    "places": ["mall"],
+    "use": {
+      "calm": 1
+    },
+    "comfort": 0.1,
+    "needsRoom": true
+  },
+  {
+    "id": "aircon",
+    "name": "Window air conditioner",
+    "blurb": "July becomes a rumor.",
+    "price": 290,
+    "aisle": "home",
+    "places": ["mall"],
+    "use": {
+      "calm": 6
+    },
+    "comfort": 0.35,
+    "needsRoom": true
+  },
+  {
+    "id": "painting",
+    "name": "Painting by a local artist",
+    "blurb": "Signed in the corner, very small.",
+    "price": 240,
+    "aisle": "home",
+    "places": ["mall"],
+    "use": {
+      "calm": 6
+    },
+    "comfort": 0.25,
+    "needsRoom": true
+  },
+  {
+    "id": "piano",
+    "name": "Upright piano",
+    "blurb": "Tuned, more or less.",
+    "price": 3400,
+    "aisle": "home",
+    "places": ["mall"],
+    "use": {
+      "calm": 13
+    },
+    "comfort": 0.6,
+    "needsRoom": true
+  },
+  {
+    "id": "aquarium",
+    "name": "Aquarium",
+    "blurb": "Eleven fish. You have named four.",
+    "price": 310,
+    "aisle": "home",
+    "places": ["mall"],
+    "use": {
+      "calm": 7
+    },
+    "comfort": 0.35,
+    "needsRoom": true
+  },
+  {
+    "id": "plant",
+    "name": "House plant",
+    "blurb": "Water it on Sundays.",
+    "price": 18,
+    "aisle": "home",
+    "places": ["market", "mall", "farm"],
+    "use": {
+      "calm": 2
+    },
+    "comfort": 0.08,
+    "needsRoom": true
+  },
+  {
+    "id": "flowers",
+    "name": "Bunch of flowers",
+    "blurb": "For someone, even if that is you.",
+    "price": 14,
+    "aisle": "gifts",
+    "places": ["market", "mall", "farm"],
+    "use": {
+      "calm": 4
+    }
+  },
+  {
+    "id": "chocolates",
+    "name": "Box of chocolates",
+    "blurb": "The map in the lid is wrong.",
+    "price": 22,
+    "aisle": "gifts",
+    "places": ["mall", "market", "airport"],
+    "use": {
+      "food": 12,
+      "calm": 4
+    }
+  },
+  {
+    "id": "teddy",
+    "name": "Teddy bear",
+    "blurb": "Looks at you as if it knows.",
+    "price": 24,
+    "aisle": "gifts",
+    "places": ["mall"],
+    "use": {
+      "calm": 3
+    },
+    "comfort": 0.05
+  },
+  {
+    "id": "card",
+    "name": "Funny card",
+    "blurb": "Too long to read in the shop.",
+    "price": 5,
+    "aisle": "gifts",
+    "places": ["mall", "market", "post_office", "pharmacy"],
+    "use": {
+      "calm": 1
+    }
+  },
+  {
+    "id": "postcards",
+    "name": "Set of postcards",
+    "blurb": "Of places you have been, or will be.",
+    "price": 8,
+    "aisle": "gifts",
+    "places": ["airport", "mall", "museum", "post_office"],
+    "use": {
+      "calm": 2
+    },
+    "comfort": 0.02
+  },
+  {
+    "id": "candle",
+    "name": "Scented candle",
+    "blurb": "Claims to smell of rain.",
+    "price": 19,
+    "aisle": "gifts",
+    "places": ["mall"],
+    "use": {
+      "calm": 4
+    }
+  },
+  {
+    "id": "novel",
+    "name": "Paperback novel",
+    "blurb": "You meant to read one chapter.",
+    "price": 16,
+    "aisle": "hobby",
+    "places": ["mall", "airport", "museum"],
+    "use": {
+      "calm": 5
+    },
+    "comfort": 0.06
+  },
+  {
+    "id": "notebook",
+    "name": "Good notebook",
+    "blurb": "Too nice to write in. Write in it.",
+    "price": 12,
+    "aisle": "hobby",
+    "places": ["mall"],
+    "use": {
+      "calm": 2
+    },
+    "comfort": 0.04
+  },
+  {
+    "id": "puzzle",
+    "name": "Jigsaw puzzle",
+    "blurb": "A thousand pieces, minus one.",
+    "price": 22,
+    "aisle": "hobby",
+    "places": ["mall"],
+    "use": {
+      "calm": 5
+    },
+    "comfort": 0.06
+  },
+  {
+    "id": "guitar",
+    "name": "Acoustic guitar",
+    "blurb": "Three chords is plenty.",
+    "price": 280,
+    "aisle": "hobby",
+    "places": ["mall"],
+    "use": {
+      "calm": 8
+    },
+    "comfort": 0.35
+  },
+  {
+    "id": "paints",
+    "name": "Paint set",
+    "blurb": "Every blue there is.",
+    "price": 48,
+    "aisle": "hobby",
+    "places": ["mall"],
+    "use": {
+      "calm": 5
+    },
+    "comfort": 0.15
+  },
+  {
+    "id": "yarn",
+    "name": "Yarn and needles",
+    "blurb": "A scarf, eventually.",
+    "price": 26,
+    "aisle": "hobby",
+    "places": ["mall"],
+    "use": {
+      "calm": 4
+    },
+    "comfort": 0.12
+  },
+  {
+    "id": "board_game",
+    "name": "Board game",
+    "blurb": "The rules are longer than the game.",
+    "price": 38,
+    "aisle": "hobby",
+    "places": ["mall"],
+    "use": {
+      "calm": 5
+    },
+    "comfort": 0.12
+  },
+  {
+    "id": "skateboard",
+    "name": "Skateboard",
+    "blurb": "Mind the curb.",
+    "price": 90,
+    "aisle": "hobby",
+    "places": ["mall"],
+    "use": {
+      "calm": 6
+    },
+    "comfort": 0.18
+  },
+  {
+    "id": "bicycle",
+    "name": "Bicycle",
+    "blurb": "Everything gets closer.",
+    "price": 420,
+    "aisle": "hobby",
+    "places": ["mall"],
+    "use": {
+      "calm": 9
+    },
+    "comfort": 0.35
+  },
+  {
+    "id": "telescope",
+    "name": "Telescope",
+    "blurb": "The moon has more holes than you thought.",
+    "price": 360,
+    "aisle": "hobby",
+    "places": ["mall"],
+    "use": {
+      "calm": 9
+    },
+    "comfort": 0.25
+  },
+  {
+    "id": "tent",
+    "name": "Two-person tent",
+    "blurb": "For one person and their things.",
+    "price": 150,
+    "aisle": "hobby",
+    "places": ["mall"],
+    "use": {
+      "calm": 5
+    },
+    "comfort": 0.15
+  },
+  {
+    "id": "ball",
+    "name": "Basketball",
+    "blurb": "There is always a game somewhere.",
+    "price": 28,
+    "aisle": "sport",
+    "places": ["mall", "gym", "stadium"],
+    "use": {
+      "calm": 4
+    },
+    "comfort": 0.1
+  },
+  {
+    "id": "yoga_mat",
+    "name": "Yoga mat",
+    "blurb": "Rolls up smaller than your worries.",
+    "price": 32,
+    "aisle": "sport",
+    "places": ["mall", "gym"],
+    "use": {
+      "calm": 4
+    },
+    "comfort": 0.12
+  },
+  {
+    "id": "weights",
+    "name": "Pair of weights",
+    "blurb": "They stay where you put them.",
+    "price": 70,
+    "aisle": "sport",
+    "places": ["mall", "gym"],
+    "use": {
+      "calm": 3,
+      "health": 1
+    },
+    "comfort": 0.12
+  },
+  {
+    "id": "gloves",
+    "name": "Boxing gloves",
+    "blurb": "Red, of course.",
+    "price": 65,
+    "aisle": "sport",
+    "places": ["gym"],
+    "use": {
+      "calm": 3
+    },
+    "comfort": 0.08
+  },
+  {
+    "id": "gym_bag",
+    "name": "Gym bag",
+    "blurb": "One pocket is for shoes.",
+    "price": 45,
+    "aisle": "sport",
+    "places": ["gym", "mall"],
+    "use": {
+      "calm": 2
+    },
+    "comfort": 0.05
+  },
+  {
+    "id": "protein",
+    "name": "Protein shake",
+    "blurb": "Tastes like a promise.",
+    "price": 7,
+    "aisle": "sport",
+    "places": ["gym"],
+    "use": {
+      "food": 18,
+      "health": 0.5
+    }
+  },
+  {
+    "id": "eggs",
+    "name": "Dozen eggs",
+    "blurb": "Still warm at the farm. Less so at the market.",
+    "price": 6,
+    "aisle": "snacks",
+    "places": ["farm", "market"],
+    "use": {
+      "food": 24,
+      "health": 0.4
+    }
+  },
+  {
+    "id": "honey",
+    "name": "Jar of honey",
+    "blurb": "Tastes of whatever was in bloom.",
+    "price": 11,
+    "aisle": "snacks",
+    "places": ["farm"],
+    "use": {
+      "food": 10,
+      "calm": 2
+    }
+  },
+  {
+    "id": "pumpkin",
+    "name": "Enormous pumpkin",
+    "blurb": "You carry it like a trophy.",
+    "price": 13,
+    "aisle": "home",
+    "places": ["farm"],
+    "use": {
+      "calm": 4
+    }
+  },
+  {
+    "id": "wash_fold",
+    "name": "Wash and fold",
+    "blurb": "Warm, square, and smelling of nothing.",
+    "price": 16,
+    "aisle": "care",
+    "places": ["laundromat"],
+    "use": {
+      "hygiene": 16,
+      "calm": 2
+    }
+  },
+  {
+    "id": "shave",
+    "name": "Hot towel shave",
+    "blurb": "Nobody speaks for ten minutes.",
+    "price": 28,
+    "aisle": "care",
+    "places": ["barber"],
+    "use": {
+      "hygiene": 16,
+      "calm": 5
+    }
+  },
+  {
+    "id": "cold_medicine",
+    "name": "Cold medicine",
+    "blurb": "Orange flavor, in theory.",
+    "price": 13,
+    "aisle": "care",
+    "places": ["pharmacy"],
+    "use": {
+      "health": 3
+    }
+  },
+  {
+    "id": "sunscreen",
+    "name": "Sunscreen",
+    "blurb": "Your future skin says thank you.",
+    "price": 11,
+    "aisle": "care",
+    "places": ["pharmacy", "gas_station"],
+    "use": {
+      "health": 1
+    }
+  },
+  {
+    "id": "stamps",
+    "name": "Sheet of stamps",
+    "blurb": "Birds this year.",
+    "price": 14,
+    "aisle": "hobby",
+    "places": ["post_office"],
+    "use": {
+      "calm": 2
+    },
+    "comfort": 0.03
+  },
+  {
+    "id": "air_freshener",
+    "name": "Pine tree for the car",
+    "blurb": "Smells like no pine you ever met.",
+    "price": 3,
+    "aisle": "gifts",
+    "places": ["gas_station", "garage"],
+    "use": {
+      "calm": 1
+    }
+  },
+  {
+    "id": "toolbox",
+    "name": "Toolbox",
+    "blurb": "Every size except the one you need.",
+    "price": 75,
+    "aisle": "home",
+    "places": ["garage"],
+    "use": {
+      "calm": 3
+    },
+    "comfort": 0.1
+  },
+  {
+    "id": "print",
+    "name": "Museum print",
+    "blurb": "The original is one room over.",
+    "price": 35,
+    "aisle": "home",
+    "places": ["museum"],
+    "use": {
+      "calm": 4
+    },
+    "comfort": 0.12,
+    "needsRoom": true
+  },
+  {
+    "id": "exhibit",
+    "name": "Museum ticket",
+    "blurb": "You stay in front of one painting for an hour.",
+    "price": 16,
+    "aisle": "tickets",
+    "places": ["museum"],
+    "use": {
+      "calm": 9
+    }
+  },
+  {
+    "id": "game_ticket",
+    "name": "Seat at the game",
+    "blurb": "High up, and loud.",
+    "price": 48,
+    "aisle": "tickets",
+    "places": ["stadium"],
+    "use": {
+      "calm": 14
+    }
+  },
+  {
+    "id": "jersey",
+    "name": "Team jersey",
+    "blurb": "Number on the back, hope on the front.",
+    "price": 95,
+    "aisle": "clothes",
+    "places": ["stadium"],
+    "use": {
+      "calm": 5
+    },
+    "comfort": 0.1
+  },
+  {
+    "id": "club_entry",
+    "name": "Night at the club",
+    "blurb": "The bass stays in your chest until morning.",
+    "price": 25,
+    "aisle": "tickets",
+    "places": ["nightclub"],
+    "use": {
+      "calm": 11,
+      "sleep": -6
+    }
+  },
+  {
+    "id": "tshirt_radio",
+    "name": "Station T-shirt",
+    "blurb": "You were caller nine.",
+    "price": 20,
+    "aisle": "clothes",
+    "places": ["radio"],
+    "use": {
+      "calm": 2
+    },
+    "comfort": 0.03
+  },
+  {
+    "id": "seafood",
+    "name": "Fresh fish off the boat",
+    "blurb": "Wrapped in yesterday's news.",
+    "price": 19,
+    "aisle": "snacks",
+    "places": ["port"],
+    "use": {
+      "food": 40,
+      "calm": 1
+    }
+  },
+  {
+    "id": "movie",
+    "name": "Movie ticket",
+    "blurb": "Two hours of somebody else's problems.",
+    "price": 14,
+    "aisle": "tickets",
+    "places": ["theater"],
+    "use": {
+      "calm": 10
+    }
+  },
+  {
+    "id": "front_row",
+    "name": "Front row seat for the play",
+    "blurb": "Close enough to see them breathe.",
+    "price": 85,
+    "aisle": "tickets",
+    "places": ["theater"],
+    "use": {
+      "calm": 16
+    }
+  },
+  {
+    "id": "suitcase",
+    "name": "Suitcase",
+    "blurb": "Wheels that go where you go.",
+    "price": 120,
+    "aisle": "travel",
+    "places": ["airport", "mall"],
+    "use": {
+      "calm": 4
+    },
+    "comfort": 0.06
+  },
+  {
+    "id": "neck_pillow",
+    "name": "Travel pillow",
+    "blurb": "Looks silly. Works.",
+    "price": 25,
+    "aisle": "travel",
+    "places": ["airport"],
+    "use": {
+      "sleep": 4,
+      "calm": 1
+    },
+    "comfort": 0.02
+  }
+]

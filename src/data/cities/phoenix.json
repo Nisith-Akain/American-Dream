@@ -1,0 +1,442 @@
+{
+  "id": "phoenix",
+  "name": "Phoenix",
+  "state": "AZ",
+  "blurb": "A sprawling desert city where the average July afternoon passes 106°F.",
+  "minimumWage": {
+    "value": 15.15,
+    "unit": "usd_per_hour",
+    "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+    "sourceDate": "2026-01-01",
+    "isEstimate": false,
+    "note": "Arizona state rate; used for Phoenix."
+  },
+  "wages": {
+    "dishwasher": {
+      "value": 17.2,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM003806000000035902108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM003806000000035902108."
+    },
+    "line_cook": {
+      "value": 18.83,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM003806000000035201408",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM003806000000035201408."
+    },
+    "kitchen_manager": {
+      "value": 33.74,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM003806000000011905108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM003806000000011905108."
+    },
+    "laborer": {
+      "value": 22.56,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM003806000000047206108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM003806000000047206108."
+    },
+    "trades_apprentice": {
+      "value": 22.39,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM003806000000047301308",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM003806000000047301308."
+    },
+    "electrician": {
+      "value": 29.43,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM003806000000047211108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM003806000000047211108."
+    },
+    "office_clerk": {
+      "value": 22.92,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM003806000000043906108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM003806000000043906108."
+    },
+    "bookkeeper": {
+      "value": 24.99,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM003806000000043303108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM003806000000043303108."
+    },
+    "operations_manager": {
+      "value": 47.41,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM003806000000011102108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM003806000000011102108."
+    },
+    "home_health_aide": {
+      "value": 17.75,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM003806000000031112008",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM003806000000031112008. SOC 31-1120 covers home health and personal care aides."
+    },
+    "nursing_assistant": {
+      "value": 21.77,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM003806000000031113108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM003806000000031113108."
+    },
+    "licensed_practical_nurse": {
+      "value": 37.54,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM003806000000029206108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM003806000000029206108."
+    },
+    "retail_salesperson": {
+      "value": 17.29,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/41-2031.00?zip=85004",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Phoenix-Mesa-Chandler, AZ, SOC 41-2031 (Retail Salespersons), as republished by O*NET Online."
+    },
+    "stock_clerk": {
+      "value": 18.14,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/53-7065.00?zip=85004",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Phoenix-Mesa-Chandler, AZ, SOC 53-7065 (Stockers and Order Fillers), as republished by O*NET Online."
+    },
+    "retail_supervisor": {
+      "value": 23.55,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/41-1011.00?zip=85004",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Phoenix-Mesa-Chandler, AZ, SOC 41-1011 (First-Line Supervisors of Retail Sales Workers), as republished by O*NET Online."
+    },
+    "warehouse_worker": {
+      "value": 21.61,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/53-7062.00?zip=85004",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Phoenix-Mesa-Chandler, AZ, SOC 53-7062 (Laborers and Freight, Stock, and Material Movers, Hand), as republished by O*NET Online."
+    },
+    "delivery_driver": {
+      "value": 22.01,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/53-3033.00?zip=85004",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Phoenix-Mesa-Chandler, AZ, SOC 53-3033 (Light Truck Drivers), as republished by O*NET Online."
+    },
+    "hotel_desk_clerk": {
+      "value": 17.72,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/43-4081.00?zip=85004",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Phoenix-Mesa-Chandler, AZ, SOC 43-4081 (Hotel, Motel, and Resort Desk Clerks), as republished by O*NET Online."
+    },
+    "lodging_manager": {
+      "value": 37.5,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/11-9081.00?zip=85004",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Phoenix-Mesa-Chandler, AZ, SOC 11-9081 (Lodging Managers), as republished by O*NET Online."
+    },
+    "barista": {
+      "value": 16.61,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/35-3023.00?zip=85004",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Phoenix-Mesa-Chandler, AZ, SOC 35-3023 (Fast Food and Counter Workers), as republished by O*NET Online. Baristas are part of this group."
+    },
+    "security_guard": {
+      "value": 18.41,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/33-9032.00?zip=85004",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Phoenix-Mesa-Chandler, AZ, SOC 33-9032 (Security Guards), as republished by O*NET Online."
+    },
+    "registered_nurse": {
+      "value": 48.48,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/29-1141.00?zip=85004",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Phoenix-Mesa-Chandler, AZ, SOC 29-1141 (Registered Nurses), as republished by O*NET Online."
+    },
+    "it_support": {
+      "value": 29.96,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/15-1232.00?zip=85004",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Phoenix-Mesa-Chandler, AZ, SOC 15-1232 (Computer User Support Specialists), as republished by O*NET Online."
+    },
+    "software_developer": {
+      "value": 63.34,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/15-1252.00?zip=85004",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Phoenix-Mesa-Chandler, AZ, SOC 15-1252 (Software Developers), as republished by O*NET Online."
+    },
+    "real_estate_agent": {
+      "value": 29.28,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/41-9022.00?zip=85004",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Phoenix-Mesa-Chandler, AZ, SOC 41-9022 (Real Estate Sales Agents), as republished by O*NET Online."
+    },
+    "teaching_assistant": {
+      "value": 17.52,
+      "unit": "usd_per_hour",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Estimate: BLS publishes only an annual figure for teaching assistants. Phoenix-Mesa-Chandler, AZ annual median $36,450 (OEWS May 2025, SOC 25-9045, read at https://www.onetonline.org/link/localwages/25-9042.00?zip=85004) divided by 2080. Real hourly pay is likely higher, as most work a school year."
+    }
+  },
+  "gigs": {
+    "dayLabor": {
+      "value": 15.5,
+      "unit": "usd_per_hour",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Set just above the Arizona minimum wage of 15.15; day-labor pay is not published."
+    },
+    "movingHelp": {
+      "value": 21.61,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM003806000000053706208",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM003806000000053706208. Laborers and material movers, used as a proxy for moving help."
+    },
+    "delivery": {
+      "value": 13.0,
+      "unit": "usd_per_hour",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed gross app-delivery pay of about 17 less about 4 for bike upkeep, phone data and waiting time."
+    },
+    "canRedemption": {
+      "value": 0.02,
+      "unit": "usd_per_container",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Arizona has no deposit law in the list at https://en.wikipedia.org/wiki/Container-deposit_legislation_in_the_United_States as read. Scrap aluminum assumed about 0.60 usd per pound at about 32 cans per pound."
+    }
+  },
+  "housing": {
+    "motelWeekly": {
+      "value": 420,
+      "unit": "usd_per_week",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed budget motel at about 60 per night with a weekly discount. No reliable weekly rate found."
+    },
+    "sharedRoom": {
+      "value": 750,
+      "unit": "usd_per_month",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed about half of the one-bedroom FMR (1493)."
+    },
+    "studio": {
+      "value": 1390,
+      "unit": "usd_per_month",
+      "sourceUrl": "https://apartmentcoverage.com/landlord-data/fair-market-rents/arizona/",
+      "sourceDate": "2026-10-01",
+      "isEstimate": false,
+      "note": "Reproduction of HUD FY2027 Fair Market Rents (effective 2026-10-01) on a third-party page. huduser.gov did not return content to scripted requests, so this was not checked against HUD itself."
+    },
+    "oneBedroom": {
+      "value": 1493,
+      "unit": "usd_per_month",
+      "sourceUrl": "https://apartmentcoverage.com/landlord-data/fair-market-rents/arizona/",
+      "sourceDate": "2026-10-01",
+      "isEstimate": false,
+      "note": "Reproduction of HUD FY2027 Fair Market Rents (effective 2026-10-01) on a third-party page. huduser.gov did not return content to scripted requests, so this was not checked against HUD itself."
+    },
+    "homePrice": {
+      "value": 300000,
+      "unit": "usd",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Entry-level condo, set below a metro median of roughly 450,000-470,000 seen only in search-result summaries."
+    }
+  },
+  "food": {
+    "groceriesWeek": {
+      "value": 73.9,
+      "unit": "usd_per_week",
+      "sourceUrl": "https://www.fna.usda.gov/sites/default/files/resource-files/CostofFoodNov2026Thrifty.pdf",
+      "sourceDate": "2026-11-01",
+      "isEstimate": false,
+      "note": "USDA Thrifty plan, U.S. average, male 20-50. USDA suggests adding 20% for a one-person household; not applied. Not city-specific."
+    },
+    "cheapMeal": {
+      "value": 9,
+      "unit": "usd_per_meal",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed price of a counter-service meal, scaled by local cost of living."
+    },
+    "restaurantMeal": {
+      "value": 20,
+      "unit": "usd_per_meal",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed price of a sit-down meal with tip, scaled by local cost of living."
+    }
+  },
+  "transport": {
+    "busFare": {
+      "value": 2.0,
+      "unit": "usd_per_ride",
+      "sourceUrl": "https://www.transit.wiki/Valley_Metro_fares",
+      "sourceDate": "2026-12-28",
+      "isEstimate": false,
+      "note": "Third-party wiki, undated; date is the day read. valleymetro.org refused the request."
+    },
+    "monthlyPass": {
+      "value": 64,
+      "unit": "usd_per_month",
+      "sourceUrl": "https://www.transit.wiki/Valley_Metro_fares",
+      "sourceDate": "2026-12-28",
+      "isEstimate": false,
+      "note": "Local 31-day price or cap. Third-party wiki, undated; date is the day read."
+    },
+    "usedBike": {
+      "value": 110,
+      "unit": "usd",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed second-hand basic bicycle."
+    }
+  },
+  "shelter": {
+    "beds": {
+      "value": 3660,
+      "unit": "count",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "71% (emergency shelter share) of 5,159 sheltered people in the 2026 Maricopa PIT report, https://maricopacoc.org/wp-content/uploads/2026/05/2026-Maricopa-CoC-PIT-Report.pdf. This is people sheltered county-wide, not a bed inventory."
+    },
+    "unsheltered": {
+      "value": 4366,
+      "unit": "count",
+      "sourceUrl": "https://maricopacoc.org/wp-content/uploads/2026/05/2026-Maricopa-CoC-PIT-Report.pdf",
+      "sourceDate": "2026-01-26",
+      "isEstimate": false,
+      "note": "Maricopa County, not the city alone."
+    }
+  },
+  "healthcare": {
+    "hospitalVisit": {
+      "value": 2300,
+      "unit": "usd",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed uninsured list price for a mid-severity emergency visit; no price file was opened."
+    },
+    "clinicVisit": {
+      "value": 40,
+      "unit": "usd",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed lowest sliding-scale tier at a community health center."
+    }
+  },
+  "tax": {
+    "stateIncome": {
+      "value": 1.98,
+      "unit": "percent",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Arizona flat 2.5% on 40,000 less an 8,350 standard deduction, both from https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/ (credits ignored)."
+    },
+    "localIncome": {
+      "value": 0,
+      "unit": "percent",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "No Phoenix city income tax assumed; not checked against a city page."
+    },
+    "sales": {
+      "value": 9.1,
+      "unit": "percent",
+      "sourceUrl": "https://zamp.com/sales-tax-calculator/phoenix-arizona",
+      "sourceDate": "2026-12-28",
+      "isEstimate": false,
+      "note": "Third-party calculator; combined state and local; date is the day read."
+    }
+  },
+  "climate": {
+    "summerHigh": {
+      "value": 106.5,
+      "unit": "degrees_f",
+      "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00023183&format=json&units=standard&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL",
+      "sourceDate": "2020-12-31",
+      "isEstimate": false,
+      "note": "NOAA 1991-2020 monthly normal, station USW00023183."
+    },
+    "winterLow": {
+      "value": 46.0,
+      "unit": "degrees_f",
+      "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00023183&format=json&units=standard&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL",
+      "sourceDate": "2020-12-31",
+      "isEstimate": false,
+      "note": "NOAA 1991-2020 monthly normal, station USW00023183."
+    }
+  },
+  "documents": {
+    "stateId": {
+      "value": 12,
+      "unit": "usd",
+      "sourceUrl": "https://arizonadriverguide.com/standard-arizona-id-cards-what-applying-at-mvd-costs/",
+      "sourceDate": "2026-11-01",
+      "isEstimate": false,
+      "note": "Third-party guide quoting ADOT as of November 2026; azdot.gov refused requests."
+    }
+  }
+}

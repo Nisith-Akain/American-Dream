@@ -1,0 +1,2298 @@
+[
+  {
+    "id": "odalys",
+    "name": "Odalys Ferreira",
+    "age": 44,
+    "pronouns": "she",
+    "role": "School custodian",
+    "blurb": "Has every key in the building and uses about five of them.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.9,
+      "ambition": 0.3,
+      "patience": 0.8
+    },
+    "start": {
+      "met": false,
+      "trust": 40,
+      "affection": 35,
+      "respect": 36,
+      "mood": 56
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "get the gym floor refinished before winter",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "got the floor done, and nobody is allowed on it in shoes",
+      "failed": "watched the floor money go to the roof again"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 14,
+        "to": 22,
+        "place": "school"
+      }
+    ],
+    "links": [
+      {
+        "to": "hyacinth",
+        "strength": 0.6
+      },
+      {
+        "to": "merle",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 1,
+      "top": 2,
+      "style": "bun"
+    }
+  },
+  {
+    "id": "hyacinth",
+    "name": "Hyacinth Obuya",
+    "age": 37,
+    "pronouns": "she",
+    "role": "School office secretary",
+    "blurb": "Knows which family is late on forms and never says so out loud.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.8,
+      "ambition": 0.5,
+      "patience": 0.9
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 34,
+      "mood": 58
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "finish a degree one evening class at a time",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "walked across a stage with their whole family yelling",
+      "failed": "dropped the term when the hours ran out"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 7,
+        "to": 16,
+        "place": "school"
+      }
+    ],
+    "links": [
+      {
+        "to": "odalys",
+        "strength": 0.6
+      },
+      {
+        "to": "wendell",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 4,
+      "hair": 0,
+      "top": 5,
+      "style": "short"
+    }
+  },
+  {
+    "id": "wendell",
+    "name": "Wendell Ashcombe",
+    "age": 61,
+    "pronouns": "he",
+    "role": "Court file clerk",
+    "blurb": "Thirty years of other people's worst days, filed by number.",
+    "traits": {
+      "generosity": 0.5,
+      "honesty": 1.0,
+      "ambition": 0.2,
+      "patience": 0.9
+    },
+    "start": {
+      "met": false,
+      "trust": 36,
+      "affection": 31,
+      "respect": 36,
+      "mood": 58
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "retire with every box in the basement labeled",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "labeled the last box and went for a long lunch",
+      "failed": "was told the basement will be scanned by someone else"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 8,
+        "to": 16,
+        "place": "courthouse"
+      }
+    ],
+    "links": [
+      {
+        "to": "perpetua",
+        "strength": 0.6
+      },
+      {
+        "to": "hyacinth",
+        "strength": 0.3
+      },
+      {
+        "to": "anselm",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 4,
+      "top": 1,
+      "style": "bald"
+    }
+  },
+  {
+    "id": "perpetua",
+    "name": "Perpetua Lindqvist",
+    "age": 29,
+    "pronouns": "she",
+    "role": "Courthouse entrance screener",
+    "blurb": "Looks into two thousand bags a week and has opinions about snacks.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.8,
+      "ambition": 0.7,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 32,
+      "mood": 52
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "pass the court officer exam",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "got sworn in wearing shoes polished three times",
+      "failed": "missed the cutoff by four points and pretended not to care"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 7,
+        "to": 15,
+        "place": "courthouse"
+      }
+    ],
+    "links": [
+      {
+        "to": "wendell",
+        "strength": 0.6
+      },
+      {
+        "to": "bram",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 2,
+      "top": 6,
+      "style": "long"
+    }
+  },
+  {
+    "id": "bram",
+    "name": "Bram Oduya",
+    "age": 52,
+    "pronouns": "he",
+    "role": "Fire district dispatcher",
+    "blurb": "The calm voice on the line, even when ordering lunch.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.9,
+      "ambition": 0.3,
+      "patience": 1.0
+    },
+    "start": {
+      "met": false,
+      "trust": 38,
+      "affection": 33,
+      "respect": 36,
+      "mood": 59
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "get a second dispatcher on the night shift",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "heard two voices on nights and slept properly",
+      "failed": "kept covering nights alone"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 7,
+        "to": 15,
+        "place": "fire_station"
+      }
+    ],
+    "links": [
+      {
+        "to": "sunniva",
+        "strength": 0.3
+      },
+      {
+        "to": "thandiwe",
+        "strength": 0.7
+      },
+      {
+        "to": "perpetua",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 5,
+      "hair": 0,
+      "top": 0,
+      "style": "short"
+    }
+  },
+  {
+    "id": "thandiwe",
+    "name": "Thandiwe Marsh",
+    "age": 33,
+    "pronouns": "she",
+    "role": "Firefighter",
+    "blurb": "Cooks for the whole shift and is scored on it without mercy.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.8,
+      "ambition": 0.7,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 40,
+      "affection": 35,
+      "respect": 32,
+      "mood": 52
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "make lieutenant",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "pinned on the bar and still cooked that night",
+      "failed": "was passed over and took a week to say so"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 8,
+        "to": 20,
+        "place": "fire_station"
+      }
+    ],
+    "links": [
+      {
+        "to": "bram",
+        "strength": 0.7
+      },
+      {
+        "to": "lucan",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 5,
+      "hair": 0,
+      "top": 7,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "fennimore",
+    "name": "Fennimore Quist",
+    "age": 48,
+    "pronouns": "he",
+    "role": "Pharmacy technician",
+    "blurb": "Counts twice, then counts again, and will not be hurried.",
+    "traits": {
+      "generosity": 0.5,
+      "honesty": 0.9,
+      "ambition": 0.4,
+      "patience": 0.9
+    },
+    "start": {
+      "met": false,
+      "trust": 36,
+      "affection": 31,
+      "respect": 35,
+      "mood": 58
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "open a free blood pressure table on Saturdays",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "ran the table all morning and sent three people to a doctor in time",
+      "failed": "could not get anyone to sign off on the table"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 18,
+        "place": "pharmacy"
+      }
+    ],
+    "links": [
+      {
+        "to": "delia",
+        "strength": 0.6
+      },
+      {
+        "to": "theo",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 3,
+      "top": 1,
+      "style": "short"
+    }
+  },
+  {
+    "id": "delia",
+    "name": "Delia Montrose",
+    "age": 24,
+    "pronouns": "she",
+    "role": "Pharmacy cashier",
+    "blurb": "Saving for something and changes what it is every month.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.7,
+      "ambition": 0.6,
+      "patience": 0.4
+    },
+    "start": {
+      "met": false,
+      "trust": 38,
+      "affection": 33,
+      "respect": 33,
+      "mood": 51
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "save enough to move out of a cousin's living room",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "got keys to a place with a door that shuts",
+      "failed": "lent the deposit to family and started over"
+    },
+    "schedule": [
+      {
+        "days": "weekend",
+        "from": 8,
+        "to": 18,
+        "place": "pharmacy"
+      }
+    ],
+    "links": [
+      {
+        "to": "fennimore",
+        "strength": 0.6
+      },
+      {
+        "to": "kit",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 5,
+      "top": 4,
+      "style": "curly"
+    }
+  },
+  {
+    "id": "augusto",
+    "name": "Augusto Belmiro",
+    "age": 57,
+    "pronouns": "he",
+    "role": "Laundromat owner",
+    "blurb": "Gives change, advice and the occasional lost sock to anyone who sits long enough.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.7,
+      "ambition": 0.3,
+      "patience": 0.8
+    },
+    "start": {
+      "met": false,
+      "trust": 40,
+      "affection": 35,
+      "respect": 36,
+      "mood": 56
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "replace the two dryers that eat quarters",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "plugged in two new dryers and watched them spin like a proud uncle",
+      "failed": "taped the signs back on the old dryers"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 7,
+        "to": 17,
+        "place": "laundromat"
+      }
+    ],
+    "links": [
+      {
+        "to": "nadine",
+        "strength": 0.6
+      },
+      {
+        "to": "marisol",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 4,
+      "top": 3,
+      "style": "bald"
+    }
+  },
+  {
+    "id": "nadine",
+    "name": "Nadine Okonkwo",
+    "age": 41,
+    "pronouns": "she",
+    "role": "Wash-and-fold worker",
+    "blurb": "Folds a fitted sheet perfectly and will not teach the trick for free.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.9,
+      "ambition": 0.5,
+      "patience": 0.7
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 34,
+      "mood": 55
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "start a pickup and delivery round of their own",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "bought a secondhand van and painted their name on it",
+      "failed": "put the van money into the month's bills"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 12,
+        "to": 20,
+        "place": "laundromat"
+      }
+    ],
+    "links": [
+      {
+        "to": "augusto",
+        "strength": 0.6
+      },
+      {
+        "to": "odalys",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 5,
+      "hair": 1,
+      "top": 6,
+      "style": "bun"
+    }
+  },
+  {
+    "id": "cosima",
+    "name": "Cosima Varga",
+    "age": 36,
+    "pronouns": "she",
+    "role": "Mail carrier",
+    "blurb": "Walks eleven miles a day and knows every dog by temperament.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.8,
+      "ambition": 0.4,
+      "patience": 0.6
+    },
+    "start": {
+      "met": false,
+      "trust": 38,
+      "affection": 33,
+      "respect": 35,
+      "mood": 53
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "get a route with fewer hills",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "got the flat route and a new pair of boots anyway",
+      "failed": "was told the flat route goes by seniority, again"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 7,
+        "to": 15,
+        "place": "post_office"
+      }
+    ],
+    "links": [
+      {
+        "to": "ignatius",
+        "strength": 0.6
+      },
+      {
+        "to": "rosalind",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 5,
+      "top": 0,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "ignatius",
+    "name": "Ignatius Boyle",
+    "age": 59,
+    "pronouns": "he",
+    "role": "Post office window clerk",
+    "blurb": "Has been asked for a pen forty thousand times.",
+    "traits": {
+      "generosity": 0.4,
+      "honesty": 0.9,
+      "ambition": 0.2,
+      "patience": 0.7
+    },
+    "start": {
+      "met": false,
+      "trust": 35,
+      "affection": 30,
+      "respect": 36,
+      "mood": 55
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "reach thirty years with a full pension",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "signed the pension papers with their own pen",
+      "failed": "heard the pension rules were changing and went very quiet"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 17,
+        "place": "post_office"
+      }
+    ],
+    "links": [
+      {
+        "to": "cosima",
+        "strength": 0.6
+      },
+      {
+        "to": "wendell",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 4,
+      "top": 2,
+      "style": "short"
+    }
+  },
+  {
+    "id": "rosalind",
+    "name": "Rosalind Achterberg",
+    "age": 27,
+    "pronouns": "she",
+    "role": "Gas station cashier",
+    "blurb": "Reads thick library books between customers and resents pump six.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.7,
+      "ambition": 0.8,
+      "patience": 0.4
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 32,
+      "mood": 51
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "finish writing a novel about a gas station",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "typed the last page at the counter and locked up smiling",
+      "failed": "deleted the middle third and has not looked since"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 14,
+        "to": 22,
+        "place": "gas_station"
+      }
+    ],
+    "links": [
+      {
+        "to": "tavi",
+        "strength": 0.6
+      },
+      {
+        "to": "cosima",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 2,
+      "top": 4,
+      "style": "long"
+    }
+  },
+  {
+    "id": "tavi",
+    "name": "Tavi Ramsund",
+    "age": 22,
+    "pronouns": "they",
+    "role": "Night cashier and student",
+    "blurb": "Studies behind bulletproof glass and feeds a cat that is not theirs.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.6,
+      "ambition": 0.6,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 40,
+      "affection": 35,
+      "respect": 33,
+      "mood": 52
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "pass chemistry on the third try",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "passed, barely, and bought the cat the good food",
+      "failed": "dropped the class before it could drop them"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 22,
+        "to": 24,
+        "place": "gas_station"
+      }
+    ],
+    "links": [
+      {
+        "to": "rosalind",
+        "strength": 0.6
+      },
+      {
+        "to": "kit",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 4,
+      "hair": 0,
+      "top": 5,
+      "style": "curly"
+    }
+  },
+  {
+    "id": "lucan",
+    "name": "Lucan Ferrante",
+    "age": 46,
+    "pronouns": "he",
+    "role": "Mechanic",
+    "blurb": "Diagnoses a car by ear and a driver by the floor of it.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.8,
+      "ambition": 0.4,
+      "patience": 0.6
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 35,
+      "mood": 53
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "buy the garage from the retiring owner",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "hung a new sign and kept the old one in the office",
+      "failed": "lost the garage to a buyer with cash"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 8,
+        "to": 17,
+        "place": "garage"
+      }
+    ],
+    "links": [
+      {
+        "to": "birdie",
+        "strength": 0.6
+      },
+      {
+        "to": "thandiwe",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 4,
+      "top": 7,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "birdie",
+    "name": "Birdie Alcantara",
+    "age": 31,
+    "pronouns": "she",
+    "role": "Service desk writer",
+    "blurb": "Translates between mechanics and customers, both of whom are upset.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.7,
+      "ambition": 0.7,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 38,
+      "affection": 33,
+      "respect": 32,
+      "mood": 52
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "get the shop's books onto something better than a shoebox",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "closed the month in one evening and framed the printout",
+      "failed": "found the shoebox had company"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 8,
+        "to": 17,
+        "place": "garage"
+      }
+    ],
+    "links": [
+      {
+        "to": "lucan",
+        "strength": 0.6
+      },
+      {
+        "to": "delia",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 1,
+      "top": 6,
+      "style": "bun"
+    }
+  },
+  {
+    "id": "casimir",
+    "name": "Casimir Nowak",
+    "age": 66,
+    "pronouns": "he",
+    "role": "Barber",
+    "blurb": "Forty years of the same haircut, performed with total conviction.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.7,
+      "ambition": 0.2,
+      "patience": 0.9
+    },
+    "start": {
+      "met": false,
+      "trust": 38,
+      "affection": 33,
+      "respect": 36,
+      "mood": 58
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "train someone good enough to hand over the chair",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "handed over the scissors and stayed to criticize",
+      "failed": "the apprentice left for a salon with music"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 9,
+        "to": 18,
+        "place": "barber"
+      }
+    ],
+    "links": [
+      {
+        "to": "quincy",
+        "strength": 0.7
+      },
+      {
+        "to": "augusto",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 4,
+      "top": 1,
+      "style": "short"
+    }
+  },
+  {
+    "id": "quincy",
+    "name": "Quincy Adebayo",
+    "age": 25,
+    "pronouns": "he",
+    "role": "Apprentice barber",
+    "blurb": "Draws lineups in a notebook and practices on a very patient friend.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.6,
+      "ambition": 0.8,
+      "patience": 0.3
+    },
+    "start": {
+      "met": false,
+      "trust": 40,
+      "affection": 35,
+      "respect": 32,
+      "mood": 49
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "win the neighborhood barber contest",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "took second and talks about it as first",
+      "failed": "froze with the clippers and withdrew"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 10,
+        "to": 19,
+        "place": "barber"
+      }
+    ],
+    "links": [
+      {
+        "to": "casimir",
+        "strength": 0.7
+      },
+      {
+        "to": "kit",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 5,
+      "hair": 0,
+      "top": 0,
+      "style": "curly"
+    }
+  },
+  {
+    "id": "winifred",
+    "name": "Winifred Ashby",
+    "age": 63,
+    "pronouns": "she",
+    "role": "Museum guide",
+    "blurb": "Retired teacher who cannot stop, and has stopped trying to.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.9,
+      "ambition": 0.3,
+      "patience": 0.8
+    },
+    "start": {
+      "met": false,
+      "trust": 40,
+      "affection": 35,
+      "respect": 36,
+      "mood": 56
+    },
+    "employed": false,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "record the neighborhood's oldest voices for the collection",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "opened a listening corner with a chair and headphones",
+      "failed": "ran out of batteries, funding and Saturdays"
+    },
+    "schedule": [
+      {
+        "days": "weekend",
+        "from": 9,
+        "to": 17,
+        "place": "museum"
+      }
+    ],
+    "links": [
+      {
+        "to": "lazlo",
+        "strength": 0.6
+      },
+      {
+        "to": "wendell",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 5,
+      "top": 2,
+      "style": "bun"
+    }
+  },
+  {
+    "id": "lazlo",
+    "name": "Lazlo Petrenko",
+    "age": 54,
+    "pronouns": "he",
+    "role": "Museum guard",
+    "blurb": "Has looked at one painting for six years and has theories.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.9,
+      "ambition": 0.2,
+      "patience": 1.0
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 36,
+      "mood": 59
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "have one of his own drawings shown in the local room",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "stood beside his drawing pretending to guard it",
+      "failed": "took the drawing back home in its bag"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 17,
+        "place": "museum"
+      }
+    ],
+    "links": [
+      {
+        "to": "winifred",
+        "strength": 0.6
+      },
+      {
+        "to": "perpetua",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 3,
+      "top": 4,
+      "style": "bald"
+    }
+  },
+  {
+    "id": "bettina",
+    "name": "Bettina Sorensen",
+    "age": 39,
+    "pronouns": "she",
+    "role": "Stadium food vendor",
+    "blurb": "Can throw a bag of peanuts thirty rows with a soft landing.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.7,
+      "ambition": 0.7,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 38,
+      "affection": 33,
+      "respect": 32,
+      "mood": 52
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "get her own food stand with a window",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "opened the window and sold out by the fifth inning",
+      "failed": "lost the lease spot to a chain cart"
+    },
+    "schedule": [
+      {
+        "days": "weekend",
+        "from": 12,
+        "to": 22,
+        "place": "stadium"
+      }
+    ],
+    "links": [
+      {
+        "to": "mack",
+        "strength": 0.6
+      },
+      {
+        "to": "kit",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 2,
+      "top": 3,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "mack",
+    "name": "Mack Teague",
+    "age": 50,
+    "pronouns": "he",
+    "role": "Grounds crew chief",
+    "blurb": "Speaks of grass the way other people speak of relatives.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.8,
+      "ambition": 0.4,
+      "patience": 0.7
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 35,
+      "mood": 55
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "keep the field alive through a season of concerts",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "saw the grass come back and stood there in silence",
+      "failed": "replaced the whole outfield with rolls"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 6,
+        "to": 14,
+        "place": "stadium"
+      }
+    ],
+    "links": [
+      {
+        "to": "bettina",
+        "strength": 0.6
+      },
+      {
+        "to": "lazlo",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 0,
+      "top": 5,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "zella",
+    "name": "Zella Marchetti",
+    "age": 34,
+    "pronouns": "she",
+    "role": "Door staff",
+    "blurb": "Has heard every story about being on the list.",
+    "traits": {
+      "generosity": 0.5,
+      "honesty": 0.8,
+      "ambition": 0.5,
+      "patience": 0.8
+    },
+    "start": {
+      "met": false,
+      "trust": 36,
+      "affection": 31,
+      "respect": 34,
+      "mood": 56
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "open a daytime self-defense class that is mostly about leaving",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "taught twelve people how to walk away, and they did",
+      "failed": "could not find a room that was affordable and had a floor"
+    },
+    "schedule": [
+      {
+        "days": "weekend",
+        "from": 18,
+        "to": 24,
+        "place": "nightclub"
+      }
+    ],
+    "links": [
+      {
+        "to": "idris",
+        "strength": 0.6
+      },
+      {
+        "to": "bettina",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 0,
+      "top": 0,
+      "style": "short"
+    }
+  },
+  {
+    "id": "idris",
+    "name": "Idris Kamara",
+    "age": 28,
+    "pronouns": "he",
+    "role": "Sound technician",
+    "blurb": "Wears earplugs religiously and tells everyone else to as well.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.7,
+      "ambition": 0.7,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 38,
+      "affection": 33,
+      "respect": 32,
+      "mood": 52
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "record a full album in the hours the club is dark",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "played the record through the big speakers, alone, twice",
+      "failed": "the files went with a dead laptop"
+    },
+    "schedule": [
+      {
+        "days": "weekend",
+        "from": 16,
+        "to": 24,
+        "place": "nightclub"
+      }
+    ],
+    "links": [
+      {
+        "to": "zella",
+        "strength": 0.6
+      },
+      {
+        "to": "ottilie",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 5,
+      "hair": 0,
+      "top": 1,
+      "style": "short"
+    }
+  },
+  {
+    "id": "ottilie",
+    "name": "Ottilie Brandvold",
+    "age": 43,
+    "pronouns": "she",
+    "role": "Radio host",
+    "blurb": "Takes late calls from the lonely and remembers their first names.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.8,
+      "ambition": 0.6,
+      "patience": 0.6
+    },
+    "start": {
+      "met": false,
+      "trust": 38,
+      "affection": 33,
+      "respect": 33,
+      "mood": 53
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "keep the late show on the air through the station's review",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "heard the show was renewed and played a very long song",
+      "failed": "was moved to Sunday at five in the morning"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 18,
+        "to": 23,
+        "place": "radio"
+      }
+    ],
+    "links": [
+      {
+        "to": "idris",
+        "strength": 0.5
+      },
+      {
+        "to": "linnea",
+        "strength": 0.6
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 4,
+      "top": 6,
+      "style": "long"
+    }
+  },
+  {
+    "id": "linnea",
+    "name": "Linnea Haugen",
+    "age": 26,
+    "pronouns": "she",
+    "role": "Station web developer",
+    "blurb": "Keeps a thirty-year-old transmitter log online through stubbornness.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.8,
+      "ambition": 0.8,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 32,
+      "mood": 52
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "move the station's archive off a failing drive",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "copied the last reel and slept with the backup under a pillow",
+      "failed": "the drive clicked its last with a third still on it"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 17,
+        "place": "radio"
+      }
+    ],
+    "links": [
+      {
+        "to": "ottilie",
+        "strength": 0.6
+      },
+      {
+        "to": "tavi",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 1,
+      "top": 4,
+      "style": "short"
+    }
+  },
+  {
+    "id": "merle",
+    "name": "Merle Dunaway",
+    "age": 55,
+    "pronouns": "they",
+    "role": "Farmer",
+    "blurb": "Sells at dawn, argues with weather and wins about half.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.8,
+      "ambition": 0.4,
+      "patience": 0.8
+    },
+    "start": {
+      "met": false,
+      "trust": 40,
+      "affection": 35,
+      "respect": 35,
+      "mood": 56
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "get through one season without the lower field flooding",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "harvested the lower field dry and threw a supper for it",
+      "failed": "watched the squash float"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 5,
+        "to": 18,
+        "place": "farm"
+      }
+    ],
+    "links": [
+      {
+        "to": "solomon",
+        "strength": 0.6
+      },
+      {
+        "to": "odalys",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 2,
+      "top": 3,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "solomon",
+    "name": "Solomon Achebe",
+    "age": 30,
+    "pronouns": "he",
+    "role": "Farm hand",
+    "blurb": "Sends money home on Fridays and sings badly and on purpose.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.7,
+      "ambition": 0.6,
+      "patience": 0.6
+    },
+    "start": {
+      "met": false,
+      "trust": 40,
+      "affection": 35,
+      "respect": 33,
+      "mood": 53
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "save for a plot of his own",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "signed for a quarter acre and walked its edges until dark",
+      "failed": "sent the savings home when the roof there gave way"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 5,
+        "to": 14,
+        "place": "farm"
+      }
+    ],
+    "links": [
+      {
+        "to": "merle",
+        "strength": 0.6
+      },
+      {
+        "to": "bettina",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 5,
+      "hair": 0,
+      "top": 2,
+      "style": "short"
+    }
+  },
+  {
+    "id": "kit",
+    "name": "Kit Morrow",
+    "age": 23,
+    "pronouns": "they",
+    "role": "Bus stop regular who sells phone chargers",
+    "blurb": "Sells cables, knows the timetable and trusts neither.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.5,
+      "ambition": 0.8,
+      "patience": 0.3
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 32,
+      "mood": 49
+    },
+    "employed": false,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "get a real market stall with a roof",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "hung a sign on the stall and stood under it in the rain",
+      "failed": "lost the stall fee and went back to the bench"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 8,
+        "to": 18,
+        "place": "bus_stop"
+      }
+    ],
+    "links": [
+      {
+        "to": "delia",
+        "strength": 0.5
+      },
+      {
+        "to": "quincy",
+        "strength": 0.5
+      },
+      {
+        "to": "tavi",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 5,
+      "top": 5,
+      "style": "curly"
+    }
+  },
+  {
+    "id": "thaddeus",
+    "name": "Thaddeus Greenlee",
+    "age": 70,
+    "pronouns": "he",
+    "role": "Retired dock worker",
+    "blurb": "Reads every newspaper and corrects them aloud, quietly.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.9,
+      "ambition": 0.2,
+      "patience": 0.9
+    },
+    "start": {
+      "met": false,
+      "trust": 40,
+      "affection": 35,
+      "respect": 36,
+      "mood": 58
+    },
+    "employed": false,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "finish writing down forty years on the docks for his grandchildren",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "handed each grandchild a stapled copy",
+      "failed": "the pages sat in a drawer under the takeout menus"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 10,
+        "to": 16,
+        "place": "library"
+      }
+    ],
+    "links": [
+      {
+        "to": "winifred",
+        "strength": 0.5
+      },
+      {
+        "to": "wendell",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 4,
+      "hair": 4,
+      "top": 4,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "paloma",
+    "name": "Paloma Iriarte",
+    "age": 32,
+    "pronouns": "she",
+    "role": "Hospital porter",
+    "blurb": "Pushes beds through corridors and keeps people talking on the way.",
+    "traits": {
+      "generosity": 0.9,
+      "honesty": 0.8,
+      "ambition": 0.4,
+      "patience": 0.7
+    },
+    "start": {
+      "met": false,
+      "trust": 41,
+      "affection": 36,
+      "respect": 35,
+      "mood": 55
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "move up to the night lead job",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "got the lead badge and kept pushing beds anyway",
+      "failed": "watched it go to someone from outside"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 7,
+        "to": 19,
+        "place": "hospital"
+      }
+    ],
+    "links": [
+      {
+        "to": "thaddeus",
+        "strength": 0.3
+      },
+      {
+        "to": "delia",
+        "strength": 0.4
+      },
+      {
+        "to": "theo",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 1,
+      "top": 1,
+      "style": "long"
+    }
+  },
+  {
+    "id": "sterling",
+    "name": "Sterling Voss",
+    "age": 58,
+    "pronouns": "he",
+    "role": "Used car salesperson",
+    "blurb": "Calls every car a creampuff, including the one with no door handle.",
+    "traits": {
+      "generosity": 0.3,
+      "honesty": 0.4,
+      "ambition": 0.8,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 34,
+      "affection": 29,
+      "respect": 32,
+      "mood": 52
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "win the lot's sales plaque after eleven years",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "hung the plaque where customers cannot miss it",
+      "failed": "was beaten by someone hired in spring"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 18,
+        "place": "car_lot"
+      }
+    ],
+    "links": [
+      {
+        "to": "mercy",
+        "strength": 0.6
+      },
+      {
+        "to": "lucan",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 3,
+      "top": 3,
+      "style": "short"
+    }
+  },
+  {
+    "id": "mercy",
+    "name": "Mercy Adomako",
+    "age": 35,
+    "pronouns": "she",
+    "role": "Car lot mechanic",
+    "blurb": "Fixes what Sterling describes, which is rarely what he sold.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.9,
+      "ambition": 0.6,
+      "patience": 0.6
+    },
+    "start": {
+      "met": false,
+      "trust": 38,
+      "affection": 33,
+      "respect": 33,
+      "mood": 53
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "get certified as a master technician",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "framed the certificate over the oil stain",
+      "failed": "the exam fee went to a tooth"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 8,
+        "to": 16,
+        "place": "car_lot"
+      }
+    ],
+    "links": [
+      {
+        "to": "sterling",
+        "strength": 0.5
+      },
+      {
+        "to": "lucan",
+        "strength": 0.6
+      }
+    ],
+    "look": {
+      "skin": 5,
+      "hair": 1,
+      "top": 7,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "juniper",
+    "name": "June Halloway",
+    "age": 47,
+    "pronouns": "she",
+    "role": "Gym owner's bookkeeper and coach",
+    "blurb": "Makes people stretch before they are allowed to complain.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.8,
+      "ambition": 0.6,
+      "patience": 0.7
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 33,
+      "mood": 55
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "start a free hour for older neighbors",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "had nine people over sixty doing squats to a brass band",
+      "failed": "the hour was booked over by paying classes"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 6,
+        "to": 14,
+        "place": "gym"
+      }
+    ],
+    "links": [
+      {
+        "to": "zella",
+        "strength": 0.5
+      },
+      {
+        "to": "paloma",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 3,
+      "top": 6,
+      "style": "bun"
+    }
+  },
+  {
+    "id": "amias",
+    "name": "Amias Fenwick",
+    "age": 33,
+    "pronouns": "he",
+    "role": "Bank teller",
+    "blurb": "Irons his name tag, if that were possible, and it turns out it is.",
+    "traits": {
+      "generosity": 0.5,
+      "honesty": 0.9,
+      "ambition": 0.6,
+      "patience": 0.8
+    },
+    "start": {
+      "met": false,
+      "trust": 36,
+      "affection": 31,
+      "respect": 33,
+      "mood": 56
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "make branch supervisor without becoming unbearable",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "moved to the desk with the chair that reclines",
+      "failed": "was told to be more of a salesperson"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 17,
+        "place": "bank"
+      }
+    ],
+    "links": [
+      {
+        "to": "mercy",
+        "strength": 0.3
+      },
+      {
+        "to": "hyacinth",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 2,
+      "top": 2,
+      "style": "short"
+    }
+  },
+  {
+    "id": "greer",
+    "name": "Greer Tamsin",
+    "age": 38,
+    "pronouns": "she",
+    "role": "Market fishmonger",
+    "blurb": "Loud, fair and first to notice who has not eaten.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.8,
+      "ambition": 0.6,
+      "patience": 0.4
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 33,
+      "mood": 51
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "pay off the cold case",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "made the last payment and kissed the glass",
+      "failed": "the compressor died two payments short"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 7,
+        "to": 15,
+        "place": "market"
+      }
+    ],
+    "links": [
+      {
+        "to": "kit",
+        "strength": 0.4
+      },
+      {
+        "to": "augusto",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 4,
+      "top": 4,
+      "style": "long"
+    }
+  },
+  {
+    "id": "ludmila",
+    "name": "Ludmila Hruska",
+    "age": 49,
+    "pronouns": "she",
+    "role": "Assembly line lead",
+    "blurb": "Can spot a crooked screw from across the floor.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.9,
+      "ambition": 0.4,
+      "patience": 0.6
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 35,
+      "mood": 53
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "get the line a proper break room",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "opened a room with two sofas and a kettle that works",
+      "failed": "the space became storage for pallets"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 6,
+        "to": 15,
+        "place": "factory"
+      }
+    ],
+    "links": [
+      {
+        "to": "cyprian",
+        "strength": 0.6
+      },
+      {
+        "to": "augusto",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 4,
+      "top": 0,
+      "style": "bun"
+    }
+  },
+  {
+    "id": "cyprian",
+    "name": "Cyprian Obi-Lange",
+    "age": 35,
+    "pronouns": "he",
+    "role": "Forklift trainer",
+    "blurb": "Reverses with great ceremony and insists on the beep.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.7,
+      "ambition": 0.6,
+      "patience": 0.7
+    },
+    "start": {
+      "met": false,
+      "trust": 40,
+      "affection": 35,
+      "respect": 33,
+      "mood": 55
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "qualify as a safety inspector",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "passed and immediately inspected his own kitchen",
+      "failed": "failed one section and will not say which"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 14,
+        "to": 22,
+        "place": "factory"
+      }
+    ],
+    "links": [
+      {
+        "to": "ludmila",
+        "strength": 0.6
+      },
+      {
+        "to": "stellan",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 5,
+      "hair": 0,
+      "top": 2,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "stellan",
+    "name": "Stellan Bergqvist",
+    "age": 55,
+    "pronouns": "he",
+    "role": "Crane operator",
+    "blurb": "Spends ten hours in a small box very high up, thinking.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.8,
+      "ambition": 0.3,
+      "patience": 0.9
+    },
+    "start": {
+      "met": false,
+      "trust": 37,
+      "affection": 32,
+      "respect": 36,
+      "mood": 58
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "build a small boat over the winters",
+      "pace": 3,
+      "risk": 0.05,
+      "achieved": "put it in the water and it floated, to general surprise",
+      "failed": "sold the hull to pay the roof"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 6,
+        "to": 16,
+        "place": "port"
+      }
+    ],
+    "links": [
+      {
+        "to": "cyprian",
+        "strength": 0.4
+      },
+      {
+        "to": "amaru",
+        "strength": 0.7
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 2,
+      "top": 3,
+      "style": "short"
+    }
+  },
+  {
+    "id": "amaru",
+    "name": "Amaru Quispe",
+    "age": 27,
+    "pronouns": "she",
+    "role": "Cargo records clerk",
+    "blurb": "Finds the missing container every time and is thanked for none of them.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.9,
+      "ambition": 0.8,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 38,
+      "affection": 33,
+      "respect": 32,
+      "mood": 52
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "get onto the planning desk",
+      "pace": 4,
+      "risk": 0.05,
+      "achieved": "moved upstairs to a window facing the water",
+      "failed": "trained the person who got the job"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 17,
+        "place": "port"
+      }
+    ],
+    "links": [
+      {
+        "to": "stellan",
+        "strength": 0.7
+      },
+      {
+        "to": "linnea",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 0,
+      "top": 6,
+      "style": "long"
+    }
+  }
+]

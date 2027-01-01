@@ -1,0 +1,116 @@
+[
+  {
+    "id": "ray_greet_1",
+    "npc": "ray",
+    "intent": "greet",
+    "conditions": [],
+    "text": "You're up. Fine. Stand there where I can count you."
+  },
+  {
+    "id": "ray_greet_2",
+    "npc": "ray",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Name. ...Right, {player}. I knew that."
+  },
+  {
+    "id": "ray_greet_3",
+    "npc": "ray",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Truck leaves when it leaves. That's five."
+  },
+  {
+    "id": "ray_greet_warm_1",
+    "npc": "ray",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "There's one I don't have to wake up. Get in front."
+  },
+  {
+    "id": "ray_greet_warm_2",
+    "npc": "ray",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "Coffee in the cab. Don't tell the others, they'll expect things."
+  },
+  {
+    "id": "ray_greet_cold_1",
+    "npc": "ray",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "No."
+  },
+  {
+    "id": "ray_greet_cold_2",
+    "npc": "ray",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "I've got enough people who might show up."
+  },
+  {
+    "id": "ray_chat_1",
+    "npc": "ray",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Guy yesterday brought sandals to a demo. Sandals."
+  },
+  {
+    "id": "ray_chat_2",
+    "npc": "ray",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I don't need strong. I need there at five and not on your phone."
+  },
+  {
+    "id": "ray_chat_3",
+    "npc": "ray",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The client wants it done Friday. He told me Friday. It's Friday."
+  },
+  {
+    "id": "ray_chat_4",
+    "npc": "ray",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Knee says rain. Knee's been right since the nineties."
+  },
+  {
+    "id": "ray_goal_1",
+    "npc": "ray",
+    "intent": "goal",
+    "conditions": [],
+    "text": "My own truck. Then nobody's brakes are a surprise to me."
+  },
+  {
+    "id": "ray_goal_2",
+    "npc": "ray",
+    "intent": "goal",
+    "conditions": [],
+    "text": "Truck fund's in a coffee can. The bank can want it all it likes."
+  },
+  {
+    "id": "ray_economy_1",
+    "npc": "ray",
+    "intent": "economy",
+    "conditions": [],
+    "text": "Slow year, I get forty men for six spots. Don't be the seventh."
+  },
+  {
+    "id": "ray_memory_no_show_1",
+    "npc": "ray",
+    "intent": "memory",
+    "memory": "no_show",
+    "conditions": [],
+    "text": "{month}. Truck left light. I don't forget a light truck."
+  },
+  {
+    "id": "ray_memory_showed_up_1",
+    "npc": "ray",
+    "intent": "memory",
+    "memory": "showed_up",
+    "conditions": [],
+    "text": "You got on the truck in {month} with no notice. Good."
+  }
+]

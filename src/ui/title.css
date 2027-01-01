@@ -1,0 +1,635 @@
+/* The start screen. Sizes of text are in rem, so that they follow the text size in Settings. */
+@font-face {
+  font-family: Overpass;
+  src: url('./fonts/overpass-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Press Start 2P';
+  src: url('./fonts/press-start-2p-latin-400-normal.woff2') format('woff2');
+  font-display: swap;
+}
+.title {
+  --night: #14121f;
+  --navy: #232650;
+  --blue: #2b3f86;
+  --cream: #fbf3d4;
+  --sun: #f9df83;
+  --gold: #f0a92e;
+  --road: #0b6b4a;
+  --road-edge: #0a5a3f;
+  --soft: #d3cfe4;
+  --faint: #6b6470;
+  --pixel: 'Press Start 2P', monospace;
+  position: relative;
+  overflow: clip;
+  min-height: 100dvh;
+  color: var(--cream);
+  background: var(--night);
+  font:
+    600 1rem/1.35 Overpass,
+    'Franklin Gothic Medium',
+    Arial,
+    sans-serif;
+}
+.title b {
+  font-weight: 700;
+}
+.title :focus-visible,
+.title label:has(input[type='radio']:focus-visible) {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+  box-shadow: none;
+}
+/* The label is what is pressed; the round button itself is only there for the keyboard. */
+.title input[type='radio'] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+.setup-street {
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+.setup {
+  --side: clamp(14.5rem, 19vw, 20rem);
+  position: relative;
+  display: grid;
+  grid-template: auto minmax(13rem, 1fr) auto auto auto / var(--side) minmax(0, 1fr) var(--side);
+  min-height: 100dvh;
+  padding: 0 clamp(1rem, 2.5vw, 3rem) clamp(0.75rem, 2.5vh, 1.75rem);
+}
+.setup > * {
+  min-width: 0;
+  transition: transform 0.6s cubic-bezier(0.6, 0, 0.8, 0.3);
+}
+
+/* The name of the game. */
+.setup h1 {
+  --o: max(3px, 0.0625em);
+  grid-column: 1 / -1;
+  display: grid;
+  justify-items: center;
+  padding-top: clamp(1rem, 3.4vh, 2.25rem);
+  color: var(--sun);
+  font: 400 min(5vw, 10vh) / 1.1 var(--pixel);
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-shadow:
+    var(--o) 0 var(--night),
+    calc(var(--o) * -1) 0 var(--night),
+    0 calc(var(--o) * -1) var(--night),
+    var(--o) calc(var(--o) * -1) var(--night),
+    calc(var(--o) * -1) calc(var(--o) * -1) var(--night),
+    calc(var(--o) * -1) var(--o) var(--night),
+    0 calc(var(--o) * 2.6) var(--night),
+    var(--o) calc(var(--o) * 2.6) var(--night),
+    calc(var(--o) * -1) calc(var(--o) * 2.6) var(--night);
+}
+.setup h1 span + span {
+  margin-top: 0.55em;
+  padding: 0.45em 0.8em 0.35em;
+  background: var(--blue);
+  border: max(3px, 0.1em) solid var(--night);
+  font-size: 0.42em;
+  line-height: 1;
+  text-shadow: none;
+}
+
+/* Cities: road signs on a post. */
+.setup-cities {
+  position: relative;
+  z-index: 1;
+  grid-area: 2 / 1;
+  align-self: center;
+  display: grid;
+  gap: 0.9rem;
+}
+.setup-cities::before {
+  content: '';
+  position: absolute;
+  top: -1rem;
+  left: calc(50% - 7px);
+  width: 14px;
+  height: 200vh;
+  background: #737b91;
+  border-inline: 3px solid var(--night);
+}
+.setup-cities label {
+  position: relative;
+  display: grid;
+  padding: 0.7rem 0.9rem 0.45rem;
+  color: #fff;
+  background: var(--road);
+  border: 3px solid #f4fff8;
+  border-radius: 9px;
+  outline: 4px solid var(--road-edge);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+.setup-cities label:hover {
+  background: #0d7552;
+}
+.setup-cities b {
+  font-size: 1.4rem;
+  line-height: 1.15;
+}
+.setup-cities .more {
+  display: none;
+  margin-top: 0.3rem;
+}
+.setup-cities label:has(:checked) {
+  color: var(--night);
+  background: var(--sun);
+  border-color: var(--night);
+  outline-color: var(--sun);
+}
+.setup-cities label:has(:checked) .more {
+  display: block;
+}
+.title .setup-cities label:has(:focus-visible) {
+  outline: 4px solid #fff;
+}
+
+/* The player on the bench. The street behind the side panels can be dragged too. */
+.setup-stage {
+  position: relative;
+  grid-area: 2 / 1 / 3 / -1;
+  touch-action: pan-y;
+  cursor: grab;
+}
+.setup-stage:active {
+  cursor: grabbing;
+}
+.setup-rider {
+  /* Large text on a small screen must not push the arrows off it. */
+  --u: min(1rem, 5.1vw);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+}
+.setup-rider::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: -7px;
+  border: 7px solid transparent;
+  border-top-color: var(--night);
+  border-bottom: 0;
+}
+.setup-name {
+  position: absolute;
+  bottom: 0;
+  left: calc(var(--u) * -5.4);
+  width: calc(var(--u) * 10.8);
+  height: calc(var(--u) * 2.75);
+  padding: 0.2rem 0.4rem 0;
+  color: var(--night);
+  background: var(--cream);
+  border: 4px solid var(--night);
+  border-radius: 0;
+  font-weight: 700;
+  text-align: center;
+}
+.title input::placeholder {
+  color: var(--faint);
+  opacity: 1;
+}
+.setup-look {
+  position: absolute;
+  bottom: 0;
+  display: grid;
+  place-items: center;
+  width: calc(var(--u) * 2.75);
+  height: calc(var(--u) * 2.75);
+  padding: 0;
+  background: var(--sun);
+  border: 4px solid var(--night);
+}
+.setup-look.left {
+  left: calc(var(--u) * -8.65);
+}
+.setup-look.right {
+  left: calc(var(--u) * 5.9);
+}
+.setup-look:hover {
+  background: #fff;
+}
+.setup-look::before {
+  content: '';
+  border: 8px solid transparent;
+  border-right: 11px solid var(--night);
+  border-left: 0;
+}
+.setup-look.right::before {
+  transform: scaleX(-1);
+}
+
+/* Who to be. Only the chosen one says more. */
+.setup-people {
+  position: relative;
+  z-index: 1;
+  grid-area: 2 / 3;
+  align-self: center;
+  padding: 0.9rem 0.4rem 0.4rem;
+  background: var(--night);
+}
+.setup-people p {
+  margin: 0 0.6rem 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+.setup-people label {
+  position: relative;
+  display: block;
+  min-height: 2.75rem;
+  padding: 0.7rem 0.6rem 0.4rem;
+  cursor: pointer;
+}
+.setup-people label:hover {
+  background: var(--navy);
+}
+.setup-people b {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.setup-people span {
+  display: none;
+  position: relative;
+  margin-top: 0.25rem;
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+.setup-people :is(.good, .bad) {
+  padding-left: 1rem;
+}
+.setup-people :is(.good, .bad)::before {
+  content: '+';
+  position: absolute;
+  left: 0;
+  font-weight: 800;
+}
+.setup-people .bad {
+  color: #8a2415;
+}
+.setup-people .bad::before {
+  content: '\2212';
+}
+.setup-people label:has(:checked) {
+  padding-bottom: 0.6rem;
+  color: var(--night);
+  background: var(--sun);
+}
+.setup-people label:has(:checked) b {
+  font-weight: 700;
+}
+.setup-people label:has(:checked) span {
+  display: block;
+}
+
+/* Everything that can be left alone, behind one button. */
+.setup-options {
+  position: relative;
+  z-index: 2;
+  grid-column: 1 / -1;
+  justify-self: center;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: 0.75rem 1.5rem;
+  max-width: 50rem;
+  margin-top: 0.75rem;
+  padding: 0.75rem 1.1rem;
+  background: var(--night);
+}
+.setup-options[hidden] {
+  display: none;
+}
+.setup-options :is(legend, .field > span, .setup-seed > span) {
+  display: block;
+  padding: 0;
+  margin-bottom: 0.25rem;
+  color: var(--soft);
+  font: inherit;
+  font-size: 0.9rem;
+}
+.setup-levels > div,
+.setup-seed > div {
+  display: flex;
+  height: 2.75rem;
+}
+.setup-levels label {
+  position: relative;
+  display: grid;
+  place-items: center;
+  margin-right: 3px;
+  padding: 0.2rem 0.95rem 0;
+  background: var(--navy);
+  cursor: pointer;
+}
+.setup-levels label:hover {
+  background: #30356c;
+}
+.setup-levels label:has(:checked) {
+  color: var(--night);
+  background: var(--sun);
+}
+.setup-hint,
+.title .start-with .panel-note {
+  margin: 0.4rem 0 0;
+  color: var(--soft);
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+.title .start-with {
+  grid-template-columns: 7.5rem auto;
+  gap: 0 1rem;
+}
+.title .start-with legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.title .field {
+  gap: 0;
+}
+.title .field.check {
+  gap: 0.6rem;
+  cursor: pointer;
+}
+.title :is(.field, .setup-seed) input[type='text'] {
+  width: 7.5rem;
+  height: 2.75rem;
+  padding: 0.2rem 0.6rem 0;
+  color: var(--night);
+  background: var(--cream);
+  border: 0;
+  border-radius: 0;
+  font-weight: 700;
+}
+.title .field input[type='checkbox'] {
+  width: 1.6rem;
+  height: 1.6rem;
+  margin: 0;
+  accent-color: var(--sun);
+}
+.setup-seed button {
+  padding: 0.2rem 0.75rem 0;
+  background: var(--blue);
+  border: 0;
+  border-left: 3px solid var(--night);
+}
+.setup-seed button:hover {
+  background: #3b53a8;
+}
+.setup-more {
+  display: flex;
+  flex: 1 1 100%;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+  font-weight: 400;
+}
+.setup-more .plain {
+  padding: 0;
+}
+.setup-more .plain:hover {
+  color: var(--sun);
+}
+.title .endings {
+  flex: 1 1 100%;
+}
+
+/* The way in. */
+.setup-go {
+  position: relative;
+  z-index: 2;
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 0.75rem;
+}
+.setup-go button {
+  min-height: 3.25rem;
+  padding: 0.25rem 1.25rem 0;
+  background: var(--night);
+  border: 0;
+  font-weight: 700;
+}
+.setup-go button:hover,
+.setup-go [aria-expanded='true'] {
+  background: var(--blue);
+}
+.setup-go .go {
+  min-height: 4rem;
+  padding-inline: 2.25rem;
+  color: var(--night);
+  background: var(--sun);
+  outline: 5px solid var(--night);
+  box-shadow: inset 0 -5px 0 var(--gold);
+  font-size: 1.4rem;
+}
+.title .setup-go .go:focus-visible {
+  outline: 5px solid #fff;
+  box-shadow: inset 0 -5px 0 var(--gold);
+}
+.setup-go .go:hover {
+  background: #fff0b0;
+}
+.setup-go .go:active {
+  box-shadow: none;
+  transform: translateY(2px);
+}
+.setup-note {
+  position: relative;
+  z-index: 2;
+  grid-column: 1 / -1;
+  justify-self: center;
+  margin-top: 0.75rem;
+  padding: 0.5rem 0.9rem 0.3rem;
+  background: var(--night);
+  font-size: 0.95rem;
+}
+
+/* Day one: the choices leave, and the sign comes down. */
+.setup-day {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 3;
+  display: grid;
+  justify-items: center;
+  padding: clamp(1.5rem, 8vh, 5.5rem) 1rem 0;
+  animation: day-one 0.7s 0.3s cubic-bezier(0.2, 0.9, 0.3, 1) backwards;
+}
+.setup-day[hidden] {
+  display: none;
+}
+@keyframes day-one {
+  from {
+    transform: translateY(-110%);
+  }
+}
+.setup-day div {
+  width: min(35rem, 100%);
+  text-align: center;
+  color: var(--sun);
+  background: var(--blue);
+  border: 6px solid var(--night);
+}
+.setup-day h2 {
+  padding: 1rem;
+  color: var(--night);
+  background: var(--sun);
+  font: 400 clamp(1.6rem, 5vw, 2.75rem) / 1 var(--pixel);
+}
+.setup-day p {
+  margin: 0.9rem 1rem;
+  font-size: 1.1rem;
+}
+.setup-day button {
+  min-height: 2.75rem;
+  margin-bottom: 1rem;
+  padding: 0.25rem 1.5rem 0;
+  color: var(--night);
+  background: var(--cream);
+  border: 0;
+  font-weight: 700;
+}
+.setting-off .setup {
+  visibility: hidden;
+  transition: visibility 0s 0.7s;
+}
+.setting-off :is(h1, .setup-note, .setup-go, .setup-options) {
+  transform: translateY(130%);
+}
+.setting-off .setup h1 {
+  transform: translateY(-130%);
+}
+.setting-off .setup-cities {
+  transform: translateX(-130%);
+}
+.setting-off .setup-people {
+  transform: translateX(130%);
+}
+.setting-off .setup-rider {
+  visibility: hidden;
+}
+
+/* A low window: everything a little closer together. */
+@media (min-width: 901px) and (max-height: 820px) {
+  .setup h1 {
+    padding-top: 1rem;
+    font-size: min(5vw, 8.6vh);
+  }
+  .setup-cities {
+    gap: 0.75rem;
+  }
+  .setup-cities label {
+    padding-block: 0.5rem 0.25rem;
+  }
+  .setup-cities b {
+    font-size: 1.25rem;
+  }
+  .setup-people {
+    padding-top: 0.6rem;
+  }
+  .setup-people p {
+    margin-bottom: 0.25rem;
+  }
+  .setup-people label {
+    min-height: 2.1rem;
+    padding-block: 0.45rem 0.2rem;
+  }
+  .setup-people b {
+    font-size: 1rem;
+  }
+  .setup-people span {
+    margin-top: 0.1rem;
+    font-size: 0.9rem;
+  }
+}
+/* A narrow one: one below the other, with the way in always in reach. */
+@media (max-width: 900px) {
+  .setup {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 0;
+  }
+  .setup h1 {
+    font-size: min(10.4vw, 4.75rem);
+    text-align: center;
+  }
+  .setup h1 span:first-child {
+    width: min-content;
+    line-height: 1.25;
+    white-space: normal;
+  }
+  .setup-cities {
+    align-self: stretch;
+    margin-top: 1.5rem;
+  }
+  .setup-cities::before {
+    height: calc(100% + 1rem);
+  }
+  .setup-stage {
+    flex: 1 0 17rem;
+  }
+  .setup-people,
+  .setup-options {
+    align-self: stretch;
+  }
+  .setup-note {
+    align-self: center;
+  }
+  .setup-go {
+    position: sticky;
+    bottom: 0;
+    order: 1;
+    gap: 0.5rem;
+    margin-inline: calc(clamp(1rem, 2.5vw, 3rem) * -1);
+    padding: 0.6rem 1rem;
+    background: var(--night);
+  }
+  .setup-go button {
+    flex: 1;
+    min-height: 2.75rem;
+    padding-inline: 0.5rem;
+    background: var(--navy);
+  }
+  .setup-go .go {
+    flex: 1 1 100%;
+    order: -1;
+    min-height: 3.25rem;
+    background: var(--sun);
+    outline: 0;
+    font-size: 1.25rem;
+  }
+  .setup-note {
+    margin-block: 0.75rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .title * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+.still .title * {
+  transition: none !important;
+  animation: none !important;
+}

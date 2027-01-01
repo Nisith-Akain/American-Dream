@@ -1,0 +1,99 @@
+[
+  {
+    "id": "hiring_fair",
+    "name": "Back a hiring fair",
+    "blurb": "Employers, folding tables and free pens. More openings, and a little more nerve in town.",
+    "cost": 18000,
+    "months": 4,
+    "reputation": 3,
+    "effects": {
+      "confidence": 0.25
+    },
+    "headline": "{name} pays for a hiring fair; three hundred chairs run out by nine"
+  },
+  {
+    "id": "small_loans",
+    "name": "Lend to small shops",
+    "blurb": "A fund for owners the banks turned down. Slumps get shorter and booms last longer.",
+    "cost": 45000,
+    "months": 6,
+    "reputation": 5,
+    "effects": {
+      "confidence": 0.4,
+      "wages": 0.002
+    },
+    "headline": "{name} opens a loan fund for small shops, forms fit on one page"
+  },
+  {
+    "id": "housing",
+    "name": "Build affordable flats",
+    "blurb": "More homes, and rents that give a little. Landlords send letters.",
+    "cost": 90000,
+    "months": 10,
+    "reputation": 8,
+    "effects": {
+      "rents": -0.022
+    },
+    "headline": "{name} breaks ground on affordable flats; landlords call it \"sudden\""
+  },
+  {
+    "id": "zoning",
+    "name": "Fight new building",
+    "blurb": "Fewer homes, so rents and house prices climb. Good if you own one.",
+    "cost": 40000,
+    "months": 8,
+    "reputation": -8,
+    "effects": {
+      "rents": 0.016
+    },
+    "headline": "Group backed by {name} says the skyline is \"finished, actually\""
+  },
+  {
+    "id": "wage_raise",
+    "name": "Campaign for higher pay",
+    "blurb": "Pay rises all over town. So does your own payroll.",
+    "cost": 35000,
+    "months": 6,
+    "reputation": 6,
+    "effects": {
+      "wages": 0.012
+    },
+    "headline": "{name} backs a pay raise for the city; other owners check their hearing"
+  },
+  {
+    "id": "wage_fight",
+    "name": "Lobby against a raise",
+    "blurb": "Pay slips behind prices. Your payroll shrinks, and people know why.",
+    "cost": 30000,
+    "months": 6,
+    "reputation": -7,
+    "effects": {
+      "wages": -0.01
+    },
+    "headline": "Think tank funded by {name} finds workers \"already quite happy\""
+  },
+  {
+    "id": "co_op",
+    "name": "Start a bulk-buying co-op",
+    "blurb": "Shops buy together and shelves get cheaper, for everyone.",
+    "cost": 50000,
+    "months": 6,
+    "reputation": 6,
+    "effects": {
+      "prices": -0.004
+    },
+    "headline": "Bulk-buying co-op started by {name} cuts prices; milk makes the news"
+  },
+  {
+    "id": "gloom",
+    "name": "Leak a gloomy forecast",
+    "blurb": "Frightened money sells cheap. Stores cost far less in a bad year, yours included.",
+    "cost": 60000,
+    "months": 3,
+    "reputation": -12,
+    "effects": {
+      "confidence": -0.6
+    },
+    "headline": "Anonymous forecast predicts the worst; its paper smells expensive"
+  }
+]

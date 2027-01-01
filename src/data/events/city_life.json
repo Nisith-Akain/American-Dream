@@ -1,0 +1,2476 @@
+[
+  {
+    "id": "dropped_wallet",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 5,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "A wallet on the pavement",
+    "text": "A fat brown wallet lies by the curb. There is a library card in it, and more cash than you have seen lately.",
+    "choices": [
+      {
+        "label": "Return it, cash and all",
+        "hint": "1 hour. Word gets around.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The owner counts nothing. They just hold it for a while, then tell the whole street.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "reputation",
+                "amount": 6
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Keep the cash, post the wallet",
+        "hint": "Money now. Someone may have seen.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It goes in the mailbox, lighter. You walk fast for a block.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 60,
+                "reason": "Cash from a found wallet"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              },
+              {
+                "type": "reputation",
+                "amount": -4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Leave it",
+        "hint": "Not your business.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You look back once from the corner.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flat_neighbor",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Somebody's bad morning",
+    "text": "A woman is trying to carry a mattress up the front steps alone, losing.",
+    "choices": [
+      {
+        "label": "Take the other end",
+        "hint": "1 hour of lifting.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Three flights later she knows your name, and so will her whole floor.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "reputation",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -4
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Wish her luck",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The mattress wins while you watch over your shoulder.",
+            "effects": [
+              {
+                "type": "reputation",
+                "amount": -1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "food_drive",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 80,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "A box by the door",
+    "text": "A food drive is short of hands and cans. A tired volunteer looks up hopefully.",
+    "choices": [
+      {
+        "label": "Give $15 of groceries",
+        "hint": "Costs $15. Quietly noticed.",
+        "conditions": [["money", ">=", 15]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "She writes your name on a list with a very small star.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -15,
+                "reason": "Food drive"
+              },
+              {
+                "type": "reputation",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $15."
+      },
+      {
+        "label": "Sort cans for two hours",
+        "hint": "2 hours, no money.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You learn that nobody wants the beets. You are asked back.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "reputation",
+                "amount": 5
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Keep walking",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You nod at the box as though you have already given.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "called_a_name",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 14,
+    "cooldownDays": 45,
+    "once": false,
+    "conditions": [["reputation", "<", 35]],
+    "npc": null,
+    "title": "They have heard of you",
+    "text": "Two people stop talking as you pass. One says, not quietly enough, \"That is the one.\"",
+    "choices": [
+      {
+        "label": "Stop and give your side",
+        "hint": "Could help. Could go badly.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "They listen, arms folded. One unfolds them.",
+            "effects": [
+              {
+                "type": "reputation",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It sounds worse out loud. They leave mid-sentence.",
+            "effects": [
+              {
+                "type": "reputation",
+                "amount": -2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Keep your head down",
+        "hint": "Free. It stings.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You take the long way for the rest of the week.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -7
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "good_name_favor",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 12,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [["reputation", ">=", 68]],
+    "npc": null,
+    "title": "Your name went ahead of you",
+    "text": "A shopkeeper you barely know waves you over. \"You are the one who helped with all that. Sit.\"",
+    "choices": [
+      {
+        "label": "Accept the meal",
+        "hint": "A plate and some company.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Rice, beans and a second helping you did not ask for.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 35
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ask if they know of any odd work",
+        "hint": "Money, maybe.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They have shelves that need moving, and pay in cash.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "money",
+                "amount": 45,
+                "reason": "Odd job from a friendly shopkeeper"
+              },
+              {
+                "type": "reputation",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "asked_to_vouch",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 120,
+    "once": false,
+    "conditions": [["reputation", ">=", 62]],
+    "npc": null,
+    "title": "Would you speak for them?",
+    "text": "A neighbor needs a character reference for a room. \"People listen to you,\" they say.",
+    "choices": [
+      {
+        "label": "Write an honest letter",
+        "hint": "1 hour.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You say only what you know. It turns out to be enough.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "reputation",
+                "amount": 3
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say you do not know them well enough",
+        "hint": "Honest too.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They nod and try the next door.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "community_cleanup",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 6,
+    "cooldownDays": 100,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Cleanup morning",
+    "text": "Orange bags, gloves in the wrong sizes and a coffee urn on a folding table.",
+    "choices": [
+      {
+        "label": "Pick up litter",
+        "hint": "3 hours. Seen by many.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You fill four bags and find one remote control. Several people learn your name.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "reputation",
+                "amount": 6
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -10
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Take a coffee and go",
+        "hint": "Free coffee.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The organizer watches the cup leave.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 3
+              },
+              {
+                "type": "reputation",
+                "amount": -2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lost_dog",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 6,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "A dog with a leash and no one",
+    "text": "A small dog trots up trailing its leash and sits on your foot.",
+    "choices": [
+      {
+        "label": "Find its person",
+        "hint": "2 hours of asking around.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A man comes running in one slipper. He insists on giving you something.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "money",
+                "amount": 20,
+                "reason": "Reward for a lost dog"
+              },
+              {
+                "type": "reputation",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Tie it outside a shop and tell them",
+        "hint": "Quick.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The clerk sighs and fills a bowl.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              },
+              {
+                "type": "reputation",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cut_the_line",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "The long queue",
+    "text": "The line for the bus pass window is forty deep. A gap opens near the front.",
+    "choices": [
+      {
+        "label": "Slip in",
+        "hint": "Saves an hour. Eyes will be on you.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You get your turn. A voice behind describes you accurately to the room.",
+            "effects": [
+              {
+                "type": "reputation",
+                "amount": -5
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Wait your turn",
+        "hint": "An hour, and nothing else.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "An old man shares his crossword. You get one answer.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "reputation",
+                "amount": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "parking_ticket",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 12,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [["car", "==", "own"]],
+    "npc": null,
+    "title": "Under the wiper",
+    "text": "A damp orange envelope is tucked under your wiper.",
+    "choices": [
+      {
+        "label": "Pay it now",
+        "hint": "Costs $45.",
+        "conditions": [["money", ">=", 45]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Done. You photograph the receipt from two angles.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -45,
+                "reason": "Parking ticket"
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $45."
+      },
+      {
+        "label": "Contest it",
+        "hint": "2 hours. You might win.",
+        "conditions": [["money", ">=", 60]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The sign was hidden by a branch. They let it go.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The branch is not a legal defense. Pay, plus a fee.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "money",
+                "amount": -60,
+                "reason": "Parking ticket and late fee"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $60."
+      },
+      {
+        "label": "Put it in the glove box",
+        "hint": "Free today.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It joins the dark. It will be heard from.",
+            "effects": [
+              {
+                "type": "schedule",
+                "event": "ticket_doubled",
+                "minDays": 15,
+                "maxDays": 30
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ticket_doubled",
+    "category": "economy",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "The envelope grew up",
+    "text": "A letter about an orange envelope you once met. The amount has doubled.",
+    "choices": [
+      {
+        "label": "Pay what you can",
+        "hint": "Takes what you have, up to $90.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It is finished, and it was expensive to finish.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -90,
+                "reason": "Overdue parking ticket"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "car_wont_start",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [["car", "==", "own"]],
+    "npc": null,
+    "title": "Click",
+    "text": "You turn the key. The car says click, and then nothing at all.",
+    "choices": [
+      {
+        "label": "Call a mechanic out",
+        "hint": "Costs $60. A real fix.",
+        "conditions": [["money", ">=", 60]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Battery terminal,\" says the mechanic, and has it running in ten minutes.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -60,
+                "reason": "Car repair"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $60."
+      },
+      {
+        "label": "Wiggle things until it starts",
+        "hint": "2 hours. Free, maybe.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "Something you wiggled was the right thing. Do not ask which.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -8
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "You walk, greasy and no wiser.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Leave it for today",
+        "hint": "You walk.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The bus is late and you have time to resent it.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              },
+              {
+                "type": "time",
+                "hours": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flat_tire",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 8,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [["car", "!=", "none"]],
+    "npc": null,
+    "title": "A soft corner",
+    "text": "The back tire is flat on one side only, which is the only side that counts.",
+    "choices": [
+      {
+        "label": "Change it yourself",
+        "hint": "1 hour. Dirty work.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Jack, nuts, spare, pride.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -15
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Pay for roadside help",
+        "hint": "Costs $35.",
+        "conditions": [["money", ">=", 35]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A cheerful stranger does it in six minutes.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -35,
+                "reason": "Roadside help"
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $35."
+      }
+    ]
+  },
+  {
+    "id": "lift_asked",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 40,
+    "once": false,
+    "conditions": [
+      ["car", "!=", "none"],
+      ["employed", "==", true]
+    ],
+    "npc": null,
+    "title": "Going my way?",
+    "text": "A coworker has missed the last bus and is eyeing your car.",
+    "choices": [
+      {
+        "label": "Drive them home",
+        "hint": "1 hour. A small kindness.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They talk all the way about their garden and thank you twice.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "reputation",
+                "amount": 3
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Charge for gas",
+        "hint": "A few dollars, less goodwill.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They count out coins without looking at you.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "money",
+                "amount": 8,
+                "reason": "Gas money"
+              },
+              {
+                "type": "reputation",
+                "amount": -2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say you have to be somewhere",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You drive away past them, at the bus stop.",
+            "effects": [
+              {
+                "type": "reputation",
+                "amount": -2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moving_favor",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 8,
+    "cooldownDays": 120,
+    "once": false,
+    "conditions": [["car", "==", "own"]],
+    "npc": null,
+    "title": "You have a car",
+    "text": "Someone you half know has discovered that you have a car, and that they have a sofa.",
+    "choices": [
+      {
+        "label": "Help move it",
+        "hint": "3 hours. They will remember.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The sofa does not fit. Then, at an angle of pure faith, it does.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "reputation",
+                "amount": 5
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -8
+              },
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say no",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Sure,\" they say, in the tone of a person making a list.",
+            "effects": [
+              {
+                "type": "reputation",
+                "amount": -1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ride_to_clinic",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 8,
+    "cooldownDays": 150,
+    "once": false,
+    "conditions": [["car", "==", "own"]],
+    "npc": null,
+    "title": "A knock, early",
+    "text": "An older neighbor has an appointment across town and no way there.",
+    "choices": [
+      {
+        "label": "Take them and wait",
+        "hint": "3 hours.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They hold the door handle the whole way and tell everyone you are family now.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "reputation",
+                "amount": 6
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Give them bus directions",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They write it down carefully, in very large letters.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gas_light",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [["car", "!=", "none"]],
+    "npc": null,
+    "title": "The little orange light",
+    "text": "The fuel light has been on since yesterday and you have been calling its bluff.",
+    "choices": [
+      {
+        "label": "Fill up properly",
+        "hint": "Costs $40.",
+        "conditions": [["money", ">=", 40]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The needle climbs like good news.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -40,
+                "reason": "Gas"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $40."
+      },
+      {
+        "label": "Put in five dollars",
+        "hint": "Costs $5.",
+        "conditions": [["money", ">=", 5]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The light goes off, unconvinced.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -5,
+                "reason": "Gas"
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $5."
+      },
+      {
+        "label": "Risk it",
+        "hint": "Free until it is not.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You coast in on fumes and a theory.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It stops on the hill. You push, and people watch.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -12
+              },
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "reputation",
+                "amount": -1
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stolen_car_look",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 15,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [["car", "==", "stolen"]],
+    "npc": null,
+    "title": "Somebody knows that car",
+    "text": "A man slows beside the car and reads the plate twice. He is taking out his phone.",
+    "choices": [
+      {
+        "label": "Leave it and walk away",
+        "hint": "You lose the ride, maybe not more.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You go around the corner without running. Running is loud.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Drive off now",
+        "hint": "He has seen your face.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You are gone before he dials. Your face stays with him.",
+            "effects": [
+              {
+                "type": "reputation",
+                "amount": -6
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -14
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "road_trip_ask",
+    "category": "luck",
+    "trigger": "random",
+    "weight": 6,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [["car", "==", "own"]],
+    "npc": null,
+    "title": "Two days to the coast",
+    "text": "A friend proposes a drive to see water. \"You drive, I will do sandwiches.\"",
+    "choices": [
+      {
+        "label": "Go",
+        "hint": "Costs $70 and a day. Worth a lot.",
+        "conditions": [["money", ">=", 70]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You see water. You mostly see each other.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -70,
+                "reason": "Gas for a day out"
+              },
+              {
+                "type": "time",
+                "hours": 12
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 20
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $70."
+      },
+      {
+        "label": "Not now",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The sandwiches happen anyway, at home.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "odalys_floor",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 150,
+    "once": false,
+    "conditions": [
+      ["npc.odalys.met", "==", true],
+      ["npc.odalys.gone", "==", false]
+    ],
+    "npc": "odalys",
+    "title": "Odalys needs hands",
+    "text": "\"Floor wax tonight,\" says Odalys. \"Two people can do it in three hours. One person cannot.\"",
+    "choices": [
+      {
+        "label": "Stay and help",
+        "hint": "3 hours.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You slide in your socks exactly once. She pretends not to see.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "relationship",
+                "npc": "odalys",
+                "trust": 8,
+                "affection": 6
+              },
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "You cannot tonight",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "She nods and rolls up her sleeves.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "odalys",
+                "trust": -2,
+                "affection": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wendell_box",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [
+      ["record", "!=", "none"],
+      ["npc.wendell.met", "==", true],
+      ["npc.wendell.gone", "==", false]
+    ],
+    "npc": "wendell",
+    "title": "A file with your name",
+    "text": "Wendell slides a folder across. \"Some of this is wrong,\" he says. \"You can ask to have it fixed. Most never do.\"",
+    "choices": [
+      {
+        "label": "Go through it and file the correction",
+        "hint": "2 hours.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Two forms and a stamp later, the record says what happened.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "relationship",
+                "npc": "wendell",
+                "trust": 5,
+                "affection": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Leave it",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The folder goes back on the pile.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bram_night",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [
+      ["npc.bram.met", "==", true],
+      ["npc.bram.gone", "==", false]
+    ],
+    "npc": "bram",
+    "title": "Bram looks tired",
+    "text": "Bram has been awake since yesterday and is looking for his own glasses, which are on his head.",
+    "choices": [
+      {
+        "label": "Bring him a hot meal",
+        "hint": "Costs $12.",
+        "conditions": [["money", ">=", 12]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "He eats it standing up and says nothing until it is gone.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -12,
+                "reason": "A meal for Bram"
+              },
+              {
+                "type": "relationship",
+                "npc": "bram",
+                "trust": 7,
+                "affection": 7
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $12."
+      },
+      {
+        "label": "Tell him about the glasses",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A long pause. \"Do not tell the engine crew.\"",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "bram",
+                "trust": 2,
+                "affection": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thandiwe_chili",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 120,
+    "once": false,
+    "conditions": [
+      ["npc.thandiwe.met", "==", true],
+      ["npc.thandiwe.gone", "==", false]
+    ],
+    "npc": "thandiwe",
+    "title": "Chili judgment",
+    "text": "Thandiwe holds out a spoon. The whole station is watching your face.",
+    "choices": [
+      {
+        "label": "Tell the truth",
+        "hint": "Risky.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Too much cumin.\" Silence. Then applause.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 15
+              },
+              {
+                "type": "relationship",
+                "npc": "thandiwe",
+                "trust": 6,
+                "affection": 4
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say it is perfect",
+        "hint": "Safe.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Somebody groans. You have made her impossible.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 15
+              },
+              {
+                "type": "relationship",
+                "npc": "thandiwe",
+                "trust": -2,
+                "affection": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "augusto_sock",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 100,
+    "once": false,
+    "conditions": [
+      ["npc.augusto.met", "==", true],
+      ["npc.augusto.gone", "==", false]
+    ],
+    "npc": "augusto",
+    "title": "The box of single socks",
+    "text": "Augusto is finally sorting the waiting room. He offers you first pick.",
+    "choices": [
+      {
+        "label": "Take warm pairs, roughly",
+        "hint": "Free socks.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "One is argyle and one is not. Both are dry.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": 8
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              },
+              {
+                "type": "relationship",
+                "npc": "augusto",
+                "trust": 3,
+                "affection": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Help match them",
+        "hint": "1 hour.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Fourteen marriages restored. He is moved.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "relationship",
+                "npc": "augusto",
+                "trust": 7,
+                "affection": 6
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cosima_dog",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 150,
+    "once": false,
+    "conditions": [
+      ["npc.cosima.met", "==", true],
+      ["npc.cosima.gone", "==", false]
+    ],
+    "npc": "cosima",
+    "title": "Cosima versus the corner",
+    "text": "\"He is out,\" Cosima says, looking at the corner. \"Walk on the dog side for me?\"",
+    "choices": [
+      {
+        "label": "Walk on the dog side",
+        "hint": "A little nerve.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 3,
+            "text": "The dog considers you and finds you acceptable.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "cosima",
+                "trust": 6,
+                "affection": 5
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The dog disagrees. Your sleeve pays.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -5
+              },
+              {
+                "type": "relationship",
+                "npc": "cosima",
+                "trust": 8,
+                "affection": 7
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Suggest the other street",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It adds ten minutes and subtracts one dog.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "cosima",
+                "trust": 1,
+                "affection": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rosalind_pages",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [
+      ["npc.rosalind.met", "==", true],
+      ["npc.rosalind.gone", "==", false]
+    ],
+    "npc": "rosalind",
+    "title": "Chapter nine",
+    "text": "Rosalind pushes a stack of receipt paper at you. \"Be honest. Gently honest.\"",
+    "choices": [
+      {
+        "label": "Read it all",
+        "hint": "2 hours.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It is good, actually. You say which part, and she writes that down.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "relationship",
+                "npc": "rosalind",
+                "trust": 9,
+                "affection": 6
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Read the first page",
+        "hint": "Quick.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Great opening,\" you say. She knows.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "rosalind",
+                "trust": -2,
+                "affection": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lucan_teach",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [
+      ["npc.lucan.met", "==", true],
+      ["npc.lucan.gone", "==", false]
+    ],
+    "npc": "lucan",
+    "title": "Hold the light",
+    "text": "\"Hold the light and watch,\" says Lucan. \"You might learn to not be robbed by people like me.\"",
+    "choices": [
+      {
+        "label": "Hold the light",
+        "hint": "2 hours. Useful.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You now know what a serpentine belt is for, and resent it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 4
+              },
+              {
+                "type": "relationship",
+                "npc": "lucan",
+                "trust": 6,
+                "affection": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Another time",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"They all say that,\" he tells the engine.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "casimir_cut",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 80,
+    "once": false,
+    "conditions": [
+      ["npc.casimir.met", "==", true],
+      ["npc.casimir.gone", "==", false]
+    ],
+    "npc": "casimir",
+    "title": "On the house",
+    "text": "Casimir has a cancellation and looks at your hair with professional sorrow.",
+    "choices": [
+      {
+        "label": "Sit down",
+        "hint": "Free. You will look sharp.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Thirty minutes of opinions and a very good haircut.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": 20
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "relationship",
+                "npc": "casimir",
+                "trust": 4,
+                "affection": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Keep your hair",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"On your own head be it,\" he says, pleased with himself.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "winifred_tape",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 365,
+    "once": true,
+    "conditions": [
+      ["npc.winifred.met", "==", true],
+      ["npc.winifred.gone", "==", false]
+    ],
+    "npc": "winifred",
+    "title": "Say something for the archive",
+    "text": "Winifred sets down a recorder. \"You came here with nothing, or near it. Tell it.\"",
+    "choices": [
+      {
+        "label": "Tell it",
+        "hint": "1 hour.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You hear yourself say a thing you had not known you thought.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 12
+              },
+              {
+                "type": "reputation",
+                "amount": 3
+              },
+              {
+                "type": "relationship",
+                "npc": "winifred",
+                "trust": 8,
+                "affection": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Not yet",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"It will keep,\" she says. \"I may not. Come soon.\"",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mack_grass",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 120,
+    "once": false,
+    "conditions": [
+      ["npc.mack.met", "==", true],
+      ["npc.mack.gone", "==", false]
+    ],
+    "npc": "mack",
+    "title": "Sod night",
+    "text": "A concert tore up the outfield and Mack has until morning.",
+    "choices": [
+      {
+        "label": "Help lay turf",
+        "hint": "6 hours. Paid cash.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "At dawn it looks like nothing happened, which is the whole point.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 6
+              },
+              {
+                "type": "money",
+                "amount": 90,
+                "reason": "Night laying turf"
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -20
+              },
+              {
+                "type": "relationship",
+                "npc": "mack",
+                "trust": 6,
+                "affection": 4
+              },
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "You need the sleep",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "He waves you off without looking up from the ground.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ottilie_call",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 100,
+    "once": false,
+    "conditions": [
+      ["npc.ottilie.met", "==", true],
+      ["npc.ottilie.gone", "==", false]
+    ],
+    "npc": "ottilie",
+    "title": "The two o'clock line",
+    "text": "Ottilie covers the microphone. \"Nobody is calling. Will you? Say anything.\"",
+    "choices": [
+      {
+        "label": "Call in",
+        "hint": "A bit of courage.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You talk about breakfast. Three other people call to disagree.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "ottilie",
+                "trust": 8,
+                "affection": 6
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Just listen",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "She plays a song with your walk home in it.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "farm_flood",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [
+      ["npc.merle.met", "==", true],
+      ["npc.merle.gone", "==", false]
+    ],
+    "npc": "merle",
+    "title": "Water in the lower field",
+    "text": "The ditch is losing. Merle is out there in boots that have given up.",
+    "choices": [
+      {
+        "label": "Grab a shovel",
+        "hint": "4 hours in mud.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The water goes where you send it, mostly. Merle loads your arms with squash.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 30
+              },
+              {
+                "type": "relationship",
+                "npc": "merle",
+                "trust": 10,
+                "affection": 6
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -30
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Call a neighbor for them",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Help arrives late and is better than no help.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "merle",
+                "trust": 2,
+                "affection": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kit_stall",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [
+      ["npc.kit.met", "==", true],
+      ["npc.kit.gone", "==", false]
+    ],
+    "npc": "kit",
+    "title": "Mind the stall",
+    "text": "\"Ten minutes,\" says Kit, already leaving. \"Cables are five, chargers eight, nothing is returnable.\"",
+    "choices": [
+      {
+        "label": "Mind it honestly",
+        "hint": "1 hour.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You sell three cables. Kit counts, blinks and splits it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "money",
+                "amount": 9,
+                "reason": "Share of stall sales"
+              },
+              {
+                "type": "relationship",
+                "npc": "kit",
+                "trust": 7,
+                "affection": 5
+              },
+              {
+                "type": "skill",
+                "skill": "service",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say you cannot",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Kit zips everything into the bag with a tragic noise.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thaddeus_pages",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 120,
+    "once": false,
+    "conditions": [
+      ["npc.thaddeus.met", "==", true],
+      ["npc.thaddeus.gone", "==", false]
+    ],
+    "npc": "thaddeus",
+    "title": "Forty years, typed by hand",
+    "text": "Thaddeus cannot work the library computer and will not admit it.",
+    "choices": [
+      {
+        "label": "Type while he talks",
+        "hint": "3 hours.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A strike, a fire and a banana come to eleven pages. He reads them twice.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              },
+              {
+                "type": "relationship",
+                "npc": "thaddeus",
+                "trust": 10,
+                "affection": 8
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Show him the shift key and go",
+        "hint": "Quick.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"I knew that,\" says Thaddeus.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "thaddeus",
+                "trust": 1,
+                "affection": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "amaru_crate",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 120,
+    "once": false,
+    "conditions": [
+      ["npc.amaru.met", "==", true],
+      ["npc.amaru.gone", "==", false]
+    ],
+    "npc": "amaru",
+    "title": "One container short",
+    "text": "Amaru has lost a container and has until five. \"Fresh eyes. Read me these numbers.\"",
+    "choices": [
+      {
+        "label": "Read numbers",
+        "hint": "2 hours.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Two digits were swapped. She looks at you as if you parted the sea.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "relationship",
+                "npc": "amaru",
+                "trust": 8,
+                "affection": 5
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Wish her luck",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "She does not hear it.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sterling_deal",
+    "category": "npc",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [
+      ["npc.sterling.met", "==", true],
+      ["npc.sterling.gone", "==", false]
+    ],
+    "npc": "sterling",
+    "title": "A creampuff, just for you",
+    "text": "\"One careful owner,\" says Sterling, patting a hood that moves when patted. \"Leave a deposit, hold it for you.\"",
+    "choices": [
+      {
+        "label": "Ask Mercy first",
+        "hint": "Free. Wise.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Mercy shakes her head from under another car and mouths the word \"frame.\"",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "mercy",
+                "trust": 5,
+                "affection": 3
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Leave $50 to hold it",
+        "hint": "Costs $50.",
+        "conditions": [["money", ">=", 50]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The deposit turns out to be a \"consideration fee,\" which is not returned.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -50,
+                "reason": "Lost deposit at the car lot"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              },
+              {
+                "type": "relationship",
+                "npc": "sterling",
+                "trust": 3,
+                "affection": 2
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $50."
+      }
+    ]
+  }
+]

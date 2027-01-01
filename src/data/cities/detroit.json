@@ -1,0 +1,442 @@
+{
+  "id": "detroit",
+  "name": "Detroit",
+  "state": "MI",
+  "blurb": "A cold-winter city with cheap houses, a resident income tax and a 10-cent can deposit.",
+  "minimumWage": {
+    "value": 13.73,
+    "unit": "usd_per_hour",
+    "sourceUrl": "https://www.dol.gov/agencies/whd/minimum-wage/state",
+    "sourceDate": "2026-01-01",
+    "isEstimate": false,
+    "note": "Michigan rate. The same page says it rises to 15.00 on 2027-01-01."
+  },
+  "wages": {
+    "dishwasher": {
+      "value": 16.51,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001982000000035902108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM001982000000035902108."
+    },
+    "line_cook": {
+      "value": 17.98,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001982000000035201408",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM001982000000035201408."
+    },
+    "kitchen_manager": {
+      "value": 29.36,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001982000000011905108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM001982000000011905108."
+    },
+    "laborer": {
+      "value": 27.61,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001982000000047206108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM001982000000047206108."
+    },
+    "trades_apprentice": {
+      "value": 21.51,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001982000000047301308",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM001982000000047301308."
+    },
+    "electrician": {
+      "value": 39.42,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001982000000047211108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM001982000000047211108."
+    },
+    "office_clerk": {
+      "value": 22.02,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001982000000043906108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM001982000000043906108."
+    },
+    "bookkeeper": {
+      "value": 24.75,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001982000000043303108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM001982000000043303108."
+    },
+    "operations_manager": {
+      "value": 50.01,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001982000000011102108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM001982000000011102108."
+    },
+    "home_health_aide": {
+      "value": 16.89,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001982000000031112008",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM001982000000031112008. SOC 31-1120 covers home health and personal care aides."
+    },
+    "nursing_assistant": {
+      "value": 19.18,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001982000000031113108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM001982000000031113108."
+    },
+    "licensed_practical_nurse": {
+      "value": 33.32,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001982000000029206108",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM001982000000029206108."
+    },
+    "retail_salesperson": {
+      "value": 16.89,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/41-2031.00?zip=48226",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Detroit-Warren-Dearborn, MI, SOC 41-2031 (Retail Salespersons), as republished by O*NET Online."
+    },
+    "stock_clerk": {
+      "value": 17.66,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/53-7065.00?zip=48226",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Detroit-Warren-Dearborn, MI, SOC 53-7065 (Stockers and Order Fillers), as republished by O*NET Online."
+    },
+    "retail_supervisor": {
+      "value": 23.21,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/41-1011.00?zip=48226",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Detroit-Warren-Dearborn, MI, SOC 41-1011 (First-Line Supervisors of Retail Sales Workers), as republished by O*NET Online."
+    },
+    "warehouse_worker": {
+      "value": 19.39,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/53-7062.00?zip=48226",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Detroit-Warren-Dearborn, MI, SOC 53-7062 (Laborers and Freight, Stock, and Material Movers, Hand), as republished by O*NET Online."
+    },
+    "delivery_driver": {
+      "value": 21.25,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/53-3033.00?zip=48226",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Detroit-Warren-Dearborn, MI, SOC 53-3033 (Light Truck Drivers), as republished by O*NET Online."
+    },
+    "hotel_desk_clerk": {
+      "value": 16.51,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/43-4081.00?zip=48226",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Detroit-Warren-Dearborn, MI, SOC 43-4081 (Hotel, Motel, and Resort Desk Clerks), as republished by O*NET Online."
+    },
+    "lodging_manager": {
+      "value": 28.35,
+      "unit": "usd_per_hour",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Estimate: no Detroit metro figure is published. This is the Michigan statewide median (OEWS May 2025), read at https://www.onetonline.org/link/localwages/11-9081.00?zip=48226."
+    },
+    "barista": {
+      "value": 14.23,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/35-3023.00?zip=48226",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Detroit-Warren-Dearborn, MI, SOC 35-3023 (Fast Food and Counter Workers), as republished by O*NET Online. Baristas are part of this group."
+    },
+    "security_guard": {
+      "value": 17.81,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/33-9032.00?zip=48226",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Detroit-Warren-Dearborn, MI, SOC 33-9032 (Security Guards), as republished by O*NET Online."
+    },
+    "registered_nurse": {
+      "value": 46.77,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/29-1141.00?zip=48226",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Detroit-Warren-Dearborn, MI, SOC 29-1141 (Registered Nurses), as republished by O*NET Online."
+    },
+    "it_support": {
+      "value": 28.38,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/15-1232.00?zip=48226",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Detroit-Warren-Dearborn, MI, SOC 15-1232 (Computer User Support Specialists), as republished by O*NET Online."
+    },
+    "software_developer": {
+      "value": 62.87,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/15-1252.00?zip=48226",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Detroit-Warren-Dearborn, MI, SOC 15-1252 (Software Developers), as republished by O*NET Online."
+    },
+    "real_estate_agent": {
+      "value": 27.45,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://www.onetonline.org/link/localwages/41-9022.00?zip=48226",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, Detroit-Warren-Dearborn, MI, SOC 41-9022 (Real Estate Sales Agents), as republished by O*NET Online."
+    },
+    "teaching_assistant": {
+      "value": 17.04,
+      "unit": "usd_per_hour",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Estimate: BLS publishes only an annual figure for teaching assistants. Detroit-Warren-Dearborn, MI annual median $35,450 (OEWS May 2025, SOC 25-9045, read at https://www.onetonline.org/link/localwages/25-9042.00?zip=48226) divided by 2080. Real hourly pay is likely higher, as most work a school year."
+    }
+  },
+  "gigs": {
+    "dayLabor": {
+      "value": 14.0,
+      "unit": "usd_per_hour",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Set just above the Michigan minimum wage of 13.73; day-labor pay is not published."
+    },
+    "movingHelp": {
+      "value": 19.39,
+      "unit": "usd_per_hour",
+      "sourceUrl": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUM001982000000053706208",
+      "sourceDate": "2025-05-01",
+      "isEstimate": false,
+      "note": "BLS OEWS May 2025 median hourly wage, metro area, series OEUM001982000000053706208. Laborers and material movers, used as a proxy for moving help."
+    },
+    "delivery": {
+      "value": 12.0,
+      "unit": "usd_per_hour",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed gross app-delivery pay of about 16 less about 4 for bike upkeep, phone data and waiting time."
+    },
+    "canRedemption": {
+      "value": 0.1,
+      "unit": "usd_per_container",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Container-deposit_legislation_in_the_United_States",
+      "sourceDate": "2026-12-28",
+      "isEstimate": false,
+      "note": "Michigan Beverage Container Act deposit as listed on Wikipedia; michigan.gov refused requests; date is the day read."
+    }
+  },
+  "housing": {
+    "motelWeekly": {
+      "value": 385,
+      "unit": "usd_per_week",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed budget motel at about 55 per night. One listing at 175 per week appeared only in a search summary."
+    },
+    "sharedRoom": {
+      "value": 550,
+      "unit": "usd_per_month",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed about half of the one-bedroom FMR (1167)."
+    },
+    "studio": {
+      "value": 1047,
+      "unit": "usd_per_month",
+      "sourceUrl": "https://apartmentcoverage.com/landlord-data/fair-market-rents/michigan/",
+      "sourceDate": "2026-10-01",
+      "isEstimate": false,
+      "note": "Reproduction of HUD FY2027 Fair Market Rents (effective 2026-10-01) on a third-party page. huduser.gov did not return content to scripted requests, so this was not checked against HUD itself."
+    },
+    "oneBedroom": {
+      "value": 1167,
+      "unit": "usd_per_month",
+      "sourceUrl": "https://apartmentcoverage.com/landlord-data/fair-market-rents/michigan/",
+      "sourceDate": "2026-10-01",
+      "isEstimate": false,
+      "note": "Reproduction of HUD FY2027 Fair Market Rents (effective 2026-10-01) on a third-party page. huduser.gov did not return content to scripted requests, so this was not checked against HUD itself."
+    },
+    "homePrice": {
+      "value": 85000,
+      "unit": "usd",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Entry-level city house, near a Detroit home value index of about 75,000 seen only in a search-result summary."
+    }
+  },
+  "food": {
+    "groceriesWeek": {
+      "value": 73.9,
+      "unit": "usd_per_week",
+      "sourceUrl": "https://www.fna.usda.gov/sites/default/files/resource-files/CostofFoodNov2026Thrifty.pdf",
+      "sourceDate": "2026-11-01",
+      "isEstimate": false,
+      "note": "USDA Thrifty plan, U.S. average, male 20-50. USDA suggests adding 20% for a one-person household; not applied. Not city-specific."
+    },
+    "cheapMeal": {
+      "value": 8,
+      "unit": "usd_per_meal",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed price of a counter-service meal, scaled by local cost of living."
+    },
+    "restaurantMeal": {
+      "value": 18,
+      "unit": "usd_per_meal",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed price of a sit-down meal with tip, scaled by local cost of living."
+    }
+  },
+  "transport": {
+    "busFare": {
+      "value": 2.0,
+      "unit": "usd_per_ride",
+      "sourceUrl": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-07/2026%20Fares.png",
+      "sourceDate": "2026-07-01",
+      "isEstimate": false,
+      "note": "4-hour Dart pass, full fare. Date taken from the 2026-07 upload path."
+    },
+    "monthlyPass": {
+      "value": 50,
+      "unit": "usd_per_month",
+      "sourceUrl": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-07/2026%20Fares.png",
+      "sourceDate": "2026-07-01",
+      "isEstimate": false,
+      "note": "31-day DDOT pass; the regional Dart pass is 70. Date taken from the 2026-07 upload path."
+    },
+    "usedBike": {
+      "value": 90,
+      "unit": "usd",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed second-hand basic bicycle."
+    }
+  },
+  "shelter": {
+    "beds": {
+      "value": 1476,
+      "unit": "count",
+      "sourceUrl": "https://www.handetroit.org/s/2026-DETROIT-COC-HIC-SUMMARY-W-CHRONIC-DETAIL.pdf",
+      "sourceDate": "2026-01-28",
+      "isEstimate": false,
+      "note": "2026 year-round emergency shelter beds (single 868, family 608); Detroit, Hamtramck and Highland Park."
+    },
+    "unsheltered": {
+      "value": 181,
+      "unit": "count",
+      "sourceUrl": "https://www.handetroit.org/s/2026-Detailed-PIT-Report-Final.pdf",
+      "sourceDate": "2026-01-28",
+      "isEstimate": false,
+      "note": "Persons in households without children; the other household types show 0 unsheltered. Detroit, Hamtramck and Highland Park."
+    }
+  },
+  "healthcare": {
+    "hospitalVisit": {
+      "value": 2000,
+      "unit": "usd",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed uninsured list price for a mid-severity emergency visit; no price file was opened."
+    },
+    "clinicVisit": {
+      "value": 35,
+      "unit": "usd",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Assumed lowest sliding-scale tier at a community health center."
+    }
+  },
+  "tax": {
+    "stateIncome": {
+      "value": 3.62,
+      "unit": "percent",
+      "sourceUrl": null,
+      "sourceDate": null,
+      "isEstimate": true,
+      "note": "Michigan flat 4.25% on 40,000 less a 5,900 personal exemption, both from https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/ (credits ignored)."
+    },
+    "localIncome": {
+      "value": 2.4,
+      "unit": "percent",
+      "sourceUrl": "https://www.villairefinancial.com/money-insights/michigan-cities-with-income-tax",
+      "sourceDate": "2026-12-28",
+      "isEstimate": false,
+      "note": "Detroit resident rate, statutory, before exemptions. Third-party page; date is the day read."
+    },
+    "sales": {
+      "value": 6.0,
+      "unit": "percent",
+      "sourceUrl": "https://taxfoundation.org/data/all/state/sales-tax-rates/",
+      "sourceDate": "2026-01-01",
+      "isEstimate": false,
+      "note": "Michigan has no local sales tax (0.00% on the same table)."
+    }
+  },
+  "climate": {
+    "summerHigh": {
+      "value": 83.7,
+      "unit": "degrees_f",
+      "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00094847&format=json&units=standard&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL",
+      "sourceDate": "2020-12-31",
+      "isEstimate": false,
+      "note": "NOAA 1991-2020 monthly normal, station USW00094847."
+    },
+    "winterLow": {
+      "value": 19.2,
+      "unit": "degrees_f",
+      "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00094847&format=json&units=standard&dataTypes=MLY-TMAX-NORMAL,MLY-TMIN-NORMAL",
+      "sourceDate": "2020-12-31",
+      "isEstimate": false,
+      "note": "NOAA 1991-2020 monthly normal, station USW00094847."
+    }
+  },
+  "documents": {
+    "stateId": {
+      "value": 10,
+      "unit": "usd",
+      "sourceUrl": "https://secondchanceinfo.com/documents/mi",
+      "sourceDate": "2026-01-01",
+      "isEstimate": false,
+      "note": "Third-party 2026 guide with no exact date; michigan.gov refused requests."
+    }
+  }
+}

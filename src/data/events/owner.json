@@ -1,0 +1,705 @@
+[
+  {
+    "id": "owner_inspector",
+    "category": "work",
+    "trigger": "random",
+    "weight": 9,
+    "cooldownDays": 150,
+    "once": false,
+    "conditions": [["stores", ">=", 1]],
+    "npc": null,
+    "title": "A clipboard at the counter",
+    "text": "A city inspector has found a door that opens the wrong way. \"It has opened the wrong way since 1987,\" your manager says. The inspector writes that down too.",
+    "choices": [
+      {
+        "label": "Fix the door",
+        "hint": "About $900. Done properly.",
+        "conditions": [["money", ">=", 900]],
+        "blocked": "You do not have that much",
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The door now opens the right way. Everyone walks into it for a week.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -900,
+                "reason": "Fixed the store door"
+              },
+              {
+                "type": "reputation",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Contest it",
+        "hint": "2 hours at a hearing. Could go either way.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 3,
+            "text": "The hearing officer has a door like that at home. Dismissed.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "text": "You lose, and there is now a fee for having asked.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "money",
+                "amount": -1500,
+                "reason": "City fine for the store"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "owner_raise_letter",
+    "category": "work",
+    "trigger": "random",
+    "weight": 9,
+    "cooldownDays": 150,
+    "once": false,
+    "conditions": [["stores", ">=", 1]],
+    "npc": null,
+    "title": "A letter from the staff",
+    "text": "Everyone who works for you has signed one sheet of paper. They would like to talk about pay. The handwriting is very neat, which is somehow worse.",
+    "choices": [
+      {
+        "label": "Pay a one-time bonus",
+        "hint": "About $1,400. They will remember.",
+        "conditions": [["money", ">=", 1400]],
+        "blocked": "You do not have that much",
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Someone frames the letter. It hangs by the time clock, with your answer under it.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -1400,
+                "reason": "Staff bonus"
+              },
+              {
+                "type": "reputation",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Hear them out",
+        "hint": "Free. An hour of honest talk.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 3,
+            "text": "No money changes hands. It helps more than you expected.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "reputation",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They wanted money, and they notice you did not mention it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "reputation",
+                "amount": -1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Do not answer",
+        "hint": "Free, for now.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The letter stays on your desk. So does the feeling.",
+            "effects": [
+              {
+                "type": "reputation",
+                "amount": -3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "owner_big_buyer",
+    "category": "work",
+    "trigger": "random",
+    "weight": 9,
+    "cooldownDays": 150,
+    "once": false,
+    "conditions": [["stores", ">=", 1]],
+    "npc": null,
+    "title": "An offer in a nice envelope",
+    "text": "A chain with four hundred stores would like to \"explore synergies\" with you. The lunch alone costs more than your first month in this city.",
+    "choices": [
+      {
+        "label": "Enjoy the lunch, say no",
+        "hint": "Free. It is a good lunch.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You keep the store, and the leftovers.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 25
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Sell them your name on a sign",
+        "hint": "About $3,000. People will notice.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Their logo hangs in your window. A regular asks if you are all right.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 3000,
+                "reason": "Sold a sign to a chain"
+              },
+              {
+                "type": "reputation",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "owner_first_job",
+    "category": "work",
+    "trigger": "random",
+    "weight": 12,
+    "cooldownDays": 150,
+    "once": true,
+    "conditions": [["stores", ">=", 1]],
+    "npc": null,
+    "title": "Someone who needs a chance",
+    "text": "A man is waiting outside your store before it opens. No address, no references, a clean shirt. You know exactly how long it takes to keep a shirt that clean.",
+    "choices": [
+      {
+        "label": "Hire him",
+        "hint": "Your manager will ask questions.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 5,
+            "text": "He is early every day for a year. Your manager stops asking.",
+            "effects": [
+              {
+                "type": "reputation",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "moment",
+                "text": "Gave a job to someone standing where you once stood.",
+                "weight": 64
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It lasts three weeks. He leaves the apron folded, with a note that says thank you.",
+            "effects": [
+              {
+                "type": "reputation",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Buy him what he needs to apply elsewhere",
+        "hint": "About $120. ID, bus pass, breakfast.",
+        "conditions": [["money", ">=", 120]],
+        "blocked": "You do not have that much",
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "He writes the amount down, and says it is a loan. You let him.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -120,
+                "reason": "Helped someone get started"
+              },
+              {
+                "type": "reputation",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Tell him you are not hiring",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "He says thank you anyway. You think about the shirt all day.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "owner_break_in",
+    "category": "work",
+    "trigger": "random",
+    "weight": 9,
+    "cooldownDays": 150,
+    "once": false,
+    "conditions": [["stores", ">=", 1]],
+    "npc": null,
+    "title": "Glass on the floor",
+    "text": "Somebody came through the back window in the night. They took the register, which was empty, and left the safe, which was not.",
+    "choices": [
+      {
+        "label": "Replace it, add a light",
+        "hint": "About $700.",
+        "conditions": [["money", ">=", 700]],
+        "blocked": "You do not have that much",
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The new light comes on for every cat in the district.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -700,
+                "reason": "Store window and light"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Replace it, ask around quietly",
+        "hint": "About $450 and an hour.",
+        "conditions": [["money", ">=", 450]],
+        "blocked": "You do not have that much",
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "It was a kid. The kid now sweeps the lot on Saturdays, paid.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -450,
+                "reason": "Store window"
+              },
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "reputation",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Nobody saw anything, in a way that means everybody did.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -450,
+                "reason": "Store window"
+              },
+              {
+                "type": "time",
+                "hours": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Board it up for now",
+        "hint": "Free. It looks it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A child draws a very good dragon on the plywood. You leave it up longer than you meant to.",
+            "effects": [
+              {
+                "type": "reputation",
+                "amount": -1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "owner_supplier",
+    "category": "work",
+    "trigger": "random",
+    "weight": 9,
+    "cooldownDays": 150,
+    "once": false,
+    "conditions": [["stores", ">=", 1]],
+    "npc": null,
+    "title": "The supplier calls",
+    "text": "\"Prices are going up. It is the fuel, the weather, and to be honest it is also that everyone else did it.\"",
+    "choices": [
+      {
+        "label": "Drive a hard bargain",
+        "hint": "Works better if you are good with people.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 3,
+            "text": "You name a number and then say nothing. It turns out silence is a discount.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 900,
+                "reason": "Better supplier terms"
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "text": "They have done this for longer than you have.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -600,
+                "reason": "Supplier price rise"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Pay it and move on",
+        "hint": "About $400.",
+        "conditions": [["money", ">=", 400]],
+        "blocked": "You do not have that much",
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The invoice arrives before the call is over.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -400,
+                "reason": "Supplier price rise"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "owner_council",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 9,
+    "cooldownDays": 150,
+    "once": false,
+    "conditions": [
+      ["stores", ">=", 1],
+      ["networth", ">=", 120000]
+    ],
+    "npc": null,
+    "title": "Dinner with the council",
+    "text": "Your name is on a small card between a judge and a man who owns parking lots. By dessert the man who owns parking lots has explained the city to you.",
+    "choices": [
+      {
+        "label": "Pledge to the library roof",
+        "hint": "About $2,000. In public.",
+        "conditions": [["money", ">=", 2000]],
+        "blocked": "You do not have that much",
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They put your name on a bucket, and then on a plaque where the bucket was.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -2000,
+                "reason": "Library roof"
+              },
+              {
+                "type": "reputation",
+                "amount": 6
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Listen, and eat",
+        "hint": "Free. You learn something.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Everyone at this table complains about prices. Everyone at this table sets them.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 30
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "owner_downturn_staff",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 16,
+    "cooldownDays": 150,
+    "once": false,
+    "conditions": [
+      ["stores", ">=", 1],
+      ["phase", "in", ["slowdown", "recession"]]
+    ],
+    "npc": null,
+    "title": "The quiet months",
+    "text": "Your manager puts the numbers on the table, turned so you can read them. \"We could cut hours. Everyone else has.\" Through the glass, somebody is wiping a clean counter.",
+    "choices": [
+      {
+        "label": "Keep everyone on",
+        "hint": "About $2,200. It hurts now.",
+        "conditions": [["money", ">=", 2200]],
+        "blocked": "You do not have that much",
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Nobody makes a speech. The counter has never been this clean.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -2200,
+                "reason": "Kept the staff on"
+              },
+              {
+                "type": "reputation",
+                "amount": 6
+              },
+              {
+                "type": "moment",
+                "text": "Kept every worker on through the slump.",
+                "weight": 62
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Cut the hours",
+        "hint": "Saves about $1,100. People will talk.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Two of them take second jobs. One of them takes yours off the list of places she shops.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 1100,
+                "reason": "Cut staff hours"
+              },
+              {
+                "type": "reputation",
+                "amount": -5
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "owner_old_boss",
+    "category": "work",
+    "trigger": "random",
+    "weight": 9,
+    "cooldownDays": 150,
+    "once": true,
+    "conditions": [["stores", ">=", 1]],
+    "npc": null,
+    "title": "A familiar face in the aisle",
+    "text": "Someone who once told you \"we went in another direction\" is in your store, comparing prices. They have not recognized you yet.",
+    "choices": [
+      {
+        "label": "Say hello",
+        "hint": "Free. This could be fun.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "\"I always knew,\" they say. They did not. You give them the staff discount, which is the best revenge there is.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "reputation",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They ask if you work here. You say sometimes.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Leave them be",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They buy the cheap one. You know the feeling, and you let them have it in peace.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

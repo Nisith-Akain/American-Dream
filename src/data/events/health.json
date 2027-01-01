@@ -1,0 +1,1044 @@
+[
+  {
+    "id": "tooth_ache",
+    "category": "health",
+    "trigger": "random",
+    "weight": 9,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "A back tooth",
+    "text": "A molar has started to hum. Cold water makes it sing. The clinic takes walk-ins, and walk-ins take all morning.",
+    "choices": [
+      {
+        "label": "Wait at the clinic",
+        "hint": "Costs $25 and 4 hours. Fixes it early.",
+        "conditions": [["money", ">=", 25]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A temporary filling and a lecture about flossing from someone very tired. It holds.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -25,
+                "reason": "Clinic filling"
+              },
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 5
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Chew on the other side",
+        "hint": "Free. It may get much worse in a few weeks.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You become very good at chewing on the left.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -5
+              },
+              {
+                "type": "schedule",
+                "event": "tooth_abscess",
+                "minDays": 12,
+                "maxDays": 30
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tooth_abscess",
+    "category": "health",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "The tooth, again",
+    "text": "Remember the molar you decided to chew around? Your jaw is swollen and hot. It is no longer asking politely.",
+    "choices": [
+      {
+        "label": "Get it pulled",
+        "hint": "Costs $60 and 5 hours. It ends here.",
+        "conditions": [["money", ">=", 60]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Out it comes. You are shown it, for some reason.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -60,
+                "reason": "Tooth extraction"
+              },
+              {
+                "type": "time",
+                "hours": 5
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 8
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Ride it out",
+        "hint": "Free. Bad nights, lost health, and work will notice.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 3,
+            "text": "Three nights of ice and pacing. It drains. You are not the same for a week.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -18
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -20
+              },
+              {
+                "type": "performance",
+                "amount": -8
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It gets into your face properly. The hospital gets involved, and then billing.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -25
+              },
+              {
+                "type": "debt",
+                "kind": "medical",
+                "amount": 320,
+                "label": "Emergency dental infection"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "blister_boots",
+    "category": "health",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [["housing", "in", ["street", "shelter", "couch", "motel", "shared_room"]]],
+    "npc": null,
+    "title": "Wrong shoes",
+    "text": "Your shoes were fine for sitting. They are not fine for the miles this city wants from you. The left heel has opinions.",
+    "choices": [
+      {
+        "label": "Buy insoles and tape",
+        "hint": "Costs $12. Saves the foot.",
+        "conditions": [["money", ">=", 12]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Not glamorous. Effective.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -12,
+                "reason": "Insoles and tape"
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 3
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Walk on it",
+        "hint": "Free. Costs some health and mood.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "By evening you walk like someone carrying a full cup.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -7
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It toughens up sooner than expected.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -3
+              },
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shelter_cough",
+    "category": "health",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 45,
+    "once": false,
+    "conditions": [["housing", "==", "shelter"]],
+    "npc": null,
+    "title": "Something going around",
+    "text": "Half the dorm is coughing in shifts. The man two cots over apologizes after each one, which is worse somehow.",
+    "choices": [
+      {
+        "label": "Sleep near the door",
+        "hint": "Cold and noisy. Poor sleep, safer lungs.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You freeze, you doze, you stay healthy.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -12
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The door bangs forty times. You stay healthy and hate the door.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -14
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Stay in your cot",
+        "hint": "Sleep normally. You may catch it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "You catch nothing. Luck, and you know it.",
+            "effects": []
+          },
+          {
+            "weight": 3,
+            "text": "By Thursday you are the one apologizing.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -12
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "free_screening",
+    "category": "health",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [["housing", "in", ["street", "shelter", "couch", "motel", "shared_room"]]],
+    "npc": null,
+    "title": "Screening van",
+    "text": "A health van is parked by the library. Free checks, short line, and a volunteer holding a clipboard with real hope.",
+    "choices": [
+      {
+        "label": "Get checked",
+        "hint": "Free. Takes 2 hours.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Blood pressure, sugar, a flu shot and two granola bars. The nurse says one thing to watch, and you watch it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 8
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The shot leaves your arm heavy. Otherwise a clean sheet.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 6
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Walk past",
+        "hint": "No time lost.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The clipboard lowers, slightly.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "theo_checkup",
+    "category": "health",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["npc.theo.met", "==", true],
+      ["npc.theo.gone", "==", false]
+    ],
+    "npc": "theo",
+    "title": "Theo notices",
+    "text": "Theo catches you rubbing your chest on the way past the clinic. \"Come in for ten minutes,\" he says. \"I'm not asking as a nurse. I am. But still.\"",
+    "choices": [
+      {
+        "label": "Go in",
+        "hint": "Free, 1 hour. You hear the truth.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Mostly stress and bad sleep, he says. He writes down three small things. One of them is water.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 7
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "relationship",
+                "npc": "theo",
+                "trust": 6,
+                "affection": 4
+              },
+              {
+                "type": "remember",
+                "npc": "theo",
+                "kind": "showed_up",
+                "weight": 0.3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say you're fine",
+        "hint": "Saves the hour. He'll remember you dodged.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Sure,\" says Theo, in the voice of a man who has heard it forty times today.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "theo",
+                "trust": -3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "insurance_letter",
+    "category": "health",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "You may qualify",
+    "text": "A county letter says you may qualify for health coverage. It encloses a nine-page form and a return envelope that does not fit the form.",
+    "choices": [
+      {
+        "label": "Fill it in properly",
+        "hint": "Takes 3 hours. Could cut a future bill.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You fold the form into the envelope like a parachute and send it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "schedule",
+                "event": "coverage_reply",
+                "minDays": 20,
+                "maxDays": 45
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Recycle it",
+        "hint": "Free and instant.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The envelope, at least, was never going to work.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coverage_reply",
+    "category": "health",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "The county writes back",
+    "text": "The health coverage form you wrestled into that envelope has been processed. The reply is two pages and only one of them contradicts the other.",
+    "choices": [
+      {
+        "label": "Call and sort it out",
+        "hint": "Takes 4 hours on hold. Worth it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Approved, after a transfer, a second transfer and a song. You are covered for checkups and some of the bad days.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 10
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              },
+              {
+                "type": "flag",
+                "flag": "covered",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Assume it's a no",
+        "hint": "Free. You may be wrong.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The letter goes under the other letters.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heat_day",
+    "category": "health",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 40,
+    "once": false,
+    "conditions": [["weather", "==", "heat"]],
+    "npc": null,
+    "title": "Heat advisory",
+    "text": "The pavement is soft and the advisory says to stay indoors, which assumes an indoors.",
+    "choices": [
+      {
+        "label": "Sit it out in the library",
+        "hint": "Lose 5 hours. Stay safe.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You read a manual about pond pumps cover to cover. You could run a pond now.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 5
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Carry on with your day",
+        "hint": "Keep your hours. Risk your health.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "You drink from every fountain and get away with it.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -4
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "text": "The sky tips sideways at three o'clock. You sit on a curb for a long while.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -18
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cold_night",
+    "category": "health",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 40,
+    "once": false,
+    "conditions": [
+      ["housing", "in", ["street", "shelter"]],
+      ["weather", "==", "cold"]
+    ],
+    "npc": null,
+    "title": "Below the number",
+    "text": "The forecast has dropped under the number where the city opens extra cots. The extra cots are across town.",
+    "choices": [
+      {
+        "label": "Ride out to the warming site",
+        "hint": "Costs $5 fare and 2 hours.",
+        "conditions": [["money", ">=", 5]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A gym floor, a wool blanket, soup of no fixed type. You sleep.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -5,
+                "reason": "Bus to warming site"
+              },
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 10
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 8
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Layer up where you are",
+        "hint": "Free. A rough night.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Newspaper under, everything else over. You manage.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -8
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -12
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "A stranger passes over a spare blanket and says nothing about it.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -2
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -6
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "desk_back",
+    "category": "health",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 120,
+    "once": false,
+    "conditions": [["housing", "in", ["studio", "one_bedroom", "owned"]]],
+    "npc": null,
+    "title": "Your back files a complaint",
+    "text": "You bend for a sock and stay there. Something low and important has gone tight.",
+    "choices": [
+      {
+        "label": "Pay for physio",
+        "hint": "Costs $220. Fixes it properly.",
+        "conditions": [["money", ">=", 220]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Six exercises on a printed sheet. Against all odds you do them.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -220,
+                "reason": "Physiotherapy"
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 12
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Stretch from videos",
+        "hint": "Free. Takes 3 hours, may not be enough.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A cheerful stranger counts to thirty. It helps.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "You pick the wrong video. You are now worse and also bored.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -6
+              },
+              {
+                "type": "performance",
+                "amount": -4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "er_bill",
+    "category": "health",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["housing", "in", ["couch", "motel", "shared_room", "studio", "one_bedroom", "owned"]],
+      ["collapses", ">=", 1]
+    ],
+    "npc": null,
+    "title": "A second bill",
+    "text": "An envelope about the hospital visit you barely remember. The total is large and the itemisation lists a \"tray\".",
+    "choices": [
+      {
+        "label": "Ask for the itemised bill",
+        "hint": "Takes 3 hours. Often lowers it.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Once a human looks at it, the tray vanishes and so does half the total.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "debt",
+                "kind": "medical",
+                "amount": 90,
+                "label": "Hospital lab balance, after dispute"
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They remove the tray and add a fee for reviewing the tray.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "debt",
+                "kind": "medical",
+                "amount": 170,
+                "label": "Hospital lab balance"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Pay it now",
+        "hint": "Costs $180. Done, and your credit gains a little.",
+        "conditions": [["money", ">=", 180]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You pay for the tray.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -180,
+                "reason": "Hospital lab bill"
+              },
+              {
+                "type": "credit",
+                "amount": 5
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Put it in the drawer",
+        "hint": "Free today. Adds debt and hurts credit.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The drawer accepts it without comment.",
+            "effects": [
+              {
+                "type": "debt",
+                "kind": "medical",
+                "amount": 180,
+                "label": "Unpaid hospital lab bill"
+              },
+              {
+                "type": "credit",
+                "amount": -20
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Send it to your county coverage",
+        "hint": "1 hour. Your coverage takes most of it.",
+        "conditions": [["flag.covered", ">=", 1]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The system works once, and you are there to see it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "debt",
+                "kind": "medical",
+                "amount": 25,
+                "label": "Hospital copay"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              }
+            ]
+          }
+        ],
+        "blocked": "You have no health coverage."
+      }
+    ]
+  },
+  {
+    "id": "sleepless_week",
+    "category": "health",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [["debt", ">", 0]],
+    "npc": null,
+    "title": "Three a.m. again",
+    "text": "Your head has scheduled a meeting at three every night this week. The agenda is money.",
+    "choices": [
+      {
+        "label": "Write the numbers down",
+        "hint": "Takes 1 hour. Steadies you.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "On paper it is bad but finite.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "On paper it is better than it sounded at three.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 14
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lie there and take it",
+        "hint": "Free. You'll be tired.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You solve nothing until five, then the alarm.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -15
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              },
+              {
+                "type": "performance",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

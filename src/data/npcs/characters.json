@@ -1,0 +1,972 @@
+[
+  {
+    "id": "dolores",
+    "name": "Dolores Vance",
+    "age": 58,
+    "pronouns": "she",
+    "role": "Night manager at the shelter",
+    "blurb": "Runs forty beds on a budget for twenty-five. Knows every name.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.9,
+      "ambition": 0.3,
+      "patience": 0.6
+    },
+    "start": {
+      "met": false,
+      "trust": 45,
+      "affection": 35,
+      "respect": 40,
+      "mood": 55
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "food",
+    "goal": {
+      "text": "open a proper day center",
+      "pace": 3.5,
+      "risk": 0.05,
+      "achieved": "got her day center funded",
+      "failed": "lost the day center grant to a parking study"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 16,
+        "to": 24,
+        "place": "shelter"
+      },
+      {
+        "days": "all",
+        "from": 0,
+        "to": 8,
+        "place": "shelter"
+      },
+      {
+        "days": "weekday",
+        "from": 13,
+        "to": 15,
+        "place": "county"
+      }
+    ],
+    "links": [
+      {
+        "to": "marcus",
+        "strength": 0.8
+      },
+      {
+        "to": "priya",
+        "strength": 0.8
+      },
+      {
+        "to": "ray",
+        "strength": 0.4
+      },
+      {
+        "to": "bernice",
+        "strength": 0.5
+      },
+      {
+        "to": "arturo",
+        "strength": 0.4
+      },
+      {
+        "to": "lorraine",
+        "strength": 0.6
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 4,
+      "top": 2,
+      "style": "bun"
+    }
+  },
+  {
+    "id": "marcus",
+    "name": "Marcus Bell",
+    "age": 46,
+    "pronouns": "he",
+    "role": "Machinist, currently at the shelter",
+    "blurb": "Ran a lathe for nineteen years until the plant closed. Still wears the good boots.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.8,
+      "ambition": 0.5,
+      "patience": 0.6
+    },
+    "start": {
+      "met": false,
+      "trust": 40,
+      "affection": 40,
+      "respect": 40,
+      "mood": 42
+    },
+    "employed": false,
+    "romance": false,
+    "canHost": false,
+    "canHire": true,
+    "help": "work",
+    "goal": {
+      "text": "get back into a machine shop",
+      "pace": 5,
+      "risk": 0.08,
+      "achieved": "got hired at a machine shop",
+      "failed": "missed out on the shop job and stopped talking about it"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 18,
+        "to": 24,
+        "place": "shelter"
+      },
+      {
+        "days": "all",
+        "from": 0,
+        "to": 6,
+        "place": "shelter"
+      },
+      {
+        "days": "weekday",
+        "from": 6,
+        "to": 9,
+        "place": "labor_office"
+      },
+      {
+        "days": "weekday",
+        "from": 10,
+        "to": 15,
+        "place": "library"
+      },
+      {
+        "days": "weekend",
+        "from": 9,
+        "to": 17,
+        "place": "park"
+      }
+    ],
+    "links": [
+      {
+        "to": "dolores",
+        "strength": 0.8
+      },
+      {
+        "to": "ray",
+        "strength": 0.6
+      },
+      {
+        "to": "jamie",
+        "strength": 0.3
+      },
+      {
+        "to": "walt",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 4,
+      "hair": 5,
+      "top": 6,
+      "style": "short"
+    }
+  },
+  {
+    "id": "ray",
+    "name": "Ray Kowalski",
+    "age": 52,
+    "pronouns": "he",
+    "role": "Day-labor foreman",
+    "blurb": "Picks the crews at five in the morning. Remembers who shows up.",
+    "traits": {
+      "generosity": 0.3,
+      "honesty": 0.7,
+      "ambition": 0.6,
+      "patience": 0.2
+    },
+    "start": {
+      "met": false,
+      "trust": 30,
+      "affection": 25,
+      "respect": 30,
+      "mood": 48
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "work",
+    "goal": {
+      "text": "buy his own crew truck",
+      "pace": 5,
+      "risk": 0.08,
+      "achieved": "bought the crew truck and washed it twice",
+      "failed": "had to sell the truck fund to cover his knee surgery"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 4,
+        "to": 14,
+        "place": "labor_office"
+      },
+      {
+        "days": "weekday",
+        "from": 17,
+        "to": 20,
+        "place": "diner"
+      },
+      {
+        "days": "weekend",
+        "from": 10,
+        "to": 15,
+        "place": "park"
+      }
+    ],
+    "links": [
+      {
+        "to": "marcus",
+        "strength": 0.6
+      },
+      {
+        "to": "mei",
+        "strength": 0.6
+      },
+      {
+        "to": "walt",
+        "strength": 0.5
+      },
+      {
+        "to": "derek",
+        "strength": 0.4
+      },
+      {
+        "to": "hollis",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 1,
+      "top": 3,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "mei",
+    "name": "Mei Tran",
+    "age": 49,
+    "pronouns": "she",
+    "role": "Owner of the Blue Plate Diner",
+    "blurb": "Eleven tables, one good fryer, no days off since spring.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.8,
+      "ambition": 0.7,
+      "patience": 0.4
+    },
+    "start": {
+      "met": false,
+      "trust": 35,
+      "affection": 35,
+      "respect": 35,
+      "mood": 55
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "food",
+    "goal": {
+      "text": "pay off the diner",
+      "pace": 4,
+      "risk": 0.12,
+      "achieved": "paid off the diner and framed the letter",
+      "failed": "had to refinance the diner on bad terms"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 6,
+        "to": 21,
+        "place": "diner"
+      }
+    ],
+    "links": [
+      {
+        "to": "ray",
+        "strength": 0.6
+      },
+      {
+        "to": "ana",
+        "strength": 0.5
+      },
+      {
+        "to": "walt",
+        "strength": 0.6
+      },
+      {
+        "to": "gus",
+        "strength": 0.4
+      },
+      {
+        "to": "derek",
+        "strength": 0.3
+      },
+      {
+        "to": "enzo",
+        "strength": 0.7
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 0,
+      "top": 1,
+      "style": "bun"
+    }
+  },
+  {
+    "id": "gus",
+    "name": "Gus Petrakis",
+    "age": 63,
+    "pronouns": "he",
+    "role": "Landlord of the Alder Street apartments",
+    "blurb": "Owns two buildings and one toolbox. Has a rule for everything.",
+    "traits": {
+      "generosity": 0.2,
+      "honesty": 0.5,
+      "ambition": 0.6,
+      "patience": 0.3
+    },
+    "start": {
+      "met": false,
+      "trust": 30,
+      "affection": 20,
+      "respect": 30,
+      "mood": 50
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "sell the building and retire near the water",
+      "pace": 3,
+      "risk": 0.1,
+      "achieved": "sold up and retired near the water",
+      "failed": "had his buyer walk away at closing"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 17,
+        "place": "apartments"
+      },
+      {
+        "days": "weekday",
+        "from": 18,
+        "to": 20,
+        "place": "diner"
+      },
+      {
+        "days": "weekend",
+        "from": 10,
+        "to": 14,
+        "place": "apartments"
+      }
+    ],
+    "links": [
+      {
+        "to": "mei",
+        "strength": 0.4
+      },
+      {
+        "to": "tasha",
+        "strength": 0.4
+      },
+      {
+        "to": "derek",
+        "strength": 0.3
+      },
+      {
+        "to": "vivienne",
+        "strength": 0.6
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 4,
+      "top": 7,
+      "style": "bald"
+    }
+  },
+  {
+    "id": "priya",
+    "name": "Priya Nair",
+    "age": 34,
+    "pronouns": "she",
+    "role": "County caseworker",
+    "blurb": "Ninety-one open cases. Yours has a tab.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.9,
+      "ambition": 0.4,
+      "patience": 0.6
+    },
+    "start": {
+      "met": false,
+      "trust": 40,
+      "affection": 30,
+      "respect": 35,
+      "mood": 45
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "address",
+    "goal": {
+      "text": "finish her night-school law degree",
+      "pace": 3.5,
+      "risk": 0.05,
+      "achieved": "finished her law degree and moved to tenant defense",
+      "failed": "dropped out of law school when her caseload doubled"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 8,
+        "to": 17,
+        "place": "county"
+      },
+      {
+        "days": "weekday",
+        "from": 18,
+        "to": 21,
+        "place": "library"
+      },
+      {
+        "days": "weekend",
+        "from": 11,
+        "to": 15,
+        "place": "park"
+      }
+    ],
+    "links": [
+      {
+        "to": "dolores",
+        "strength": 0.8
+      },
+      {
+        "to": "ana",
+        "strength": 0.5
+      },
+      {
+        "to": "theo",
+        "strength": 0.4
+      },
+      {
+        "to": "anselm",
+        "strength": 0.6
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 0,
+      "top": 4,
+      "style": "long"
+    }
+  },
+  {
+    "id": "tasha",
+    "name": "Tasha Boone",
+    "age": 27,
+    "pronouns": "she",
+    "role": "Clerk at Lampwick Loans",
+    "blurb": "Reads the terms out loud, slowly, hoping you will hear them.",
+    "traits": {
+      "generosity": 0.5,
+      "honesty": 0.6,
+      "ambition": 0.7,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 30,
+      "affection": 30,
+      "respect": 30,
+      "mood": 45
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": true,
+    "help": "cash",
+    "goal": {
+      "text": "get out of the loan business",
+      "pace": 5,
+      "risk": 0.08,
+      "achieved": "left the loan shop for a credit union",
+      "failed": "got promoted at the loan shop and hates it"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 18,
+        "place": "loan_shop"
+      },
+      {
+        "days": "weekday",
+        "from": 19,
+        "to": 22,
+        "place": "diner"
+      },
+      {
+        "days": "weekend",
+        "from": 12,
+        "to": 18,
+        "place": "market"
+      }
+    ],
+    "links": [
+      {
+        "to": "gus",
+        "strength": 0.4
+      },
+      {
+        "to": "derek",
+        "strength": 0.6
+      },
+      {
+        "to": "jamie",
+        "strength": 0.4
+      },
+      {
+        "to": "gordon",
+        "strength": 0.5
+      }
+    ],
+    "look": {
+      "skin": 4,
+      "hair": 0,
+      "top": 5,
+      "style": "curly"
+    }
+  },
+  {
+    "id": "derek",
+    "name": "Derek Shaw",
+    "age": 31,
+    "pronouns": "he",
+    "role": "Always up for the same job as you",
+    "blurb": "Arrives early, leaves early, takes credit for the middle.",
+    "traits": {
+      "generosity": 0.2,
+      "honesty": 0.2,
+      "ambition": 0.95,
+      "patience": 0.3
+    },
+    "start": {
+      "met": false,
+      "trust": 25,
+      "affection": 20,
+      "respect": 30,
+      "mood": 55
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "make manager before you do",
+      "pace": 6,
+      "risk": 0.08,
+      "achieved": "made manager and had cards printed",
+      "failed": "got caught padding his hours"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 8,
+        "to": 17,
+        "place": "offices"
+      },
+      {
+        "days": "weekday",
+        "from": 18,
+        "to": 22,
+        "place": "diner"
+      },
+      {
+        "days": "weekend",
+        "from": 10,
+        "to": 16,
+        "place": "market"
+      }
+    ],
+    "links": [
+      {
+        "to": "tasha",
+        "strength": 0.6
+      },
+      {
+        "to": "ray",
+        "strength": 0.4
+      },
+      {
+        "to": "gus",
+        "strength": 0.3
+      },
+      {
+        "to": "mei",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 2,
+      "top": 0,
+      "style": "short"
+    }
+  },
+  {
+    "id": "ana",
+    "name": "Ana Reyes",
+    "age": 33,
+    "pronouns": "she",
+    "role": "Librarian",
+    "blurb": "Knows which outlets work and which study rooms are never booked.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.8,
+      "ambition": 0.5,
+      "patience": 0.7
+    },
+    "start": {
+      "met": false,
+      "trust": 35,
+      "affection": 35,
+      "respect": 35,
+      "mood": 58
+    },
+    "employed": true,
+    "romance": true,
+    "canHost": false,
+    "canHire": false,
+    "help": "training",
+    "goal": {
+      "text": "publish the book she keeps in a drawer",
+      "pace": 3.5,
+      "risk": 0.05,
+      "achieved": "got her book published by a small press",
+      "failed": "put the manuscript back in the drawer"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 18,
+        "place": "library"
+      },
+      {
+        "days": "weekday",
+        "from": 18,
+        "to": 20,
+        "place": "diner"
+      },
+      {
+        "days": "weekend",
+        "from": 10,
+        "to": 16,
+        "place": "park"
+      }
+    ],
+    "links": [
+      {
+        "to": "mei",
+        "strength": 0.5
+      },
+      {
+        "to": "priya",
+        "strength": 0.5
+      },
+      {
+        "to": "theo",
+        "strength": 0.6
+      },
+      {
+        "to": "walt",
+        "strength": 0.3
+      },
+      {
+        "to": "keisha",
+        "strength": 0.6
+      },
+      {
+        "to": "priscilla",
+        "strength": 0.7
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 0,
+      "top": 3,
+      "style": "long"
+    }
+  },
+  {
+    "id": "theo",
+    "name": "Theo Okafor",
+    "age": 36,
+    "pronouns": "he",
+    "role": "Nurse at the community clinic",
+    "blurb": "Calm hands, terrible puns, permanent coffee.",
+    "traits": {
+      "generosity": 0.7,
+      "honesty": 0.7,
+      "ambition": 0.5,
+      "patience": 0.6
+    },
+    "start": {
+      "met": false,
+      "trust": 35,
+      "affection": 35,
+      "respect": 35,
+      "mood": 55
+    },
+    "employed": true,
+    "romance": true,
+    "canHost": false,
+    "canHire": false,
+    "help": "food",
+    "goal": {
+      "text": "buy a small house with a garden",
+      "pace": 3.5,
+      "risk": 0.1,
+      "achieved": "bought the small house and planted tomatoes",
+      "failed": "was outbid on the house by a company with no face"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 7,
+        "to": 17,
+        "place": "clinic"
+      },
+      {
+        "days": "weekday",
+        "from": 18,
+        "to": 20,
+        "place": "park"
+      },
+      {
+        "days": "weekend",
+        "from": 9,
+        "to": 14,
+        "place": "market"
+      }
+    ],
+    "links": [
+      {
+        "to": "ana",
+        "strength": 0.6
+      },
+      {
+        "to": "priya",
+        "strength": 0.4
+      },
+      {
+        "to": "jamie",
+        "strength": 0.5
+      },
+      {
+        "to": "nkechi",
+        "strength": 0.7
+      }
+    ],
+    "look": {
+      "skin": 5,
+      "hair": 5,
+      "top": 2,
+      "style": "short"
+    }
+  },
+  {
+    "id": "walt",
+    "name": "Walt Jensen",
+    "age": 67,
+    "pronouns": "he",
+    "role": "Runs a repair shop, looking to slow down",
+    "blurb": "Fixes everything except his invoicing.",
+    "traits": {
+      "generosity": 0.6,
+      "honesty": 0.8,
+      "ambition": 0.3,
+      "patience": 0.5
+    },
+    "start": {
+      "met": false,
+      "trust": 30,
+      "affection": 30,
+      "respect": 30,
+      "mood": 52
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "training",
+    "goal": {
+      "text": "find someone to take over the shop",
+      "pace": 3,
+      "risk": 0.06,
+      "achieved": "found the right person for the shop",
+      "failed": "closed the shop and sold the tools by the pound"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 17,
+        "place": "market"
+      },
+      {
+        "days": "weekday",
+        "from": 12,
+        "to": 13,
+        "place": "diner"
+      },
+      {
+        "days": "weekend",
+        "from": 8,
+        "to": 12,
+        "place": "bus_stop"
+      }
+    ],
+    "links": [
+      {
+        "to": "mei",
+        "strength": 0.6
+      },
+      {
+        "to": "marcus",
+        "strength": 0.5
+      },
+      {
+        "to": "ray",
+        "strength": 0.5
+      },
+      {
+        "to": "ana",
+        "strength": 0.3
+      },
+      {
+        "to": "augustin",
+        "strength": 0.6
+      },
+      {
+        "to": "ramon",
+        "strength": 0.6
+      },
+      {
+        "to": "ruben",
+        "strength": 0.6
+      }
+    ],
+    "look": {
+      "skin": 0,
+      "hair": 4,
+      "top": 6,
+      "style": "cap"
+    }
+  },
+  {
+    "id": "jamie",
+    "name": "Jamie Cole",
+    "age": 29,
+    "pronouns": "they",
+    "role": "Your old friend",
+    "blurb": "Has known you since tenth grade. Owns one couch and one key to it.",
+    "traits": {
+      "generosity": 0.65,
+      "honesty": 0.6,
+      "ambition": 0.4,
+      "patience": 0.4
+    },
+    "start": {
+      "met": true,
+      "trust": 55,
+      "affection": 60,
+      "respect": 45,
+      "mood": 55
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": true,
+    "canHire": true,
+    "help": "cash",
+    "goal": {
+      "text": "open for a band anyone has heard of",
+      "pace": 4,
+      "risk": 0.12,
+      "achieved": "opened for a band people had heard of",
+      "failed": "sold the guitar to make rent"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 12,
+        "to": 20,
+        "place": "market"
+      },
+      {
+        "days": "all",
+        "from": 20,
+        "to": 24,
+        "place": "apartments"
+      },
+      {
+        "days": "all",
+        "from": 0,
+        "to": 11,
+        "place": "apartments"
+      },
+      {
+        "days": "weekend",
+        "from": 13,
+        "to": 19,
+        "place": "park"
+      }
+    ],
+    "links": [
+      {
+        "to": "theo",
+        "strength": 0.5
+      },
+      {
+        "to": "tasha",
+        "strength": 0.4
+      },
+      {
+        "to": "marcus",
+        "strength": 0.3
+      },
+      {
+        "to": "noemi",
+        "strength": 0.6
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 3,
+      "top": 5,
+      "style": "curly"
+    }
+  }
+]

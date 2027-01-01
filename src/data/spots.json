@@ -1,0 +1,861 @@
+[
+  {
+    "id": "claw",
+    "place": "mall",
+    "title": "The claw machine",
+    "blurb": "A glass box of plush bears, and a claw with weak fingers.",
+    "keeper": "\"Food court is upstairs. The bears are down here.\"",
+    "kind": "push",
+    "pace": 1,
+    "cost": 2,
+    "hours": 1,
+    "open": [10, 21],
+    "prizes": [
+      {
+        "text": "The claw closes on nothing, like it always does.",
+        "calm": -1
+      },
+      {
+        "text": "A key ring. It lights up, a little.",
+        "calm": 2
+      },
+      {
+        "text": "A small bear with one good eye. You carry it all the way out.",
+        "calm": 5
+      },
+      {
+        "text": "The big bear. A child applauds. You give it to them, and feel ten feet tall.",
+        "calm": 9,
+        "name": 0.5
+      }
+    ]
+  },
+  {
+    "id": "melon",
+    "place": "market",
+    "title": "Guess the weight",
+    "blurb": "A melon, a scale, and a crowd of regulars with opinions.",
+    "keeper": "\"Squeeze the bread, you buy the bread.\"",
+    "kind": "timing",
+    "pace": 1,
+    "cost": 0,
+    "hours": 1,
+    "open": [8, 20],
+    "prizes": [
+      {
+        "text": "Not even close. The regulars enjoy it.",
+        "calm": 1
+      },
+      {
+        "text": "Close enough for a slice.",
+        "food": 8
+      },
+      {
+        "text": "Within an ounce. The melon half is yours.",
+        "food": 16,
+        "calm": 2
+      },
+      {
+        "text": "Exact. They write your name on the board by the till.",
+        "food": 22,
+        "calm": 4,
+        "name": 0.5
+      }
+    ]
+  },
+  {
+    "id": "latte",
+    "place": "cafe",
+    "title": "Call the orders",
+    "blurb": "The barista calls them once. You say them back.",
+    "keeper": "\"Name for the cup? They spell it wrong on purpose.\"",
+    "kind": "memory",
+    "pace": 1,
+    "cost": 0,
+    "hours": 1,
+    "open": [7, 18],
+    "prizes": [
+      {
+        "text": "Two of those were not even drinks.",
+        "calm": 1
+      },
+      {
+        "text": "You save one table from the wrong milk.",
+        "food": 5,
+        "skill": "service",
+        "gain": 0.1
+      },
+      {
+        "text": "They let you work the line for a minute, and give you a pastry.",
+        "food": 12,
+        "skill": "service",
+        "gain": 0.25
+      },
+      {
+        "text": "Every cup, every name. The tip jar is tilted your way.",
+        "money": 9,
+        "food": 12,
+        "skill": "service",
+        "gain": 0.4
+      }
+    ]
+  },
+  {
+    "id": "bag",
+    "place": "gym",
+    "title": "The heavy bag",
+    "blurb": "Hit it when it swings back to you, not before.",
+    "keeper": "\"Wipe it down. Whatever it is, wipe it down.\"",
+    "kind": "timing",
+    "pace": 1.1,
+    "cost": 0,
+    "hours": 1,
+    "open": [6, 22],
+    "prizes": [
+      {
+        "text": "The bag wins.",
+        "hygiene": -4
+      },
+      {
+        "text": "You find the beat once or twice.",
+        "fighting": 0.2,
+        "hygiene": -4
+      },
+      {
+        "text": "Solid. Somebody nods from across the room.",
+        "fighting": 0.5,
+        "calm": 3,
+        "hygiene": -5
+      },
+      {
+        "text": "The chain sings. Nobody asks how many sets you have left.",
+        "fighting": 0.9,
+        "calm": 5,
+        "hygiene": -5
+      }
+    ]
+  },
+  {
+    "id": "range",
+    "place": "gun_shop",
+    "title": "Ten seconds at the range",
+    "blurb": "Paper targets, ear covers, a rented lane. Leave the red ones alone.",
+    "keeper": "\"Muzzle down, finger out, voice low. Then we can talk.\"",
+    "kind": "targets",
+    "pace": 1.1,
+    "cost": 8,
+    "hours": 1,
+    "open": [9, 19],
+    "prizes": [
+      {
+        "text": "The paper is fine. The wall is not.",
+        "calm": 1
+      },
+      {
+        "text": "A few on the paper, none where you aimed.",
+        "fighting": 0.2,
+        "calm": 1
+      },
+      {
+        "text": "A tight group. The owner keeps the sheet.",
+        "fighting": 0.5,
+        "calm": 3
+      },
+      {
+        "text": "Every one. \"Who taught you?\" Nobody did.",
+        "fighting": 0.9,
+        "calm": 5
+      }
+    ]
+  },
+  {
+    "id": "pump",
+    "place": "gas_station",
+    "title": "Stop the pump at even",
+    "blurb": "Twenty dollars and no cents. It is harder than it looks.",
+    "keeper": "\"Pump four sticks. Pump six is a liar.\"",
+    "kind": "timing",
+    "pace": 1.3,
+    "cost": 0,
+    "hours": 0,
+    "open": [0, 24],
+    "prizes": [
+      {
+        "text": "Twenty thirty-seven. The clerk has seen worse.",
+        "calm": 1
+      },
+      {
+        "text": "Twenty and four cents. So close it hurts.",
+        "calm": 2
+      },
+      {
+        "text": "One cent off. The clerk slides you a coffee.",
+        "calm": 3,
+        "food": 4
+      },
+      {
+        "text": "$20.00. The clerk rings a bell you did not know was there.",
+        "calm": 5,
+        "food": 10
+      }
+    ]
+  },
+  {
+    "id": "labels",
+    "place": "pharmacy",
+    "title": "Read the handwriting",
+    "blurb": "Pick out the real prescriptions before the line gets longer.",
+    "keeper": "\"Next. No, next. Ma'am. Next.\"",
+    "kind": "targets",
+    "pace": 1,
+    "cost": 0,
+    "hours": 1,
+    "open": [8, 21],
+    "prizes": [
+      {
+        "text": "That one said \"milk, eggs\".",
+        "calm": 1
+      },
+      {
+        "text": "You save the pharmacist a phone call.",
+        "skill": "technical",
+        "gain": 0.1
+      },
+      {
+        "text": "Fast and careful. They hand you a sample bag.",
+        "skill": "technical",
+        "gain": 0.25,
+        "hygiene": 8
+      },
+      {
+        "text": "Not one mistake. They ask if you have ever thought about this work.",
+        "skill": "technical",
+        "gain": 0.4,
+        "hygiene": 10,
+        "name": 0.5
+      }
+    ]
+  },
+  {
+    "id": "trailer",
+    "place": "theater",
+    "title": "Name the scene",
+    "blurb": "The usher acts it out with a flashlight. Four moves, once.",
+    "keeper": "\"Phones off. I will know.\"",
+    "kind": "memory",
+    "pace": 1.1,
+    "cost": 0,
+    "hours": 1,
+    "open": [12, 23],
+    "prizes": [
+      {
+        "text": "The usher is hurt that you did not see it.",
+        "calm": 1
+      },
+      {
+        "text": "You get the car chase, at least.",
+        "calm": 3
+      },
+      {
+        "text": "Nearly the whole reel. Free popcorn.",
+        "calm": 4,
+        "food": 8
+      },
+      {
+        "text": "Word for word. The usher bows, and holds the door.",
+        "calm": 8,
+        "food": 8
+      }
+    ]
+  },
+  {
+    "id": "halfcourt",
+    "place": "stadium",
+    "title": "The half-time shot",
+    "blurb": "One ball, half the court, eleven thousand strangers.",
+    "keeper": "\"Section 112 is that way. So is everybody else.\"",
+    "kind": "timing",
+    "pace": 1.5,
+    "cost": 3,
+    "hours": 1,
+    "open": [11, 22],
+    "prizes": [
+      {
+        "text": "Air ball. Eleven thousand people make one sound.",
+        "calm": -1
+      },
+      {
+        "text": "Off the rim. They clap for the nerve of it.",
+        "calm": 3
+      },
+      {
+        "text": "Off the glass and in. A shirt cannon fires in your honor.",
+        "calm": 6,
+        "money": 6
+      },
+      {
+        "text": "Nothing but net. Your face is four stories tall.",
+        "calm": 10,
+        "money": 14,
+        "name": 1
+      }
+    ]
+  },
+  {
+    "id": "floor",
+    "place": "nightclub",
+    "title": "Own the floor",
+    "blurb": "The circle opens. Move on the beat, not near it.",
+    "keeper": "\"List? There is no list. There is only me.\"",
+    "kind": "timing",
+    "pace": 1.4,
+    "cost": 0,
+    "hours": 1,
+    "open": [20, 28],
+    "prizes": [
+      {
+        "text": "The circle closes again, kindly.",
+        "calm": 1
+      },
+      {
+        "text": "A few good seconds. Somebody whoops.",
+        "calm": 4
+      },
+      {
+        "text": "They know your name by the coat check.",
+        "calm": 7,
+        "skill": "people",
+        "gain": 0.2
+      },
+      {
+        "text": "The DJ plays it again so you can do it again.",
+        "calm": 11,
+        "skill": "people",
+        "gain": 0.35,
+        "name": 0.5
+      }
+    ]
+  },
+  {
+    "id": "eggs",
+    "place": "farm",
+    "title": "Collect the eggs",
+    "blurb": "Take the eggs. Leave the hens. They remember.",
+    "keeper": "\"If it has feathers, it is not for sale.\"",
+    "kind": "targets",
+    "pace": 1,
+    "cost": 0,
+    "hours": 1,
+    "open": [6, 18],
+    "prizes": [
+      {
+        "text": "You leave with a scratch and one egg.",
+        "food": 3
+      },
+      {
+        "text": "Half a basket, and most of your fingers.",
+        "food": 8,
+        "skill": "labor",
+        "gain": 0.1
+      },
+      {
+        "text": "A full basket. They send you off with breakfast.",
+        "food": 16,
+        "skill": "labor",
+        "gain": 0.25
+      },
+      {
+        "text": "Not one cracked. The rooster steps aside.",
+        "food": 22,
+        "skill": "labor",
+        "gain": 0.4,
+        "calm": 4
+      }
+    ]
+  },
+  {
+    "id": "kitchen",
+    "place": "restaurant",
+    "title": "Help on the line",
+    "blurb": "The chef calls four plates. You put them up in order.",
+    "keeper": "\"We are fully booked. We are always fully booked.\"",
+    "kind": "memory",
+    "pace": 1.2,
+    "cost": 0,
+    "hours": 1,
+    "open": [16, 23],
+    "prizes": [
+      {
+        "text": "The fish went to the wedding. There is no wedding.",
+        "calm": -1
+      },
+      {
+        "text": "Two plates out of four. The chef breathes through the nose.",
+        "skill": "service",
+        "gain": 0.15,
+        "food": 8
+      },
+      {
+        "text": "Clean service. They feed you at the pass.",
+        "skill": "service",
+        "gain": 0.3,
+        "food": 20
+      },
+      {
+        "text": "\"Again tomorrow?\" the chef says, and it is not a question.",
+        "skill": "service",
+        "gain": 0.45,
+        "food": 28,
+        "calm": 4
+      }
+    ]
+  },
+  {
+    "id": "socks",
+    "place": "laundromat",
+    "title": "The lost sock box",
+    "blurb": "Forty single socks. Match what you can before the dryer stops.",
+    "keeper": "\"Quarters only. The change machine is thinking about it.\"",
+    "kind": "targets",
+    "pace": 1,
+    "cost": 0,
+    "hours": 1,
+    "open": [6, 23],
+    "prizes": [
+      {
+        "text": "You make three pairs that are not pairs.",
+        "hygiene": 4
+      },
+      {
+        "text": "A few matches. The box looks smaller.",
+        "hygiene": 8,
+        "calm": 2
+      },
+      {
+        "text": "Most of it. They run your things for free.",
+        "hygiene": 20,
+        "calm": 3
+      },
+      {
+        "text": "Empty box. Regulars gather to look at it.",
+        "hygiene": 30,
+        "calm": 6,
+        "name": 0.5
+      }
+    ]
+  },
+  {
+    "id": "fade",
+    "place": "barber",
+    "title": "The straight line",
+    "blurb": "Hold still, and say when. The razor does the rest.",
+    "keeper": "\"What are we doing today?\" They already know.",
+    "kind": "timing",
+    "pace": 1.2,
+    "cost": 0,
+    "hours": 1,
+    "open": [9, 18],
+    "prizes": [
+      {
+        "text": "It will grow back.",
+        "hygiene": 4,
+        "calm": -1
+      },
+      {
+        "text": "Straight, if you tilt your head.",
+        "hygiene": 10,
+        "calm": 2
+      },
+      {
+        "text": "Sharp. You catch yourself in every window.",
+        "hygiene": 18,
+        "calm": 4,
+        "name": 0.3
+      },
+      {
+        "text": "The whole shop goes quiet to look at it.",
+        "hygiene": 25,
+        "calm": 7,
+        "name": 0.8
+      }
+    ]
+  },
+  {
+    "id": "sort",
+    "place": "post_office",
+    "title": "Beat the sorting belt",
+    "blurb": "Local mail goes left. Keep your hands off the rest.",
+    "keeper": "\"It is not lost. It is in Ohio.\"",
+    "kind": "targets",
+    "pace": 1.2,
+    "cost": 0,
+    "hours": 1,
+    "open": [8, 18],
+    "prizes": [
+      {
+        "text": "A birthday card is on its way to a prison.",
+        "calm": 1
+      },
+      {
+        "text": "The belt only stops for you twice.",
+        "skill": "technical",
+        "gain": 0.1
+      },
+      {
+        "text": "Clean work. The supervisor finds you a coffee.",
+        "skill": "technical",
+        "gain": 0.25,
+        "food": 4
+      },
+      {
+        "text": "Every piece. They ring the retirement bell for you.",
+        "skill": "technical",
+        "gain": 0.35,
+        "money": 8
+      }
+    ]
+  },
+  {
+    "id": "heist",
+    "place": "museum",
+    "title": "Which one moved?",
+    "blurb": "The guard walks you past four paintings, then asks.",
+    "keeper": "\"Please do not lean on the seventeenth century.\"",
+    "kind": "memory",
+    "pace": 1.2,
+    "cost": 0,
+    "hours": 1,
+    "open": [10, 17],
+    "prizes": [
+      {
+        "text": "You accuse a radiator.",
+        "calm": 2
+      },
+      {
+        "text": "You spot one. The guard is impressed, a little.",
+        "calm": 4
+      },
+      {
+        "text": "Sharp eyes. They let you stand past the rope.",
+        "calm": 7,
+        "skill": "people",
+        "gain": 0.15
+      },
+      {
+        "text": "You saw what the curator missed. There is a plaque in it, one day.",
+        "calm": 10,
+        "skill": "people",
+        "gain": 0.25,
+        "name": 0.5
+      }
+    ]
+  },
+  {
+    "id": "engine",
+    "place": "garage",
+    "title": "Find the knock",
+    "blurb": "Listen to it run. Say when it misses.",
+    "keeper": "\"It is not the battery. It is never the battery.\"",
+    "kind": "timing",
+    "pace": 1.3,
+    "cost": 0,
+    "hours": 1,
+    "open": [8, 18],
+    "prizes": [
+      {
+        "text": "It was the radio.",
+        "calm": 1
+      },
+      {
+        "text": "Somewhere in the front, you say. They nod, slowly.",
+        "skill": "technical",
+        "gain": 0.15
+      },
+      {
+        "text": "Third cylinder. They let you hold the wrench.",
+        "skill": "technical",
+        "gain": 0.35
+      },
+      {
+        "text": "You hear it before the machine does. They pay you for the hour.",
+        "skill": "technical",
+        "gain": 0.5,
+        "money": 12
+      }
+    ]
+  },
+  {
+    "id": "caller",
+    "place": "radio",
+    "title": "Caller number nine",
+    "blurb": "Repeat the jingle on the air. The whole city is listening.",
+    "keeper": "\"You are live. No, now. You are live now.\"",
+    "kind": "memory",
+    "pace": 1.3,
+    "cost": 0,
+    "hours": 1,
+    "open": [7, 22],
+    "prizes": [
+      {
+        "text": "Two seconds of silence. On the radio that is a year.",
+        "calm": -1
+      },
+      {
+        "text": "You get the chorus.",
+        "calm": 3
+      },
+      {
+        "text": "They play it back at noon.",
+        "calm": 5,
+        "name": 0.6
+      },
+      {
+        "text": "Perfect. You win the envelope, and strangers hum it at you all day.",
+        "calm": 6,
+        "money": 15,
+        "name": 1
+      }
+    ]
+  },
+  {
+    "id": "catch",
+    "place": "port",
+    "title": "Haul the net",
+    "blurb": "Take the fish as they flash past. Mind the jellyfish.",
+    "keeper": "\"Sun is up. You are late.\"",
+    "kind": "targets",
+    "pace": 1.3,
+    "cost": 0,
+    "hours": 1,
+    "open": [5, 16],
+    "prizes": [
+      {
+        "text": "Mostly boot.",
+        "hygiene": -5
+      },
+      {
+        "text": "Enough for soup.",
+        "food": 10,
+        "hygiene": -6
+      },
+      {
+        "text": "A proper catch. The crew grills yours first.",
+        "food": 22,
+        "hygiene": -6,
+        "skill": "labor",
+        "gain": 0.2
+      },
+      {
+        "text": "The deck is silver with it. They pay you a share.",
+        "food": 25,
+        "hygiene": -6,
+        "money": 14,
+        "skill": "labor",
+        "gain": 0.3
+      }
+    ]
+  },
+  {
+    "id": "security",
+    "place": "airport",
+    "title": "Spot the bottle",
+    "blurb": "The belt will not wait. Point at what cannot fly.",
+    "keeper": "\"Shoes. Belt. Laptop. Regrets.\"",
+    "kind": "targets",
+    "pace": 1.4,
+    "cost": 0,
+    "hours": 1,
+    "open": [5, 23],
+    "prizes": [
+      {
+        "text": "A snow globe gets through. There will be a report.",
+        "calm": 1
+      },
+      {
+        "text": "You catch the obvious ones.",
+        "calm": 2,
+        "skill": "technical",
+        "gain": 0.1
+      },
+      {
+        "text": "The line moves. Forty people love you briefly.",
+        "calm": 5,
+        "skill": "technical",
+        "gain": 0.2
+      },
+      {
+        "text": "Nothing gets past you. They let you wear the vest.",
+        "calm": 8,
+        "skill": "technical",
+        "gain": 0.3
+      }
+    ]
+  },
+  {
+    "id": "flip",
+    "place": "diner",
+    "title": "Flip it for the regulars",
+    "blurb": "One pancake, one pan, six people at the counter watching.",
+    "keeper": "\"Sit anywhere. Not there. Anywhere.\"",
+    "kind": "timing",
+    "pace": 1,
+    "cost": 0,
+    "hours": 1,
+    "open": [6, 21],
+    "prizes": [
+      {
+        "text": "It is on the ceiling. It will come down when it is ready.",
+        "calm": 2
+      },
+      {
+        "text": "Folded, but edible. You are the one who eats it.",
+        "food": 10
+      },
+      {
+        "text": "Golden on both sides. It is yours, with syrup.",
+        "food": 18,
+        "calm": 3
+      },
+      {
+        "text": "Twice around in the air. The counter bangs its cups.",
+        "food": 22,
+        "calm": 6,
+        "name": 0.5
+      }
+    ]
+  },
+  {
+    "id": "haggle",
+    "place": "loan_shop",
+    "title": "Haggle for the watch",
+    "blurb": "You sell it to them for a friend. Every \"no\" raises it, until it does not.",
+    "keeper": "\"I have to call my guy.\" There is no guy.",
+    "kind": "push",
+    "pace": 1.2,
+    "cost": 0,
+    "hours": 1,
+    "open": [9, 18],
+    "prizes": [
+      {
+        "text": "They put it back in your hand, and point at the door.",
+        "calm": -2
+      },
+      {
+        "text": "A fair price. Your friend buys you a soda.",
+        "money": 4,
+        "skill": "people",
+        "gain": 0.1
+      },
+      {
+        "text": "Better than fair. You keep the difference.",
+        "money": 9,
+        "skill": "people",
+        "gain": 0.25
+      },
+      {
+        "text": "They pay it, and laugh, and ask if you want a job.",
+        "money": 15,
+        "skill": "people",
+        "gain": 0.4
+      }
+    ]
+  },
+  {
+    "id": "trivia",
+    "place": "library",
+    "title": "The quiet quiz",
+    "blurb": "Four call numbers. Say them back in a whisper.",
+    "keeper": "\"Shh.\" That is the whole greeting.",
+    "kind": "memory",
+    "pace": 1,
+    "cost": 0,
+    "hours": 1,
+    "open": [9, 20],
+    "prizes": [
+      {
+        "text": "You whispered a phone number.",
+        "calm": 1
+      },
+      {
+        "text": "You find one of the shelves.",
+        "skill": "technical",
+        "gain": 0.1,
+        "calm": 2
+      },
+      {
+        "text": "Three out of four, and nobody shushed you.",
+        "skill": "technical",
+        "gain": 0.25,
+        "calm": 3
+      },
+      {
+        "text": "All of them. The librarian almost smiles.",
+        "skill": "technical",
+        "gain": 0.4,
+        "calm": 5
+      }
+    ]
+  },
+  {
+    "id": "testdrive",
+    "place": "car_lot",
+    "title": "The two-minute test drive",
+    "blurb": "Every block is another gear. Bring it back before you scratch it.",
+    "keeper": "\"What would it take to get you into this one today?\"",
+    "kind": "push",
+    "pace": 1,
+    "cost": 0,
+    "hours": 1,
+    "open": [9, 19],
+    "prizes": [
+      {
+        "text": "That cone was already bent. You all agree on that.",
+        "calm": -1
+      },
+      {
+        "text": "Around the block, both hands on the wheel.",
+        "calm": 3
+      },
+      {
+        "text": "You find third gear, and a grin.",
+        "calm": 6
+      },
+      {
+        "text": "The long way back, windows down. For two minutes it was yours.",
+        "calm": 10
+      }
+    ]
+  },
+  {
+    "id": "raffle",
+    "place": "bus_stop",
+    "title": "Scratch a ticket",
+    "blurb": "Two dollars at the kiosk. Somebody has to win.",
+    "keeper": "\"Bus is coming.\" It is not.",
+    "kind": "luck",
+    "pace": 1,
+    "cost": 2,
+    "hours": 0,
+    "open": [6, 23],
+    "prizes": [
+      {
+        "text": "Nothing. The bin is full of nothing.",
+        "calm": -1
+      },
+      {
+        "text": "Your two dollars back.",
+        "money": 2
+      },
+      {
+        "text": "Five dollars. You check it twice.",
+        "money": 5,
+        "calm": 2
+      },
+      {
+        "text": "Fifteen dollars! The whole stop looks up.",
+        "money": 15,
+        "calm": 6
+      }
+    ]
+  }
+]

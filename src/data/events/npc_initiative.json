@@ -1,0 +1,2129 @@
+[
+  {
+    "id": "invite_coffee",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "invite_out",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{npc} has a free hour",
+    "text": "{npc} catches you at a good or bad time. \"Coffee? The cheap place. I'm not asking about your plans.\"",
+    "choices": [
+      {
+        "label": "Go",
+        "hint": "Costs $4 and 1 hour.",
+        "conditions": [["money", ">=", 4]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You talk about nothing important for a full hour. Luxury.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -4,
+                "reason": "Coffee with a friend"
+              },
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 3,
+                "affection": 8
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The coffee is terrible and you both keep drinking it, laughing.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -4,
+                "reason": "Coffee with a friend"
+              },
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 12
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": 9
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Another time",
+        "hint": "Free. A little distance.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Sure,\" says {npc}, to the pavement.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": -4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "invite_walk",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "invite_out",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "A long walk",
+    "text": "{npc} is walking across town and it costs nothing to come. \"I know a street with good windows.\"",
+    "choices": [
+      {
+        "label": "Walk with them",
+        "hint": "Free, 3 hours.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You rank other people's curtains. Harsh but fair.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 12
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 4,
+                "affection": 8
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It drizzles. You continue on principle.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 7
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -6
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Stay where you are",
+        "hint": "Keep your time and feet.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Your loss. There's one with a chandelier.\"",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": -3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ask_loan_small",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "ask_loan",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{npc} needs a little",
+    "text": "\"I hate this,\" says {npc}. \"Twenty dollars until payday. Or what passes for payday.\"",
+    "choices": [
+      {
+        "label": "Lend it",
+        "hint": "Costs $20. Due in two weeks.",
+        "conditions": [["money", ">=", 20]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Two weeks.\" {npc} writes it on their hand.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -20,
+                "reason": "Lent to a friend"
+              },
+              {
+                "type": "npc_loan",
+                "npc": "self",
+                "amount": 20,
+                "dueDays": 14
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 8,
+                "affection": 5
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "lent_money",
+                "weight": 0.5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "{npc} can't quite look at you, then does. \"Thank you.\"",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -20,
+                "reason": "Lent to a friend"
+              },
+              {
+                "type": "npc_loan",
+                "npc": "self",
+                "amount": 20,
+                "dueDays": 14
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 10,
+                "affection": 4
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "lent_money",
+                "weight": 0.5
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "You can't spare it",
+        "hint": "Free. It will sting a bit.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"No, sure. Forget I asked.\" You won't, and nor will they.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": -3,
+                "affection": -4
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "refused_help",
+                "weight": -0.3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ask_loan_big",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "ask_loan",
+    "weight": 10,
+    "cooldownDays": 120,
+    "once": false,
+    "conditions": [["money", ">=", 100]],
+    "npc": null,
+    "title": "A bigger ask",
+    "text": "{npc} has the bill in hand, folded small. \"It's $150. I've tried the other places. The other places want $190 back.\"",
+    "choices": [
+      {
+        "label": "Lend the $150",
+        "hint": "Costs $150 for a month. Might be slow.",
+        "conditions": [["money", ">=", 150]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They promise the first of next month and shake on it like it's 1890.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -150,
+                "reason": "Loan to a friend"
+              },
+              {
+                "type": "npc_loan",
+                "npc": "self",
+                "amount": 150,
+                "dueDays": 30
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 12,
+                "affection": 8
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "lent_money",
+                "weight": 0.7
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "\"I'll pay it back.\" The bill unfolds, and their shoulders with it.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -150,
+                "reason": "Loan to a friend"
+              },
+              {
+                "type": "npc_loan",
+                "npc": "self",
+                "amount": 150,
+                "dueDays": 30
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 14,
+                "affection": 8
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "lent_money",
+                "weight": 0.7
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Give $30, no strings",
+        "hint": "Costs $30. Not coming back.",
+        "conditions": [["money", ">=", 30]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Not enough, but not nothing. They know which.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -30,
+                "reason": "Gift to a friend"
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": 4
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "gift",
+                "weight": 0.3
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Say no",
+        "hint": "Free. They may hold it against you.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Right.\" The paper gets folded even smaller.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": -6,
+                "affection": -6
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "refused_help",
+                "weight": -0.4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "offer_shift",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "offer_work",
+    "weight": 10,
+    "cooldownDays": 45,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "A day going spare",
+    "text": "\"I know someone who needs hands tomorrow,\" says {npc}. \"Don't make me look bad.\"",
+    "choices": [
+      {
+        "label": "Say yes",
+        "hint": "Work tomorrow, paid in cash.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Tomorrow, then,\" says {npc}. \"Wear something you don't love.\"",
+            "effects": [
+              {
+                "type": "schedule",
+                "event": "offer_shift_day",
+                "minDays": 1,
+                "maxDays": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Pass",
+        "hint": "Keep the day. They may not offer soon.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Alright. Someone else gets to be grateful.\"",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "self",
+                "respect": -4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "offer_side_job",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "offer_work",
+    "weight": 10,
+    "cooldownDays": 70,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "A side job",
+    "text": "{npc} has a job today that needs two. \"Half each. Possibly there is a ladder.\"",
+    "choices": [
+      {
+        "label": "Join in",
+        "hint": "10 hours. Good money, sore body.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "There was a ladder. There were two. Good day.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 10
+              },
+              {
+                "type": "money",
+                "amount": 110,
+                "reason": "Side job"
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -14
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -4
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 8,
+                "affection": 5
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "hard_worker",
+                "weight": 0.4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The client adds three tasks and no dollars. You bond over it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 10
+              },
+              {
+                "type": "money",
+                "amount": 90,
+                "reason": "Side job"
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -14
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": 10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Not this time",
+        "hint": "Rest instead.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"I'll find another pair of knees.\"",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 5
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": -2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "couch_offer",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "offer_couch",
+    "weight": 10,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [["housing", "in", ["street", "shelter"]]],
+    "npc": null,
+    "title": "\"Stay at mine\"",
+    "text": "{npc} has been looking at you the way people look at weather. \"I've got a couch. It's short. It's inside.\"",
+    "choices": [
+      {
+        "label": "Accept",
+        "hint": "A roof for a while. Don't overstay.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It is short. It is inside. You sleep nine hours.",
+            "effects": [
+              {
+                "type": "couch",
+                "npc": "self"
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 20
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 12
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 6,
+                "affection": 6
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "helped",
+                "weight": 0.5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "There's a cat who had the couch first. You negotiate.",
+            "effects": [
+              {
+                "type": "couch",
+                "npc": "self"
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 14
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 14
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": 8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Thank them and decline",
+        "hint": "Keep your independence.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Offer's there.\" It is a hard thing to turn down.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "couch_offer_storm",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "offer_couch",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [
+      ["housing", "in", ["street", "shelter"]],
+      ["weather", "in", ["rain", "cold"]]
+    ],
+    "npc": null,
+    "title": "Not tonight you don't",
+    "text": "The forecast is ugly and {npc} has seen it. \"You're not doing tonight outside. Get your bag.\"",
+    "choices": [
+      {
+        "label": "Get your bag",
+        "hint": "Shelter from it, on their couch.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Rain hammers a window you're on the right side of.",
+            "effects": [
+              {
+                "type": "couch",
+                "npc": "self"
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 18
+              },
+              {
+                "type": "need",
+                "need": "health",
+                "amount": 5
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": 8
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "helped",
+                "weight": 0.6
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Soup from a can, a blanket with a tiger on it. Perfect.",
+            "effects": [
+              {
+                "type": "couch",
+                "npc": "self"
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 20
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": 15
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": 8
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "helped",
+                "weight": 0.6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say you've managed before",
+        "hint": "Free. A cold, long night.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You manage. {npc} shakes their head all the way home.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "health",
+                "amount": -8
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -12
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": -4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gift_food",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "give_gift",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Too much food",
+    "text": "{npc} arrives with a foil parcel. \"I cooked wrong. Too much. You're helping me.\"",
+    "choices": [
+      {
+        "label": "Accept it",
+        "hint": "Free. Eat well.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It is absolutely not too much for one person. You both pretend.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 30
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": 5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Still warm. You eat it standing up, eyes shut.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 35
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say you've eaten",
+        "hint": "Keep your pride. Stay hungry.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Then eat it tomorrow,\" they say, and then take it, seeing your face.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": -3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gift_useful",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "give_gift",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Something from a drawer",
+    "text": "{npc} holds out a transit card with value still on it. \"Found it. Don't make it a thing.\"",
+    "choices": [
+      {
+        "label": "Take it",
+        "hint": "Free. Saves fares.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You don't make it a thing. It is a bit of a thing.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 18,
+                "reason": "Fare card from a friend"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "There's more on it than they thought. They refuse to hear how much.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 28,
+                "reason": "Fare card from a friend"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Ask them to keep it",
+        "hint": "Free. You owe nothing.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They put it back in their pocket, slowly, to give you time.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "self",
+                "respect": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "news_hiring",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "share_news",
+    "weight": 10,
+    "cooldownDays": 50,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{npc} heard something",
+    "text": "\"Word is they're taking people on across from the bus stop. Unofficial. Go before the sign goes up.\"",
+    "choices": [
+      {
+        "label": "Go now",
+        "hint": "3 hours. A head start.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The manager is surprised to be applied to. You get a paid trial.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "money",
+                "amount": 35,
+                "reason": "Paid trial"
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Three people had the same unofficial word. Good practice anyway.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Thank them and stay",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Sign goes up Friday, then.\"",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "news_resource",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "share_news",
+    "weight": 10,
+    "cooldownDays": 80,
+    "once": false,
+    "conditions": [["housing", "in", ["street", "shelter", "couch", "motel", "shared_room"]]],
+    "npc": null,
+    "title": "A tip worth having",
+    "text": "{npc} lowers their voice. \"The back of the bakery, late afternoon. Bring a bag. Be polite.\"",
+    "choices": [
+      {
+        "label": "Go and be polite",
+        "hint": "2 hours. Food for days.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Day-old bread and one heroic cinnamon roll.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 35
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Slim pickings, mostly rye. Rye is still food.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 20
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Leave it for others",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Suit yourself. More rye for the rest.\"",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "favor_move",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "ask_favor",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "\"Are you busy today?\"",
+    "text": "{npc} is moving a wardrobe up three floors. The question was a trap.",
+    "choices": [
+      {
+        "label": "Help move it",
+        "hint": "5 hours. Tiring; they owe you one.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The wardrobe wins two rounds. You win the third.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 5
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -8
+              },
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 12
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 10,
+                "affection": 8
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "helped",
+                "weight": 0.6
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It won't fit. You leave it on the landing as a monument.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 5
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -8
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 8,
+                "affection": 9
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "helped",
+                "weight": 0.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Make an excuse",
+        "hint": "Free. They'll notice the excuse.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Your dentist appointment is met with deep, polite doubt.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": -6,
+                "affection": -4
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "refused_help",
+                "weight": -0.3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "favor_vouch",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "ask_favor",
+    "weight": 10,
+    "cooldownDays": 100,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "Would you vouch?",
+    "text": "{npc} needs a name on a form saying they're reliable. The form wants your signature and your address, if you have one.",
+    "choices": [
+      {
+        "label": "Sign for them",
+        "hint": "1 hour. Your name is on the line.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You sign. They fold the form like it's fragile.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 12,
+                "affection": 6
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "helped",
+                "weight": 0.6
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The office phones you to confirm. You use your best voice.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 12
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "helped",
+                "weight": 0.6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Decline",
+        "hint": "Free, and safe. It'll hurt.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"I get it,\" they say. It is unclear that they do.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": -8
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "refused_help",
+                "weight": -0.3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "betray_split",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "betray",
+    "weight": 6,
+    "cooldownDays": 150,
+    "once": false,
+    "conditions": [["npc.self.trust", "<", 55]],
+    "npc": null,
+    "title": "The split",
+    "text": "You and {npc} did a job together on a handshake. The client paid them. Their version of half is noticeably small.",
+    "choices": [
+      {
+        "label": "Take what's offered",
+        "hint": "Get $25. Swallow the rest.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"We good?\" You are not, and take the money.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 25,
+                "reason": "Short share of a job"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": -20
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "cheated_me",
+                "weight": -0.5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Argue for your half",
+        "hint": "2 hours. May get it, may end things.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You count the hours out loud. They hand over the rest, red-faced.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "money",
+                "amount": 55,
+                "reason": "Your half of a job"
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": -10,
+                "respect": 8
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "stood_ground",
+                "weight": -0.1
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "\"You're calling me a cheat?\" You are. Nothing comes of it but distance.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -12
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": -25,
+                "affection": -20
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "cheated_me",
+                "weight": -0.6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Let it go and remember",
+        "hint": "Get nothing. Know who they are.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You say it's fine in a voice that files it.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": -25
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "cheated_me",
+                "weight": -0.5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "betray_story",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "betray",
+    "weight": 6,
+    "cooldownDays": 150,
+    "once": false,
+    "conditions": [["npc.self.trust", "<", 50]],
+    "npc": null,
+    "title": "What {npc} said",
+    "text": "A shift went to someone else. It turns out {npc} told them you were unreliable, then applied for it.",
+    "choices": [
+      {
+        "label": "Confront them calmly",
+        "hint": "1 hour. Clears the air, or not.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"I panicked,\" they say. It's something.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": -10,
+                "respect": 8
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "stood_ground",
+                "weight": -0.1
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They deny it with great sincerity and poor detail.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": -20
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "cheated_me",
+                "weight": -0.4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Set the record straight with others",
+        "hint": "3 hours. Repairs your name.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Person by person, you're reliable again.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 5
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": -15
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "stood_ground",
+                "weight": -0.2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say nothing",
+        "hint": "Free. The story stands.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It travels a little further without you.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": -15
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "confess_secret",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "confess",
+    "weight": 10,
+    "cooldownDays": 120,
+    "once": false,
+    "conditions": [["npc.self.trust", ">=", 50]],
+    "npc": null,
+    "title": "\"Can I tell you something?\"",
+    "text": "{npc} hasn't been sleeping either. It comes out sideways, between other sentences: they're two months behind and nobody knows.",
+    "choices": [
+      {
+        "label": "Listen",
+        "hint": "2 hours. Trust grows.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You don't fix anything. That turns out to be fine.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 14,
+                "affection": 8
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "kept_secret",
+                "weight": 0.6
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They laugh at the end, surprised by it. So do you.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 12,
+                "affection": 10
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "kept_secret",
+                "weight": 0.6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Change the subject",
+        "hint": "Free. The door closes a little.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Anyway,\" says {npc}, and that's the end of that.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": -8,
+                "affection": -4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "confess_owe",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "confess",
+    "weight": 5,
+    "cooldownDays": 150,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "An apology, overdue",
+    "text": "\"That thing I said about you a while back,\" says {npc}. \"It wasn't fair. I've been carrying it around.\"",
+    "choices": [
+      {
+        "label": "Accept it",
+        "hint": "Free. Mends things.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They breathe out for what may be the first time in weeks.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 10,
+                "affection": 8
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "forgave_them",
+                "weight": 0.5
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "You tell them you'd forgotten. It's nearly true.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "affection": 10
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "forgave_them",
+                "weight": 0.4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say it's too late",
+        "hint": "Free. Final, for now.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Yeah. Alright.\" They don't argue, which is worse.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": -10,
+                "affection": -12
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "move_news",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "move_away",
+    "weight": 3,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [["day", ">=", 100]],
+    "npc": null,
+    "title": "{npc} is leaving",
+    "text": "\"Got an offer two states over. I leave today. I'm telling you before the others, don't make a face.\"",
+    "choices": [
+      {
+        "label": "Throw a small send-off",
+        "hint": "Costs $25. A proper goodbye.",
+        "conditions": [["money", ">=", 25]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A sheet cake with the wrong name, at a discount. Perfect.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -25,
+                "reason": "Send-off"
+              },
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "showed_up",
+                "weight": 0.8,
+                "floor": 0.6
+              },
+              {
+                "type": "npc_leaves",
+                "npc": "self"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Four people, one folding table, a speech that goes badly and well.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -25,
+                "reason": "Send-off"
+              },
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "showed_up",
+                "weight": 0.8,
+                "floor": 0.6
+              },
+              {
+                "type": "npc_leaves",
+                "npc": "self"
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Help them pack",
+        "hint": "4 hours. Quiet and real.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They give you the things that won't fit, including a good pan.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 10
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              },
+              {
+                "type": "npc_leaves",
+                "npc": "self"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say goodbye quickly",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Look after yourself.\" Then they are a gap in the week.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              },
+              {
+                "type": "npc_leaves",
+                "npc": "self"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "move_favor",
+    "category": "npc",
+    "trigger": "npc",
+    "initiative": "move_away",
+    "weight": 3,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [["day", ">=", 150]],
+    "npc": null,
+    "title": "Last week in town",
+    "text": "{npc} is going for good and can't take it all. \"Buy my stuff cheap, or just come and say you'll miss me.\"",
+    "choices": [
+      {
+        "label": "Buy a box of kit",
+        "hint": "Costs $40. Useful things, and help for them.",
+        "conditions": [["money", ">=", 40]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Pots, a lamp, a coat that nearly fits.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -40,
+                "reason": "Friend's moving sale"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": 6
+              },
+              {
+                "type": "npc_leaves",
+                "npc": "self"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They undercharge you badly and won't be corrected.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -40,
+                "reason": "Friend's moving sale"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "gift",
+                "weight": 0.5
+              },
+              {
+                "type": "npc_leaves",
+                "npc": "self"
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Say you'll miss them",
+        "hint": "Free, and true.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Good,\" they say, and look away for a bit.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "showed_up",
+                "weight": 0.6
+              },
+              {
+                "type": "npc_leaves",
+                "npc": "self"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "offer_shift_day",
+    "category": "npc",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "The day of the job",
+    "text": "The job {npc} lined up is today. Gloves are provided, in the sense that there is a box of single ones.",
+    "choices": [
+      {
+        "label": "Show up",
+        "hint": "8 hours of work, paid in cash.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Boxes up, boxes down. {npc}'s name stays clean.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 8
+              },
+              {
+                "type": "money",
+                "amount": 65,
+                "reason": "Work through a friend"
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -10
+              },
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 2
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 6
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "hard_worker",
+                "weight": 0.4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It's cleaning, not lifting. You do it well and it gets noticed.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 7
+              },
+              {
+                "type": "money",
+                "amount": 60,
+                "reason": "Work through a friend"
+              },
+              {
+                "type": "skill",
+                "skill": "service",
+                "amount": 3
+              },
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": 6,
+                "respect": 4
+              },
+              {
+                "type": "remember",
+                "npc": "self",
+                "kind": "hard_worker",
+                "weight": 0.4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Back out",
+        "hint": "Keep the day. {npc} vouched for you.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"I told them you were solid,\" says {npc}, and hangs up.",
+            "effects": [
+              {
+                "type": "relationship",
+                "npc": "self",
+                "trust": -8,
+                "respect": -6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,304 @@
+[
+  {
+    "id": "ana_greet_1",
+    "npc": "ana",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Hi. The third outlet from the window works. You didn't get that from me."
+  },
+  {
+    "id": "ana_greet_2",
+    "npc": "ana",
+    "intent": "greet",
+    "conditions": [],
+    "text": "Oh, hello. I was arguing with the returns bin."
+  },
+  {
+    "id": "ana_greet_3",
+    "npc": "ana",
+    "intent": "greet",
+    "conditions": [],
+    "text": "You look like you need a chair more than a book."
+  },
+  {
+    "id": "ana_greet_warm_1",
+    "npc": "ana",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "I set something aside for you. It's about boats, but trust me."
+  },
+  {
+    "id": "ana_greet_warm_2",
+    "npc": "ana",
+    "intent": "greet_warm",
+    "conditions": [],
+    "text": "There you are. Room two is empty and I've told it about you."
+  },
+  {
+    "id": "ana_greet_cold_1",
+    "npc": "ana",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "The computers are first come, first served."
+  },
+  {
+    "id": "ana_greet_cold_2",
+    "npc": "ana",
+    "intent": "greet_cold",
+    "conditions": [],
+    "text": "We close at eight. Please don't make me do the lights."
+  },
+  {
+    "id": "ana_chat_1",
+    "npc": "ana",
+    "intent": "chat",
+    "conditions": [],
+    "text": "Someone returned a cookbook with a bookmark made of bacon. Cooked, mercifully."
+  },
+  {
+    "id": "ana_chat_2",
+    "npc": "ana",
+    "intent": "chat",
+    "conditions": [],
+    "text": "The county cut our hours and sent a banner about community."
+  },
+  {
+    "id": "ana_chat_3",
+    "npc": "ana",
+    "intent": "chat",
+    "conditions": [],
+    "text": "People think libraries are quiet. You should hear the printer."
+  },
+  {
+    "id": "ana_chat_4",
+    "npc": "ana",
+    "intent": "chat",
+    "conditions": [],
+    "text": "I shelve the job-hunting books at eye level. It's the only policy I control."
+  },
+  {
+    "id": "ana_goal_1",
+    "npc": "ana",
+    "intent": "goal",
+    "conditions": [],
+    "text": "I wrote four pages last night. Two were good, which is a scandal."
+  },
+  {
+    "id": "ana_goal_2",
+    "npc": "ana",
+    "intent": "goal",
+    "conditions": [],
+    "text": "The book's still in the drawer. I've started opening the drawer."
+  },
+  {
+    "id": "ana_economy_1",
+    "npc": "ana",
+    "intent": "economy",
+    "conditions": [],
+    "text": "When times get tight, the computers are booked by eight."
+  },
+  {
+    "id": "ana_flirt_yes_1",
+    "npc": "ana",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "Are you flirting in the reference section? ...Carry on, quietly."
+  },
+  {
+    "id": "ana_flirt_yes_2",
+    "npc": "ana",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "That was terrible. Say another one."
+  },
+  {
+    "id": "ana_flirt_yes_3",
+    "npc": "ana",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "I was going to pretend I didn't notice you. I can't keep it up."
+  },
+  {
+    "id": "ana_flirt_yes_4",
+    "npc": "ana",
+    "intent": "flirt_yes",
+    "conditions": [],
+    "text": "You've just made me lose my place, and I'm a professional."
+  },
+  {
+    "id": "ana_flirt_no_1",
+    "npc": "ana",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "Oh. That's kind. I'm going to go and shelve something."
+  },
+  {
+    "id": "ana_flirt_no_2",
+    "npc": "ana",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "I like talking to you. Let's keep it at talking."
+  },
+  {
+    "id": "ana_flirt_no_3",
+    "npc": "ana",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "Not today. I'm mostly a cardigan and worry today."
+  },
+  {
+    "id": "ana_flirt_no_4",
+    "npc": "ana",
+    "intent": "flirt_no",
+    "conditions": [],
+    "text": "I think you're reading more into the study room than is printed there."
+  },
+  {
+    "id": "ana_date_good_1",
+    "npc": "ana",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "I haven't checked the time once. That's unheard of; I stamp dates for a living."
+  },
+  {
+    "id": "ana_date_good_2",
+    "npc": "ana",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "You let me talk about the book for an hour and asked a follow-up. Unfair."
+  },
+  {
+    "id": "ana_date_good_3",
+    "npc": "ana",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "Can we do this again before it gets sensible?"
+  },
+  {
+    "id": "ana_date_good_4",
+    "npc": "ana",
+    "intent": "date_good",
+    "conditions": [],
+    "text": "I'm going to replay the walk home for some days."
+  },
+  {
+    "id": "ana_date_flat_1",
+    "npc": "ana",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "That was nice. Nice like a waiting room with good chairs."
+  },
+  {
+    "id": "ana_date_flat_2",
+    "npc": "ana",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "We were both somewhere else tonight, I think."
+  },
+  {
+    "id": "ana_date_flat_3",
+    "npc": "ana",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "I kept starting sentences and filing them."
+  },
+  {
+    "id": "ana_date_flat_4",
+    "npc": "ana",
+    "intent": "date_flat",
+    "conditions": [],
+    "text": "Let's call it a draft."
+  },
+  {
+    "id": "ana_commit_yes_1",
+    "npc": "ana",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "Yes. I was hoping you'd ask so I wouldn't have to make a list."
+  },
+  {
+    "id": "ana_commit_yes_2",
+    "npc": "ana",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "Yes. You may have a drawer. Not the manuscript drawer."
+  },
+  {
+    "id": "ana_commit_yes_3",
+    "npc": "ana",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "I'd like that. Very much, and in writing."
+  },
+  {
+    "id": "ana_commit_yes_4",
+    "npc": "ana",
+    "intent": "commit_yes",
+    "conditions": [],
+    "text": "Yes. I've already been saying 'we' by accident."
+  },
+  {
+    "id": "ana_commit_no_1",
+    "npc": "ana",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "Not yet. I want to say it when I'm sure and not just happy."
+  },
+  {
+    "id": "ana_commit_no_2",
+    "npc": "ana",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "I need it to go slower than this."
+  },
+  {
+    "id": "ana_commit_no_3",
+    "npc": "ana",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "I can't promise that with things as they are."
+  },
+  {
+    "id": "ana_commit_no_4",
+    "npc": "ana",
+    "intent": "commit_no",
+    "conditions": [],
+    "text": "Ask me in a while. I mean that as an invitation."
+  },
+  {
+    "id": "ana_break_up_1",
+    "npc": "ana",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "I kept waiting for a week when you'd be here for it. I can't keep waiting."
+  },
+  {
+    "id": "ana_break_up_2",
+    "npc": "ana",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "This isn't working. I've reread it several ways."
+  },
+  {
+    "id": "ana_break_up_3",
+    "npc": "ana",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "I care about you. I can't be the last thing on your list and call it us."
+  },
+  {
+    "id": "ana_break_up_4",
+    "npc": "ana",
+    "intent": "break_up",
+    "conditions": [],
+    "text": "I'd like my key back. The library will stay open to you."
+  },
+  {
+    "id": "ana_memory_let_down_1",
+    "npc": "ana",
+    "intent": "memory",
+    "memory": "let_down",
+    "conditions": [],
+    "text": "My manager found you asleep in {month}. I said you were researching dreams."
+  }
+]

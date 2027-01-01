@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-desktop/
+release/
+coverage/
+test-results/
+playwright-report/
+*.log
+.env*

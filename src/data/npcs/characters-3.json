@@ -1,0 +1,223 @@
+[
+  {
+    "id": "lorraine",
+    "name": "Lorraine Beck",
+    "age": 51,
+    "pronouns": "she",
+    "role": "Desk sergeant",
+    "blurb": "Twenty-four years in, the last six at the front desk. Writes everything down and reads it back to you.",
+    "traits": {
+      "generosity": 0.5,
+      "honesty": 0.9,
+      "ambition": 0.3,
+      "patience": 0.9
+    },
+    "start": {
+      "met": false,
+      "trust": 36,
+      "affection": 31,
+      "respect": 35,
+      "mood": 57
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "get a second person on the night desk",
+      "pace": 3,
+      "risk": 0.12,
+      "achieved": "got a second chair on nights, and someone in it",
+      "failed": "was told the night desk is \"adequately resourced\""
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 7,
+        "to": 16,
+        "place": "police"
+      },
+      {
+        "days": "weekend",
+        "from": 7,
+        "to": 12,
+        "place": "police"
+      },
+      {
+        "days": "weekday",
+        "from": 17,
+        "to": 19,
+        "place": "diner"
+      }
+    ],
+    "links": [
+      {
+        "to": "anselm",
+        "strength": 0.8
+      },
+      {
+        "to": "ruben",
+        "strength": 0.5
+      },
+      {
+        "to": "dolores",
+        "strength": 0.6
+      },
+      {
+        "to": "nkechi",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 3,
+      "hair": 4,
+      "top": 0,
+      "style": "bun"
+    }
+  },
+  {
+    "id": "anselm",
+    "name": "Anselm Pryor",
+    "age": 34,
+    "pronouns": "he",
+    "role": "Records clerk at the police station",
+    "blurb": "Civilian staff. Knows which form you actually need, which is never the one you were given.",
+    "traits": {
+      "generosity": 0.8,
+      "honesty": 0.8,
+      "ambition": 0.6,
+      "patience": 0.7
+    },
+    "start": {
+      "met": false,
+      "trust": 39,
+      "affection": 34,
+      "respect": 33,
+      "mood": 54
+    },
+    "employed": true,
+    "romance": true,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "finish his paralegal certificate",
+      "pace": 4,
+      "risk": 0.08,
+      "achieved": "passed the paralegal exam and framed the letter slightly crooked",
+      "failed": "let the course lapse when the overtime ran him flat"
+    },
+    "schedule": [
+      {
+        "days": "weekday",
+        "from": 9,
+        "to": 17,
+        "place": "police"
+      },
+      {
+        "days": "weekday",
+        "from": 18,
+        "to": 20,
+        "place": "library"
+      },
+      {
+        "days": "weekend",
+        "from": 11,
+        "to": 14,
+        "place": "cafe"
+      }
+    ],
+    "links": [
+      {
+        "to": "lorraine",
+        "strength": 0.8
+      },
+      {
+        "to": "priya",
+        "strength": 0.6
+      },
+      {
+        "to": "keisha",
+        "strength": 0.4
+      }
+    ],
+    "look": {
+      "skin": 1,
+      "hair": 1,
+      "top": 5,
+      "style": "short"
+    }
+  },
+  {
+    "id": "ruben",
+    "name": "Ruben Castellanos",
+    "age": 58,
+    "pronouns": "he",
+    "role": "Owner of the gun shop",
+    "blurb": "Sells to hunters and frightened people, and tries to work out which is which. Turns some away.",
+    "traits": {
+      "generosity": 0.5,
+      "honesty": 0.9,
+      "ambition": 0.3,
+      "patience": 0.8
+    },
+    "start": {
+      "met": false,
+      "trust": 36,
+      "affection": 31,
+      "respect": 35,
+      "mood": 56
+    },
+    "employed": true,
+    "romance": false,
+    "canHost": false,
+    "canHire": false,
+    "help": "none",
+    "goal": {
+      "text": "close the shop on Sundays and still make the rent",
+      "pace": 3,
+      "risk": 0.1,
+      "achieved": "locked up on a Sunday and went fishing",
+      "failed": "went back to seven days when the lease went up"
+    },
+    "schedule": [
+      {
+        "days": "all",
+        "from": 9,
+        "to": 19,
+        "place": "gun_shop"
+      },
+      {
+        "days": "weekday",
+        "from": 7,
+        "to": 9,
+        "place": "diner"
+      }
+    ],
+    "links": [
+      {
+        "to": "lorraine",
+        "strength": 0.5
+      },
+      {
+        "to": "walt",
+        "strength": 0.6
+      },
+      {
+        "to": "corey",
+        "strength": 0.4
+      },
+      {
+        "to": "gordon",
+        "strength": 0.3
+      }
+    ],
+    "look": {
+      "skin": 2,
+      "hair": 3,
+      "top": 3,
+      "style": "cap"
+    }
+  }
+]

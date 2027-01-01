@@ -1,0 +1,1143 @@
+[
+  {
+    "id": "freeze_rumour",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 6,
+    "cooldownDays": 300,
+    "once": false,
+    "conditions": [
+      ["phase", "in", ["boom", "normal"]],
+      ["day", ">=", 40]
+    ],
+    "npc": null,
+    "title": "Orders are thin",
+    "text": "The warehouse signs saying NOW HIRING have come down. A driver says his company stopped replacing people who quit. Nobody calls it anything yet.",
+    "choices": [
+      {
+        "label": "Build a cushion now",
+        "hint": "3 hours of penny-pinching. Steadier later.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You cancel, trim and stash. It feels silly in the sunshine.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "money",
+                "amount": 25,
+                "reason": "Trimmed spending"
+              },
+              {
+                "type": "flag",
+                "flag": "cushion",
+                "value": 1
+              },
+              {
+                "type": "schedule",
+                "event": "hard_months",
+                "minDays": 45,
+                "maxDays": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Carry on as normal",
+        "hint": "Free. No preparation.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Probably nothing.",
+            "effects": [
+              {
+                "type": "schedule",
+                "event": "hard_months",
+                "minDays": 45,
+                "maxDays": 100
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The signs stay down. You decide not to think about the signs.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              },
+              {
+                "type": "schedule",
+                "event": "hard_months",
+                "minDays": 45,
+                "maxDays": 100
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Take a class while it's cheap",
+        "hint": "Costs $60, 8 hours. Skill lasts.",
+        "conditions": [["money", ">=", 60]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Half the room has the same idea.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -60,
+                "reason": "Short class"
+              },
+              {
+                "type": "time",
+                "hours": 8
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 6
+              },
+              {
+                "type": "schedule",
+                "event": "hard_months",
+                "minDays": 45,
+                "maxDays": 100
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      }
+    ]
+  },
+  {
+    "id": "hard_months",
+    "category": "economy",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "What the signs meant",
+    "text": "Those missing hiring signs turned out to be a preview. Prices are up, shifts are thinner and everyone is suddenly interested in soup.",
+    "choices": [
+      {
+        "label": "Live lean for a while",
+        "hint": "Lose some calm. Keep your money.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You learn six things to do with a lentil.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              },
+              {
+                "type": "money",
+                "amount": 20,
+                "reason": "Lean month savings"
+              },
+              {
+                "type": "skill",
+                "skill": "service",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Pick up whatever is going",
+        "hint": "Extra hours, extra strain.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Flyers, flat-pack, a day as a sign holder.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 8
+              },
+              {
+                "type": "money",
+                "amount": 60,
+                "reason": "Odd jobs"
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -14
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Lean on your cushion",
+        "hint": "No cost. You prepared for this.",
+        "conditions": [["flag.cushion", ">=", 1]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The thing you did months ago quietly does its job.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              },
+              {
+                "type": "money",
+                "amount": 45,
+                "reason": "Savings from trimming early"
+              }
+            ]
+          }
+        ],
+        "blocked": "You didn't build a cushion."
+      }
+    ]
+  },
+  {
+    "id": "food_prices",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 120,
+    "once": false,
+    "conditions": [["phase", "in", ["boom", "normal", "slowdown"]]],
+    "npc": null,
+    "title": "Eggs",
+    "text": "A dozen eggs now costs what a dozen eggs plus a small chicken used to. The shop has put up an apologetic sign and a security tag.",
+    "choices": [
+      {
+        "label": "Stock up on staples",
+        "hint": "Costs $30. Takes the edge off hunger.",
+        "conditions": [["money", ">=", 30]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Rice, beans, oats. A pantry of pure sense.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -30,
+                "reason": "Bulk staples"
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 20
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Change what you eat",
+        "hint": "Free. Hunger and grumbling.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You and cabbage reach an understanding.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": -8
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "You find a late-day discount rack. A small victory.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 5
+              },
+              {
+                "type": "time",
+                "hours": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wage_squeeze",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [
+      ["employed", "==", true],
+      ["day", ">=", 100]
+    ],
+    "npc": null,
+    "title": "Raises, under review",
+    "text": "A memo says raises are \"under review\". The same week the bus, the soup and the rent all announce generous ones of their own.",
+    "choices": [
+      {
+        "label": "Ask for the real number",
+        "hint": "Risky talk with the boss. May pay off.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You bring receipts, literally. They find another point or two.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 120,
+                "reason": "Extra adjustment"
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 5
+              },
+              {
+                "type": "performance",
+                "amount": 2
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "\"We're all feeling it,\" says someone with a new car.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": -5
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say thank you",
+        "hint": "Free. A small gain at work, a sore mood.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You say thank you for the review.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -9
+              },
+              {
+                "type": "performance",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fund_dip",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 200,
+    "once": false,
+    "conditions": [
+      ["savings", ">", 500],
+      ["phase", "in", ["slowdown", "recession"]]
+    ],
+    "npc": null,
+    "title": "The line goes down",
+    "text": "The news is certain: the market fell. A man on a screen is very excited about it.",
+    "choices": [
+      {
+        "label": "Put more in",
+        "hint": "Costs $200. Cheap now, maybe cheaper later.",
+        "conditions": [["money", ">=", 200]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You buy while everyone else is shouting.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -200,
+                "reason": "Bought during a dip"
+              },
+              {
+                "type": "schedule",
+                "event": "fund_recovery",
+                "minDays": 60,
+                "maxDays": 140
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Stop looking",
+        "hint": "Free. Calm, if you can.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You delete the app, then reinstall it, then delete it.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "You genuinely forget. A rare talent.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fund_recovery",
+    "category": "economy",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "The line, later",
+    "text": "The money you put in while the man on the screen was shouting has had some months to think.",
+    "choices": [
+      {
+        "label": "Look",
+        "hint": "No cost.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 3,
+            "text": "Up. The man on the screen is now excited in the other direction.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 260,
+                "reason": "Gain on dip purchase"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 10
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "Still down a bit. These things take the time they take.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 180,
+                "reason": "Sold part at a loss"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bank_fee",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 90,
+    "once": false,
+    "conditions": [
+      ["has.bank", "==", true],
+      ["money", "<", 150],
+      ["flag.no_fee_bank", "==", 0]
+    ],
+    "npc": null,
+    "title": "A fee for having too little",
+    "text": "Your bank has charged you $12 for not keeping enough money with your bank.",
+    "choices": [
+      {
+        "label": "Call and dispute",
+        "hint": "2 hours. Often refunded. You may still pay the $12.",
+        "conditions": [["money", ">=", 12]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "After a song about your importance, they reverse it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They explain that the fee is for your convenience, and keep it.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 2
+              },
+              {
+                "type": "money",
+                "amount": -12,
+                "reason": "Low balance fee"
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -6
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the $12 if they say no."
+      },
+      {
+        "label": "Switch to a no-fee account",
+        "hint": "3 hours of forms. No more fees.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "A small credit union. A pen on a chain. Peace.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "flag",
+                "flag": "no_fee_bank",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Pay and move on",
+        "hint": "Costs $12.",
+        "conditions": [["money", ">=", 12]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The fee for being short makes you shorter.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -12,
+                "reason": "Low balance fee"
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      }
+    ]
+  },
+  {
+    "id": "card_offer",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [["credit", ">=", 560]],
+    "npc": null,
+    "title": "Pre-approved",
+    "text": "A shiny letter says you are pre-approved and pre-admired. The interest rate is on page four in pale gray.",
+    "choices": [
+      {
+        "label": "Read page four and decline",
+        "hint": "1 hour. Learn what traps look like.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Page five is worse. You feel wise and slightly sick.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "credit",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Take it for emergencies",
+        "hint": "Free now. Temptation, and a fee later.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The card arrives. It is very pleased with itself.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "schedule",
+                "event": "card_fee",
+                "minDays": 30,
+                "maxDays": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Bin it",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Admired no longer.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "card_fee",
+    "category": "economy",
+    "trigger": "chained",
+    "weight": 10,
+    "cooldownDays": 0,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "Annual fee",
+    "text": "The pre-admiring card has remembered it has an annual fee, mentioned in the pale gray you may have skimmed.",
+    "choices": [
+      {
+        "label": "Pay it and keep the card",
+        "hint": "Costs $39. Helps your credit.",
+        "conditions": [["money", ">=", 39]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It stays, smug, in your wallet.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -39,
+                "reason": "Card annual fee"
+              },
+              {
+                "type": "credit",
+                "amount": 12
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Cancel it",
+        "hint": "1 hour on hold. Small credit dip.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They offer you three gifts and a lower fee. You are made of stone.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "credit",
+                "amount": -6
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bus_cuts",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [],
+    "npc": null,
+    "title": "Service adjustment",
+    "text": "Your bus is being adjusted from \"sometimes\" to \"rarely\". There is a public comment meeting at 2 p.m. on a weekday.",
+    "choices": [
+      {
+        "label": "Go and speak",
+        "hint": "4 hours. You might save the route.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Your two minutes are good. The route survives on weekdays.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 5
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "relationship",
+                "npc": "priya",
+                "respect": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The chair thanks you and checks a watch.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Allow more time to travel",
+        "hint": "Free. You lose sleep to earlier starts.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You meet the 5:10, and the people of the 5:10.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -12
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -5
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boom_offer",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 120,
+    "once": false,
+    "conditions": [["phase", "==", "boom"]],
+    "npc": null,
+    "title": "Everyone is hiring",
+    "text": "Signs in every window. A recruiter calls you \"talent\", a word last used on you never.",
+    "choices": [
+      {
+        "label": "Use it to push for more pay",
+        "hint": "May win a bonus, may annoy.",
+        "conditions": [["employed", "==", true]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They match it before you finish the sentence.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": 180,
+                "reason": "Retention bonus"
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "\"Good luck out there,\" says your boss, warmly, terribly.",
+            "effects": [
+              {
+                "type": "performance",
+                "amount": -6
+              }
+            ]
+          }
+        ],
+        "blocked": "You need a job to bargain with."
+      },
+      {
+        "label": "Take extra work while it lasts",
+        "hint": "Extra hours, extra pay.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Booms are loud and so are your feet.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 10
+              },
+              {
+                "type": "money",
+                "amount": 95,
+                "reason": "Boom-time extra work"
+              },
+              {
+                "type": "need",
+                "need": "sleep",
+                "amount": -12
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "A banquet shift with leftovers.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 9
+              },
+              {
+                "type": "money",
+                "amount": 80,
+                "reason": "Banquet shift"
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 25
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Stay as you are",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The signs will wait. For a while.",
+            "effects": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "price_of_heat",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 150,
+    "once": false,
+    "conditions": [["housing", "in", ["studio", "one_bedroom", "owned"]]],
+    "npc": null,
+    "title": "The utility adjustment",
+    "text": "A notice explains a new charge called a recovery surcharge. It does not say what was lost.",
+    "choices": [
+      {
+        "label": "Seal windows and cut use",
+        "hint": "3 hours and $20. Keeps the surcharge off.",
+        "conditions": [["money", ">=", 20]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Tape, plastic film and a sense of great competence.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "money",
+                "amount": -20,
+                "reason": "Weatherproofing"
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The film goes on wrinkled. It works anyway, mostly.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -20,
+                "reason": "Weatherproofing"
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Pay the surcharge",
+        "hint": "Costs $55.",
+        "conditions": [["money", ">=", 55]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Something has been recovered. Not by you.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -55,
+                "reason": "Utility surcharge"
+              }
+            ]
+          }
+        ],
+        "blocked": "You don't have the money for this."
+      },
+      {
+        "label": "Sit in the dark more",
+        "hint": "Free. Gloomy.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Thrifty and faintly Victorian.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "benefit_cliff",
+    "category": "economy",
+    "trigger": "random",
+    "weight": 10,
+    "cooldownDays": 60,
+    "once": true,
+    "conditions": [
+      ["employed", "==", true],
+      ["housing", "in", ["couch", "motel", "shared_room"]],
+      ["npc.priya.met", "==", true],
+      ["npc.priya.gone", "==", false]
+    ],
+    "npc": "priya",
+    "title": "Congratulations, you earn too much",
+    "text": "Your last few paychecks have lifted you just over a benefit line. You are now richer on paper and poorer in the cupboard.",
+    "choices": [
+      {
+        "label": "Appeal with Priya",
+        "hint": "4 hours. May keep help a while.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Priya finds a transition clause in a footnote of a footnote.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "money",
+                "amount": 75,
+                "reason": "Transitional benefit"
+              },
+              {
+                "type": "relationship",
+                "npc": "priya",
+                "trust": 6
+              },
+              {
+                "type": "remember",
+                "npc": "priya",
+                "kind": "showed_up",
+                "weight": 0.3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "There was a clause. It expired in spring.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 4
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -8
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Tighten up",
+        "hint": "Free. It stings.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You redo the sum. It does not improve.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -10
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": -10
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

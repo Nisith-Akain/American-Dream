@@ -1,0 +1,302 @@
+[
+  {
+    "id": "county_fair",
+    "name": "A day at the county fair",
+    "blurb": "A bus out past the edge of town, a goat barn and something fried.",
+    "scene": "road",
+    "days": 1,
+    "cost": 60,
+    "note": "Estimate: round-trip coach, gate ticket, food.",
+    "calm": 9,
+    "stories": [
+      "You judged the pigs privately and disagreed with the ribbons.",
+      "You ate something on a stick and have no further questions."
+    ],
+    "moment": "a day among goats and fried things"
+  },
+  {
+    "id": "hot_springs",
+    "name": "A day at the hot springs",
+    "blurb": "Warm water, a cold towel and nobody who knows your name.",
+    "scene": "mountains",
+    "days": 1,
+    "cost": 130,
+    "note": "Estimate: round-trip shuttle, pool pass, lunch.",
+    "calm": 14,
+    "stories": [
+      "You stayed in until your fingers were a topographic map.",
+      "A stranger in the next pool told you about their divorce, peacefully."
+    ],
+    "moment": "an afternoon boiled gently in a mountain pool"
+  },
+  {
+    "id": "lake_weekend",
+    "name": "A cabin at the lake",
+    "blurb": "Two nights, one canoe, no signal.",
+    "scene": "lake",
+    "days": 2,
+    "cost": 320,
+    "note": "Estimate: two cabin nights, shared ride, groceries.",
+    "calm": 22,
+    "stories": [
+      "The canoe went in a circle for an hour. It was the best hour of the year.",
+      "It rained both days. You read a whole book, on purpose."
+    ],
+    "moment": "two days at a lake with no signal"
+  },
+  {
+    "id": "family_visit",
+    "name": "A week with family",
+    "blurb": "A long coach ride to a couch you already know and questions about your plans.",
+    "scene": "road",
+    "days": 7,
+    "cost": 540,
+    "note": "Estimate: round-trip coach, small gifts, share of groceries.",
+    "calm": 24,
+    "stories": [
+      "You answered \"how is work\" nine times and got better each time.",
+      "Someone made the dish. You had not known how much you missed it."
+    ],
+    "moment": "a week at a family table"
+  },
+  {
+    "id": "city_weekend",
+    "name": "A weekend in Chicago",
+    "blurb": "Big buildings, a museum and a sandwich with a reputation.",
+    "scene": "city",
+    "days": 3,
+    "cost": 620,
+    "note": "Estimate: coach or cheap flight, two hostel nights, transit, meals.",
+    "calm": 26,
+    "stories": [
+      "You stood under a painting for eleven minutes and felt tall.",
+      "You got lost on purpose, then by accident."
+    ],
+    "moment": "a weekend looking up at other buildings"
+  },
+  {
+    "id": "desert_road",
+    "name": "A desert road trip",
+    "blurb": "A shared rental, a long straight road and a sky with too many stars.",
+    "scene": "desert",
+    "days": 4,
+    "cost": 690,
+    "note": "Estimate: shared rental car, fuel, two motel nights, one camp night, food.",
+    "calm": 32,
+    "stories": [
+      "The radio gave out. You sang, badly and at length.",
+      "You saw the whole night sky and said nothing for an hour."
+    ],
+    "moment": "a night under more stars than expected"
+  },
+  {
+    "id": "snow_lodge",
+    "name": "A snow lodge",
+    "blurb": "Borrowed boots, a woodstove and silence with snow on it.",
+    "scene": "snow",
+    "days": 5,
+    "cost": 1150,
+    "note": "Estimate: transport, shared lodge room, rented gear, meals.",
+    "calm": 36,
+    "stories": [
+      "You fell down repeatedly and laughed at each one.",
+      "You watched snow from a window for most of a day and counted it well spent."
+    ],
+    "moment": "a day spent watching snow fall"
+  },
+  {
+    "id": "beach_week",
+    "name": "A week at the beach",
+    "blurb": "Flights, a small room, and sand in everything you own.",
+    "scene": "beach",
+    "days": 6,
+    "cost": 1450,
+    "note": "Estimate: economy flight, budget room, meals.",
+    "calm": 42,
+    "stories": [
+      "By day three you had stopped checking what things cost. By day five you had started again.",
+      "You fell asleep in the sun and woke up as someone with no deadlines."
+    ],
+    "moment": "a week by the sea, paid for in advance"
+  },
+  {
+    "id": "gulf_coast",
+    "name": "Ten days on the Gulf coast",
+    "blurb": "A small rented cottage, shrimp on paper plates and no alarm.",
+    "scene": "beach",
+    "days": 10,
+    "cost": 2100,
+    "note": "Estimate: flight, rented cottage share, groceries, a few meals out.",
+    "calm": 48,
+    "stories": [
+      "By the end you were on first-name terms with a pelican.",
+      "You forgot what day it was and did not go to find out."
+    ],
+    "moment": "ten days without knowing the date"
+  },
+  {
+    "id": "island_fortnight",
+    "name": "Two weeks on an island",
+    "blurb": "Flights, a ferry and a hammock you have plans for.",
+    "scene": "island",
+    "days": 14,
+    "cost": 4200,
+    "note": "Estimate: flights, ferry, guesthouse, meals, a boat day.",
+    "calm": 60,
+    "stories": [
+      "You learned one greeting, used it constantly and were forgiven.",
+      "On day nine you stopped checking your phone. On day ten you could not find it and did not mind."
+    ],
+    "moment": "two weeks by a warm sea, fully paid"
+  },
+  {
+    "id": "river_float",
+    "name": "A day floating the river",
+    "blurb": "An inner tube and a slow current.",
+    "scene": "lake",
+    "days": 1,
+    "cost": 75,
+    "note": "Estimate: tube rental, bus, lunch.",
+    "calm": 12,
+    "stories": [
+      "You drifted past the same heron twice. It was not impressed.",
+      "Your tube got away without you. A family in a canoe returned it."
+    ],
+    "moment": "an afternoon going nowhere on purpose"
+  },
+  {
+    "id": "big_city_day",
+    "name": "A day in the next city",
+    "blurb": "A coach there, a coach back and a skyline in between.",
+    "scene": "city",
+    "days": 1,
+    "cost": 95,
+    "note": "Estimate: round-trip coach, museum, lunch.",
+    "calm": 10,
+    "stories": [
+      "You looked up so long a stranger looked up too.",
+      "You got lost and found the best dumplings of your life."
+    ],
+    "moment": "a day of looking up"
+  },
+  {
+    "id": "orchard_weekend",
+    "name": "A weekend at an orchard",
+    "blurb": "Pick fruit, eat fruit, regret some fruit.",
+    "scene": "road",
+    "days": 2,
+    "cost": 210,
+    "note": "Estimate: shared ride, one room, meals.",
+    "calm": 18,
+    "stories": [
+      "You came home with more apples than any person can justify.",
+      "A goat ate the map. Nobody needed it."
+    ],
+    "moment": "a weekend outnumbered by apples"
+  },
+  {
+    "id": "dune_camp",
+    "name": "Camping in the dunes",
+    "blurb": "Sand in everything, stars over all of it.",
+    "scene": "desert",
+    "days": 2,
+    "cost": 180,
+    "note": "Estimate: gear rental, gas, food.",
+    "calm": 20,
+    "stories": [
+      "You counted shooting stars until you lost count and did not mind.",
+      "The tent collapsed at three. You slept under the sky and were glad."
+    ],
+    "moment": "a night with more stars than sense"
+  },
+  {
+    "id": "pine_cabin",
+    "name": "A cabin in the pines",
+    "blurb": "A wood stove, a porch and nothing on the calendar.",
+    "scene": "mountains",
+    "days": 3,
+    "cost": 420,
+    "note": "Estimate: cabin, shared ride, groceries.",
+    "calm": 28,
+    "stories": [
+      "You split wood badly and then well.",
+      "You did a jigsaw puzzle missing one piece and forgave it."
+    ],
+    "moment": "three days measured in firewood"
+  },
+  {
+    "id": "ice_festival",
+    "name": "The winter ice festival",
+    "blurb": "Carved swans, hot cider and numb toes.",
+    "scene": "snow",
+    "days": 3,
+    "cost": 560,
+    "note": "Estimate: coach, two nights, warm boots.",
+    "calm": 26,
+    "stories": [
+      "You watched a man carve a horse from a block and applauded alone.",
+      "You fell on the ice with real style."
+    ],
+    "moment": "a long weekend admiring frozen swans"
+  },
+  {
+    "id": "rail_journey",
+    "name": "A long train ride",
+    "blurb": "Five days of windows.",
+    "scene": "road",
+    "days": 5,
+    "cost": 900,
+    "note": "Estimate: rail fare, two hostels, food.",
+    "calm": 32,
+    "stories": [
+      "A stranger taught you a card game and then won every hand.",
+      "You woke to mountains and could not think of one complaint."
+    ],
+    "moment": "five days watching the country go by"
+  },
+  {
+    "id": "reef_week",
+    "name": "A week by the reef",
+    "blurb": "Warm water and fish with no interest in you.",
+    "scene": "beach",
+    "days": 7,
+    "cost": 1800,
+    "note": "Estimate: flight, shared guesthouse, food.",
+    "calm": 40,
+    "stories": [
+      "A turtle looked at you and kept going. You think about it often.",
+      "You burned one shoulder exactly and have no explanation."
+    ],
+    "moment": "the week a turtle ignored you"
+  },
+  {
+    "id": "old_capital",
+    "name": "A week in an old city abroad",
+    "blurb": "Cobbles, bakeries and a language you mangle politely.",
+    "scene": "city",
+    "days": 8,
+    "cost": 2800,
+    "note": "Estimate: flights, small hotel, meals, passport fee.",
+    "calm": 42,
+    "stories": [
+      "You ordered something by pointing and it was wonderful.",
+      "A shopkeeper corrected your one phrase with great patience."
+    ],
+    "moment": "a week mispronouncing the word for bread"
+  },
+  {
+    "id": "far_trek",
+    "name": "A two-week mountain trek",
+    "blurb": "The long walk you said you would do someday.",
+    "scene": "mountains",
+    "days": 14,
+    "cost": 4200,
+    "note": "Estimate: flights, guide, lodges, boots.",
+    "calm": 55,
+    "stories": [
+      "At the top you had nothing wise to say, and said it.",
+      "Your blisters have names. Your guide named them."
+    ],
+    "moment": "two weeks walking uphill to find out why"
+  }
+]

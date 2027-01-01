@@ -1,0 +1,562 @@
+[
+  {
+    "id": "day_labor",
+    "title": "Day labor",
+    "place": "labor_office",
+    "payKey": "dayLabor",
+    "from": 5,
+    "to": 7,
+    "hours": 8,
+    "unitsPerHour": 1,
+    "weekends": false,
+    "items": [],
+    "chance": 0.92,
+    "chanceLossPerHour": 0.3,
+    "mainSkill": "labor",
+    "skillGains": {
+      "labor": 0.4,
+      "technical": 0.04
+    },
+    "strain": {
+      "sleep": -1.6,
+      "food": -1,
+      "hygiene": -3,
+      "calm": -0.5,
+      "health": -0.05
+    },
+    "hint": "Paid in cash. The earlier you line up, the better your odds."
+  },
+  {
+    "id": "collect_cans",
+    "title": "Collect cans",
+    "place": "park",
+    "payKey": "canRedemption",
+    "from": 6,
+    "to": 19,
+    "hours": 4,
+    "unitsPerHour": 60,
+    "weekends": true,
+    "items": [],
+    "chance": 1,
+    "chanceLossPerHour": 0,
+    "mainSkill": "labor",
+    "skillGains": {
+      "labor": 0.05
+    },
+    "strain": {
+      "sleep": -0.8,
+      "food": -0.5,
+      "hygiene": -2.5,
+      "calm": -0.7,
+      "health": 0
+    },
+    "hint": "Always available. Pays more in states with a deposit on cans."
+  },
+  {
+    "id": "dish_shift",
+    "title": "Dishwashing shift",
+    "place": "diner",
+    "payKey": "dishwasher",
+    "from": 15,
+    "to": 18,
+    "hours": 5,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": [],
+    "chance": 0.6,
+    "chanceLossPerHour": 0.12,
+    "mainSkill": "service",
+    "skillGains": {
+      "service": 0.4
+    },
+    "strain": {
+      "sleep": -1,
+      "food": -0.2,
+      "hygiene": -2.5,
+      "calm": -0.5,
+      "health": 0
+    },
+    "hint": "A dinner shift when someone calls out sick. Includes a staff meal."
+  },
+  {
+    "id": "moving_help",
+    "title": "Moving help",
+    "place": "bus_stop",
+    "payKey": "movingHelp",
+    "from": 8,
+    "to": 10,
+    "hours": 6,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": [],
+    "chance": 0.45,
+    "chanceLossPerHour": 0.12,
+    "mainSkill": "labor",
+    "skillGains": {
+      "labor": 0.35,
+      "people": 0.08
+    },
+    "strain": {
+      "sleep": -1.7,
+      "food": -1.2,
+      "hygiene": -3,
+      "calm": -0.4,
+      "health": -0.08
+    },
+    "hint": "Pays better than day labor and hurts more."
+  },
+  {
+    "id": "delivery",
+    "title": "Delivery runs",
+    "place": "market",
+    "payKey": "delivery",
+    "from": 10,
+    "to": 19,
+    "hours": 4,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": ["phone", "bike"],
+    "chance": 0.97,
+    "chanceLossPerHour": 0.02,
+    "mainSkill": "service",
+    "skillGains": {
+      "service": 0.15,
+      "people": 0.05
+    },
+    "strain": {
+      "sleep": -1.1,
+      "food": -0.9,
+      "hygiene": -1.6,
+      "calm": -0.4,
+      "health": 0
+    },
+    "hint": "Work when you want. Needs a phone and a bike."
+  },
+  {
+    "id": "farm_picking",
+    "title": "Picking at the farm",
+    "place": "farm",
+    "payKey": "dayLabor",
+    "from": 5,
+    "to": 8,
+    "hours": 8,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": ["work_clothes"],
+    "chance": 0.92,
+    "chanceLossPerHour": 0.3,
+    "mainSkill": "labor",
+    "skillGains": {
+      "labor": 0.3
+    },
+    "strain": {
+      "sleep": -1.6,
+      "food": -1,
+      "hygiene": -3,
+      "calm": -0.5,
+      "health": -0.05
+    },
+    "hint": "Early start, long rows, paid at the end of the day."
+  },
+  {
+    "id": "port_unloading",
+    "title": "Unloading at the docks",
+    "place": "port",
+    "payKey": "movingHelp",
+    "from": 6,
+    "to": 10,
+    "hours": 6,
+    "unitsPerHour": 1,
+    "weekends": false,
+    "items": ["work_clothes"],
+    "chance": 0.45,
+    "chanceLossPerHour": 0.12,
+    "mainSkill": "labor",
+    "skillGains": {
+      "labor": 0.3
+    },
+    "strain": {
+      "sleep": -1.7,
+      "food": -1.2,
+      "hygiene": -3,
+      "calm": -0.4,
+      "health": -0.08
+    },
+    "hint": "Heavy and steady. They take whoever is at the gate."
+  },
+  {
+    "id": "stadium_cleanup",
+    "title": "After-game cleanup",
+    "place": "stadium",
+    "payKey": "dayLabor",
+    "from": 20,
+    "to": 22,
+    "hours": 4,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": [],
+    "chance": 0.92,
+    "chanceLossPerHour": 0.3,
+    "mainSkill": "labor",
+    "skillGains": {
+      "labor": 0.15
+    },
+    "strain": {
+      "sleep": -1.6,
+      "food": -1,
+      "hygiene": -3,
+      "calm": -0.5,
+      "health": -0.05
+    },
+    "hint": "Rows of cups and peanut shells under the lights."
+  },
+  {
+    "id": "club_setup",
+    "title": "Setting up the floor",
+    "place": "nightclub",
+    "payKey": "movingHelp",
+    "from": 15,
+    "to": 18,
+    "hours": 3,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": [],
+    "chance": 0.45,
+    "chanceLossPerHour": 0.12,
+    "mainSkill": "labor",
+    "skillGains": {
+      "labor": 0.1,
+      "service": 0.1
+    },
+    "strain": {
+      "sleep": -1.7,
+      "food": -1.2,
+      "hygiene": -3,
+      "calm": -0.4,
+      "health": -0.08
+    },
+    "hint": "Carry cases, tape cables, leave before the noise."
+  },
+  {
+    "id": "laundry_fold",
+    "title": "Folding for the wash house",
+    "place": "laundromat",
+    "payKey": "dishwasher",
+    "from": 8,
+    "to": 18,
+    "hours": 3,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": [],
+    "chance": 0.6,
+    "chanceLossPerHour": 0.12,
+    "mainSkill": "service",
+    "skillGains": {
+      "service": 0.15
+    },
+    "strain": {
+      "sleep": -1,
+      "food": -0.2,
+      "hygiene": -2.5,
+      "calm": -0.5,
+      "health": 0
+    },
+    "hint": "Warm work when the folding table backs up."
+  },
+  {
+    "id": "garage_wash",
+    "title": "Washing cars out back",
+    "place": "garage",
+    "payKey": "dishwasher",
+    "from": 8,
+    "to": 15,
+    "hours": 4,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": [],
+    "chance": 0.6,
+    "chanceLossPerHour": 0.12,
+    "mainSkill": "service",
+    "skillGains": {
+      "service": 0.15,
+      "labor": 0.1
+    },
+    "strain": {
+      "sleep": -1,
+      "food": -0.2,
+      "hygiene": -2.5,
+      "calm": -0.5,
+      "health": 0
+    },
+    "hint": "A hose, a bucket and as many cars as there are."
+  },
+  {
+    "id": "post_rush",
+    "title": "Holiday parcel sorting",
+    "place": "post_office",
+    "payKey": "dayLabor",
+    "from": 5,
+    "to": 9,
+    "hours": 6,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": ["id_card"],
+    "chance": 0.92,
+    "chanceLossPerHour": 0.3,
+    "mainSkill": "labor",
+    "skillGains": {
+      "labor": 0.2
+    },
+    "strain": {
+      "sleep": -1.6,
+      "food": -1,
+      "hygiene": -3,
+      "calm": -0.5,
+      "health": -0.05
+    },
+    "hint": "They add hands when the parcels pile up."
+  },
+  {
+    "id": "factory_temp",
+    "title": "Temp shift at the factory",
+    "place": "factory",
+    "payKey": "dayLabor",
+    "from": 6,
+    "to": 14,
+    "hours": 8,
+    "unitsPerHour": 1,
+    "weekends": false,
+    "items": ["id_card", "work_clothes"],
+    "chance": 0.92,
+    "chanceLossPerHour": 0.3,
+    "mainSkill": "labor",
+    "skillGains": {
+      "labor": 0.25,
+      "technical": 0.1
+    },
+    "strain": {
+      "sleep": -1.6,
+      "food": -1,
+      "hygiene": -3,
+      "calm": -0.5,
+      "health": -0.05
+    },
+    "hint": "A temp badge and somebody else's station."
+  },
+  {
+    "id": "museum_setup",
+    "title": "Moving an exhibit",
+    "place": "museum",
+    "payKey": "movingHelp",
+    "from": 8,
+    "to": 11,
+    "hours": 4,
+    "unitsPerHour": 1,
+    "weekends": false,
+    "items": ["phone"],
+    "chance": 0.45,
+    "chanceLossPerHour": 0.12,
+    "mainSkill": "labor",
+    "skillGains": {
+      "labor": 0.15,
+      "people": 0.1
+    },
+    "strain": {
+      "sleep": -1.7,
+      "food": -1.2,
+      "hygiene": -3,
+      "calm": -0.4,
+      "health": -0.08
+    },
+    "hint": "Slow, careful lifting with someone watching."
+  },
+  {
+    "id": "school_fair",
+    "title": "Setting up the school fair",
+    "place": "school",
+    "payKey": "movingHelp",
+    "from": 7,
+    "to": 10,
+    "hours": 4,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": ["id_card"],
+    "chance": 0.45,
+    "chanceLossPerHour": 0.12,
+    "mainSkill": "people",
+    "skillGains": {
+      "people": 0.2
+    },
+    "strain": {
+      "sleep": -1.7,
+      "food": -1.2,
+      "hygiene": -3,
+      "calm": -0.4,
+      "health": -0.08
+    },
+    "hint": "Tables, chairs and one very long banner."
+  },
+  {
+    "id": "flyer_round",
+    "title": "Handing out flyers for the station",
+    "place": "radio",
+    "payKey": "canRedemption",
+    "from": 9,
+    "to": 16,
+    "hours": 3,
+    "unitsPerHour": 60,
+    "weekends": true,
+    "items": [],
+    "chance": 1,
+    "chanceLossPerHour": 0,
+    "mainSkill": "people",
+    "skillGains": {
+      "people": 0.25
+    },
+    "strain": {
+      "sleep": -0.8,
+      "food": -0.5,
+      "hygiene": -2.5,
+      "calm": -0.7,
+      "health": 0
+    },
+    "hint": "Paid by the stack. Most people say no kindly."
+  },
+  {
+    "id": "airport_runs",
+    "title": "Driving people to the airport",
+    "place": "airport",
+    "payKey": "delivery",
+    "from": 5,
+    "to": 10,
+    "hours": 4,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": ["phone"],
+    "chance": 0.97,
+    "chanceLossPerHour": 0.02,
+    "mainSkill": "people",
+    "skillGains": {
+      "people": 0.2,
+      "service": 0.1
+    },
+    "strain": {
+      "sleep": -1.1,
+      "food": -0.9,
+      "hygiene": -1.6,
+      "calm": -0.4,
+      "health": 0
+    },
+    "hint": "Your car, their suitcases, small talk included.",
+    "car": true
+  },
+  {
+    "id": "pharmacy_dropoff",
+    "title": "Prescription drop-offs",
+    "place": "pharmacy",
+    "payKey": "delivery",
+    "from": 10,
+    "to": 17,
+    "hours": 3,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": ["phone"],
+    "chance": 0.97,
+    "chanceLossPerHour": 0.02,
+    "mainSkill": "service",
+    "skillGains": {
+      "service": 0.2
+    },
+    "strain": {
+      "sleep": -1.1,
+      "food": -0.9,
+      "hygiene": -1.6,
+      "calm": -0.4,
+      "health": 0
+    },
+    "hint": "Sealed bags to people who cannot get out.",
+    "car": true
+  },
+  {
+    "id": "grocery_runs",
+    "title": "Grocery runs",
+    "place": "market",
+    "payKey": "delivery",
+    "from": 9,
+    "to": 19,
+    "hours": 3,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": ["phone"],
+    "chance": 0.97,
+    "chanceLossPerHour": 0.02,
+    "mainSkill": "service",
+    "skillGains": {
+      "service": 0.15,
+      "people": 0.1
+    },
+    "strain": {
+      "sleep": -1.1,
+      "food": -0.9,
+      "hygiene": -1.6,
+      "calm": -0.4,
+      "health": 0
+    },
+    "hint": "Somebody else's list, your own back seat.",
+    "car": true
+  },
+  {
+    "id": "haul_away",
+    "title": "Hauling things away",
+    "place": "garage",
+    "payKey": "movingHelp",
+    "from": 8,
+    "to": 14,
+    "hours": 5,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": ["phone"],
+    "chance": 0.45,
+    "chanceLossPerHour": 0.12,
+    "mainSkill": "labor",
+    "skillGains": {
+      "labor": 0.25
+    },
+    "strain": {
+      "sleep": -1.7,
+      "food": -1.2,
+      "hygiene": -3,
+      "calm": -0.4,
+      "health": -0.08
+    },
+    "hint": "Old sofas and broken shelves, one trunk at a time.",
+    "car": true
+  },
+  {
+    "id": "night_rides",
+    "title": "Late rides from the club",
+    "place": "nightclub",
+    "payKey": "delivery",
+    "from": 21,
+    "to": 23,
+    "hours": 4,
+    "unitsPerHour": 1,
+    "weekends": true,
+    "items": ["phone"],
+    "chance": 0.97,
+    "chanceLossPerHour": 0.02,
+    "mainSkill": "people",
+    "skillGains": {
+      "people": 0.25
+    },
+    "strain": {
+      "sleep": -1.1,
+      "food": -0.9,
+      "hygiene": -1.6,
+      "calm": -0.4,
+      "health": 0
+    },
+    "hint": "Quiet passengers, loud passengers, all going home.",
+    "car": true
+  }
+]

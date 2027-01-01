@@ -1,0 +1,1005 @@
+[
+  {
+    "id": "bigcity_stranger_schoolgate",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger}, locked out",
+    "text": "{stranger} is rattling the side gate. \"Evening class. I am sure it was Tuesday.\"",
+    "choices": [
+      {
+        "label": "Find the custodian",
+        "hint": "A few minutes.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The custodian lets them in, with a speech.",
+            "effects": [
+              {
+                "type": "reputation",
+                "amount": 2
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Tell them it is Wednesday",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} sits down on the step to reconsider the week.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "places": ["school"]
+  },
+  {
+    "id": "bigcity_stranger_court_tie",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} cannot tie a tie",
+    "text": "{stranger} has a hearing in ten minutes and a tie knotted like a shoelace.",
+    "choices": [
+      {
+        "label": "Help with the knot",
+        "hint": "Kind and quick.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It is nearly straight. They breathe out for the first time today.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              },
+              {
+                "type": "reputation",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Point at the restroom mirror",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} hurries off, still strangling.",
+            "effects": []
+          }
+        ]
+      }
+    ],
+    "places": ["courthouse"]
+  },
+  {
+    "id": "bigcity_stranger_truck_kid",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} has questions",
+    "text": "{stranger} wants to know how you join the fire service at fifty.",
+    "choices": [
+      {
+        "label": "Ask inside together",
+        "hint": "1 hour.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "There is a form, an age rule and a volunteer list. They take the list.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say you have no idea",
+        "hint": "Honest.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"Nobody does,\" says {stranger}, and waits for someone in uniform.",
+            "effects": []
+          }
+        ]
+      }
+    ],
+    "places": ["fire_station"]
+  },
+  {
+    "id": "bigcity_stranger_pharmacy",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} is a little short",
+    "text": "{stranger} is counting coins at the counter and is four dollars short.",
+    "choices": [
+      {
+        "label": "Cover it",
+        "hint": "Costs $4.",
+        "conditions": [["money", ">=", 4]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"I will pay it on,\" they say. You believe them.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -4,
+                "reason": "Covered a stranger"
+              },
+              {
+                "type": "reputation",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 5
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $4."
+      },
+      {
+        "label": "Look at the throat drops",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You study the flavors until it is over.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "places": ["pharmacy"]
+  },
+  {
+    "id": "bigcity_stranger_dryer",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} and the red sock",
+    "text": "Everything {stranger} owns is now pink. They hold up a shirt in silence.",
+    "choices": [
+      {
+        "label": "Suggest washing it again, alone",
+        "hint": "Free advice.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Some of it comes back. You are thanked as a scientist.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say pink suits them",
+        "hint": "A gamble.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "{stranger} thinks about it and puts the shirt on.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "It does not land. You fold in silence.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "places": ["laundromat"]
+  },
+  {
+    "id": "bigcity_stranger_big_box",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} and the enormous box",
+    "text": "{stranger} cannot get a box the size of a small fridge through the door.",
+    "choices": [
+      {
+        "label": "Hold the door and lift",
+        "hint": "A moment of effort.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Inside is a birthday present for a sister. They tell you all about her.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "labor",
+                "amount": 1
+              },
+              {
+                "type": "reputation",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Step around",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The box and the door go on negotiating.",
+            "effects": []
+          }
+        ]
+      }
+    ],
+    "places": ["post_office"]
+  },
+  {
+    "id": "bigcity_stranger_pump",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} needs a jump",
+    "text": "{stranger} has left the headlights on and is offering coffee to anyone who knows cables.",
+    "choices": [
+      {
+        "label": "Help with the cables",
+        "hint": "1 hour.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Red, black, a prayer. It starts.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 5
+              },
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              },
+              {
+                "type": "reputation",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Send them inside",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The cashier points at a sign that says NO.",
+            "effects": []
+          }
+        ]
+      }
+    ],
+    "places": ["gas_station"]
+  },
+  {
+    "id": "bigcity_stranger_garage",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} wants a second opinion",
+    "text": "{stranger} has been quoted a lot of money for a noise. \"Does that sound right to you?\"",
+    "choices": [
+      {
+        "label": "Listen to the noise",
+        "hint": "You might know.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "It is a loose cover. You save them a week of pay.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "technical",
+                "amount": 2
+              },
+              {
+                "type": "reputation",
+                "amount": 3
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "text": "It sounds expensive to you too. You commiserate.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Tell them to ask for it in writing",
+        "hint": "Sound advice.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"In writing,\" they repeat, as if it were a spell.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "places": ["garage"]
+  },
+  {
+    "id": "bigcity_stranger_waiting_cut",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} wants you to decide",
+    "text": "\"Short or long?\" {stranger} asks you, a total stranger, from under the cape.",
+    "choices": [
+      {
+        "label": "Choose with confidence",
+        "hint": "Low stakes, high feeling.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 2,
+            "text": "They love it and so does the shop.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "They do not love it. The barber blames you.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -4
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say it is their head",
+        "hint": "Safe.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"That is the problem,\" says {stranger}.",
+            "effects": []
+          }
+        ]
+      }
+    ],
+    "places": ["barber"]
+  },
+  {
+    "id": "bigcity_stranger_painting",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} and the blue square",
+    "text": "{stranger} has been looking at a blue square for some time. \"Am I missing something?\"",
+    "choices": [
+      {
+        "label": "Say what you see",
+        "hint": "A small risk.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You say it looks like early morning. They look again, a long time.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Admit you are lost too",
+        "hint": "Honest.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You are lost together. It is very pleasant.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "places": ["museum"]
+  },
+  {
+    "id": "bigcity_stranger_ticket",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} has a spare",
+    "text": "\"My friend flaked,\" says {stranger}. \"Seat is yours for ten dollars.\"",
+    "choices": [
+      {
+        "label": "Buy it",
+        "hint": "Costs $10 and 3 hours.",
+        "conditions": [["money", ">=", 10]],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Your side loses gloriously. You lose your voice.",
+            "effects": [
+              {
+                "type": "money",
+                "amount": -10,
+                "reason": "Ball game"
+              },
+              {
+                "type": "time",
+                "hours": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 14
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ],
+        "blocked": "You need $10."
+      },
+      {
+        "label": "No thanks",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The roar follows you down the street.",
+            "effects": []
+          }
+        ]
+      }
+    ],
+    "places": ["stadium"]
+  },
+  {
+    "id": "bigcity_stranger_queue",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} has been stood up",
+    "text": "{stranger} has checked the same phone nine times outside the door.",
+    "choices": [
+      {
+        "label": "Keep them company",
+        "hint": "1 hour.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "You trade worst-evening stories. Yours wins.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 4
+              },
+              {
+                "type": "reputation",
+                "amount": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Mind your own business",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The phone lights up, and it is not who they wanted.",
+            "effects": []
+          }
+        ]
+      }
+    ],
+    "places": ["nightclub"]
+  },
+  {
+    "id": "bigcity_stranger_shift",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} on their first day",
+    "text": "{stranger} is holding a badge upside down and looking for gate C.",
+    "choices": [
+      {
+        "label": "Walk them there",
+        "hint": "A few minutes.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They will remember who did not laugh.",
+            "effects": [
+              {
+                "type": "reputation",
+                "amount": 2
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Point roughly left",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} goes roughly left.",
+            "effects": []
+          }
+        ]
+      }
+    ],
+    "places": ["factory"]
+  },
+  {
+    "id": "bigcity_stranger_gull",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} is losing to a gull",
+    "text": "A gull has {stranger}'s sandwich by one end. {stranger} has the other.",
+    "choices": [
+      {
+        "label": "Join the fight",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "Between you, you save half. {stranger} splits it.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 10
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 6
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 1
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "text": "The gull brings friends.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -3
+              },
+              {
+                "type": "need",
+                "need": "hygiene",
+                "amount": -10
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Advise surrender",
+        "hint": "Wise.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} lets go with dignity. The gull has none.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "places": ["port"]
+  },
+  {
+    "id": "bigcity_stranger_request",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} brought a tape",
+    "text": "{stranger} wants a song of their grandmother's played on air and cannot get past the buzzer.",
+    "choices": [
+      {
+        "label": "Ring until someone answers",
+        "hint": "1 hour.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The host comes down, listens at the door and takes it upstairs.",
+            "effects": [
+              {
+                "type": "time",
+                "hours": 1
+              },
+              {
+                "type": "reputation",
+                "amount": 3
+              },
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": 8
+              },
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Say they should write in",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "\"She would not have written in,\" says {stranger}.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "calm",
+                "amount": -2
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "places": ["radio"]
+  },
+  {
+    "id": "bigcity_stranger_eggs",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} cannot choose",
+    "text": "{stranger} has been at the farm stand long enough to start an argument about squash.",
+    "choices": [
+      {
+        "label": "Recommend one",
+        "hint": "A moment.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "They buy three. The farmer gives you one for the sales work.",
+            "effects": [
+              {
+                "type": "need",
+                "need": "food",
+                "amount": 10
+              },
+              {
+                "type": "skill",
+                "skill": "service",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Stay neutral",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The squash debate goes on without a judge.",
+            "effects": []
+          }
+        ]
+      }
+    ],
+    "places": ["farm"]
+  },
+  {
+    "id": "bigcity_stranger_lot",
+    "category": "luck",
+    "trigger": "stranger",
+    "weight": 10,
+    "cooldownDays": 30,
+    "once": false,
+    "conditions": [],
+    "npc": null,
+    "title": "{stranger} is being sold to",
+    "text": "A salesperson has {stranger} by the elbow. {stranger} looks at you for rescue.",
+    "choices": [
+      {
+        "label": "Pretend you are old friends",
+        "hint": "A small performance.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "{stranger} escapes, gasping thanks.",
+            "effects": [
+              {
+                "type": "skill",
+                "skill": "people",
+                "amount": 3
+              },
+              {
+                "type": "reputation",
+                "amount": 2
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Keep browsing",
+        "hint": "Free.",
+        "conditions": [],
+        "outcomes": [
+          {
+            "weight": 1,
+            "text": "The last you hear is \"sign here.\"",
+            "effects": []
+          }
+        ]
+      }
+    ],
+    "places": ["car_lot"]
+  }
+]

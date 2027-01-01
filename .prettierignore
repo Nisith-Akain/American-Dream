@@ -1,0 +1,9 @@
+dist
+dist-desktop
+release
+node_modules
+package-lock.json
+test-results
+playwright-report
+docs/SPEC.md
+docs/briefs

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "dishwasher",
+    "track": "food",
+    "level": 1,
+    "title": "Dishwasher",
+    "employer": "Blue Plate Diner",
+    "wageKey": "dishwasher",
+    "place": "diner",
+    "days": [1, 2, 3, 4, 5],
+    "startHour": 14,
+    "hours": 8,
+    "requires": {
+      "items": ["id_card"],
+      "skills": {},
+      "trackDays": 0,
+      "address": false
+    },
+    "mainSkill": "service",
+    "skillGains": {
+      "service": 0.35,
+      "labor": 0.1
+    },
+    "strain": {
+      "sleep": -1,
+      "food": -0.4,
+      "hygiene": -2.2,
+      "calm": -0.5,
+      "health": 0
+    },
+    "openings": 0.55,
+    "layoffRisk": 0.03
+  },
+  {
+    "id": "line_cook",
+    "track": "food",
+    "level": 2,
+    "title": "Line cook",
+    "employer": "Blue Plate Diner",
+    "wageKey": "line_cook",
+    "place": "diner",
+    "days": [1, 2, 3, 4, 5],
+    "startHour": 13,
+    "hours": 8,
+    "requires": {
+      "items": ["id_card", "work_clothes"],
+      "skills": {
+        "service": 28
+      },
+      "trackDays": 200,
+      "address": false
+    },
+    "mainSkill": "service",
+    "skillGains": {
+      "service": 0.35,
+      "technical": 0.12
+    },
+    "strain": {
+      "sleep": -1.1,
+      "food": -0.2,
+      "hygiene": -2,
+      "calm": -0.8,
+      "health": 0
+    },
+    "openings": 0.4,
+    "layoffRisk": 0.03
+  },
+  {
+    "id": "kitchen_manager",
+    "track": "food",
+    "level": 3,
+    "title": "Kitchen manager",
+    "employer": "Harborlight Hotel Group",
+    "wageKey": "kitchen_manager",
+    "place": "diner",
+    "days": [1, 2, 3, 4, 5],
+    "startHour": 11,
+    "hours": 9,
+    "requires": {
+      "items": ["id_card", "work_clothes", "phone"],
+      "skills": {
+        "service": 55,
+        "people": 35
+      },
+      "trackDays": 680,
+      "address": true
+    },
+    "mainSkill": "people",
+    "skillGains": {
+      "people": 0.3,
+      "service": 0.2
+    },
+    "strain": {
+      "sleep": -1,
+      "food": -0.2,
+      "hygiene": -1,
+      "calm": -1,
+      "health": 0
+    },
+    "openings": 0.12,
+    "layoffRisk": 0.03
+  },
+  {
+    "id": "restaurant_cook",
+    "track": "food",
+    "level": 2,
+    "title": "Restaurant cook",
+    "employer": "The Juniper Table",
+    "wageKey": "line_cook",
+    "place": "restaurant",
+    "days": [2, 3, 4, 5, 6],
+    "startHour": 14,
+    "hours": 8,
+    "requires": {
+      "items": ["id_card", "work_clothes"],
+      "skills": {
+        "service": 30
+      },
+      "trackDays": 200,
+      "address": false
+    },
+    "mainSkill": "service",
+    "skillGains": {
+      "service": 0.3,
+      "technical": 0.15
+    },
+    "strain": {
+      "sleep": -1.2,
+      "food": -0.2,
+      "hygiene": -2,
+      "calm": -0.8,
+      "health": 0
+    },
+    "openings": 0.36,
+    "layoffRisk": 0.03
+  }
+]

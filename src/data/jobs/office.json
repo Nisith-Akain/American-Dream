@@ -1,0 +1,176 @@
+[
+  {
+    "id": "office_clerk",
+    "track": "office",
+    "level": 1,
+    "title": "Office clerk",
+    "employer": "Consolidated Forms & Filing",
+    "wageKey": "office_clerk",
+    "place": "offices",
+    "days": [0, 1, 2, 3, 4],
+    "startHour": 9,
+    "hours": 8,
+    "requires": {
+      "items": ["id_card", "work_clothes", "phone"],
+      "skills": {
+        "people": 22
+      },
+      "trackDays": 0,
+      "address": true
+    },
+    "mainSkill": "people",
+    "skillGains": {
+      "people": 0.25,
+      "technical": 0.18
+    },
+    "strain": {
+      "sleep": -0.6,
+      "food": 0,
+      "hygiene": -0.5,
+      "calm": -0.8,
+      "health": 0
+    },
+    "openings": 0.26,
+    "layoffRisk": 0.04
+  },
+  {
+    "id": "bookkeeper",
+    "track": "office",
+    "level": 2,
+    "title": "Bookkeeper",
+    "employer": "Consolidated Forms & Filing",
+    "wageKey": "bookkeeper",
+    "place": "offices",
+    "days": [0, 1, 2, 3, 4],
+    "startHour": 9,
+    "hours": 8,
+    "requires": {
+      "items": ["id_card", "work_clothes", "phone"],
+      "skills": {
+        "technical": 38,
+        "people": 30
+      },
+      "trackDays": 260,
+      "address": true
+    },
+    "mainSkill": "technical",
+    "skillGains": {
+      "technical": 0.28,
+      "people": 0.1
+    },
+    "strain": {
+      "sleep": -0.6,
+      "food": 0,
+      "hygiene": -0.5,
+      "calm": -0.9,
+      "health": 0
+    },
+    "openings": 0.25,
+    "layoffRisk": 0.03
+  },
+  {
+    "id": "operations_manager",
+    "track": "office",
+    "level": 3,
+    "title": "Operations manager",
+    "employer": "Meridian Office Partners",
+    "wageKey": "operations_manager",
+    "place": "offices",
+    "days": [0, 1, 2, 3, 4],
+    "startHour": 8,
+    "hours": 10,
+    "requires": {
+      "items": ["id_card", "work_clothes", "phone"],
+      "skills": {
+        "people": 62,
+        "technical": 50
+      },
+      "trackDays": 800,
+      "address": true
+    },
+    "mainSkill": "people",
+    "skillGains": {
+      "people": 0.2,
+      "technical": 0.1
+    },
+    "strain": {
+      "sleep": -0.9,
+      "food": 0,
+      "hygiene": -0.5,
+      "calm": -1.4,
+      "health": 0
+    },
+    "openings": 0.07,
+    "layoffRisk": 0.03
+  },
+  {
+    "id": "teaching_assistant",
+    "track": "office",
+    "level": 1,
+    "title": "Teaching assistant",
+    "employer": "Stonebridge Community College",
+    "wageKey": "teaching_assistant",
+    "place": "college",
+    "days": [0, 1, 2, 3, 4],
+    "startHour": 8,
+    "hours": 7,
+    "requires": {
+      "items": ["id_card", "work_clothes", "phone"],
+      "skills": {
+        "people": 26,
+        "technical": 16
+      },
+      "trackDays": 0,
+      "address": true
+    },
+    "mainSkill": "people",
+    "skillGains": {
+      "people": 0.3,
+      "technical": 0.15
+    },
+    "strain": {
+      "sleep": -0.9,
+      "food": -0.5,
+      "hygiene": -0.7,
+      "calm": -0.6,
+      "health": 0
+    },
+    "openings": 0.28,
+    "layoffRisk": 0.025
+  },
+  {
+    "id": "real_estate_agent",
+    "track": "office",
+    "level": 2,
+    "title": "Real estate agent",
+    "employer": "Porchlight Realty",
+    "wageKey": "real_estate_agent",
+    "place": "realty",
+    "days": [1, 2, 3, 4, 5],
+    "startHour": 10,
+    "hours": 8,
+    "requires": {
+      "items": ["id_card", "work_clothes", "phone"],
+      "skills": {
+        "people": 48,
+        "service": 28
+      },
+      "trackDays": 220,
+      "address": true
+    },
+    "mainSkill": "people",
+    "skillGains": {
+      "people": 0.3,
+      "service": 0.1
+    },
+    "strain": {
+      "sleep": -1,
+      "food": -0.6,
+      "hygiene": -0.9,
+      "calm": -1,
+      "health": 0
+    },
+    "openings": 0.2,
+    "layoffRisk": 0.05
+  }
+]
