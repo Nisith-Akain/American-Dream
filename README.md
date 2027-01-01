@@ -72,7 +72,8 @@ number is official: some come from third-party pages, and a good share are estim
 Some things are changed to make a game of it, and those changes live in `src/data/balance.json`,
 apart from the real figures.
 
-##what bought me to make this game
+## What brought me to make this game
+
 I started out experimenting with a simple banking system, but when Opus 5.6 released, I saw an opportunity
 to expand that basic concept into a much deeper, more immersive game.
 
